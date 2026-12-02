@@ -802,6 +802,7 @@ $('#msheet').addEventListener('click',e=>{if(e.target.closest('a')||e.target.id=
 /* apply modal: Tally embed inside the site */
 const amod=$('#amod'),amf=$('#amf');
 function openApply(url){const u=new URL(url),q=u.searchParams;q.set('transparentBackground','1');q.set('hideTitle','1');q.set('dynamicHeight','0');
+ const pq=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign'].forEach(k=>{if(pq.get(k))q.set(k,pq.get(k));});if(!q.get('kaynak'))q.set('kaynak','site');
  const emb='https://tally.so/embed/BE7b81?'+q.toString();if(amf.src!==emb)amf.src=emb;$('#amalt').href=url;amod.classList.add('on');document.body.style.overflow='hidden';}
 function closeApply(){amod.classList.remove('on');document.body.style.overflow='';}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="https://tally.so/r/"]');if(!a||a.id==='amalt')return;e.preventDefault();document.body.classList.remove('menu-open');openApply(a.href);});
