@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aybi · Hayatın değişir, planın da</title>
+<meta name="description" content="Aybi: seyahatine, davetine, yoğun haftana göre her hafta yeniden kurulan kişisel beslenme takibi. Diyetisyen kontrolünde, online.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://getaybi.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getaybi.com/">
+<meta property="og:title" content="Aybi · Hayatın değişir, planın da">
+<meta property="og:description" content="Seyahatine, davetine, yoğun haftana göre her hafta yeniden kurulan kişisel beslenme planı ve takibi. Diyetisyen kontrolünde, online.">
+<meta name="theme-color" content="#3a1534">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f4ef;--paper:#fffdf9;--ink:#1d1418;--mute:#6c5c63;--plum:#3a1534;--plum2:#4d1d45;--quince:#f2c14e;--coral:#ff7a5a;--line:#e6ddd6;--soft:#efe8e1;--leaf:#2f5d4a;--rose:#e0607e;--violet:#5b3a8c;
+--sans:'Bricolage Grotesque',system-ui,sans-serif;--serif:'Bricolage Grotesque',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;font-variation-settings:"opsz" 16;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+em,.ser{font-style:normal}
+.disp{font-weight:800;font-stretch:78%;letter-spacing:-.035em;line-height:.92;font-variation-settings:"opsz" 96}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 0 rgba(255,122,90,.6);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,122,90,.55)}80%,100%{box-shadow:0 0 0 10px rgba(255,122,90,0)}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .25s var(--ease),background .25s,box-shadow .25s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--plum);color:#fff;box-shadow:0 10px 30px -12px rgba(58,21,52,.6)}
+.btn-p:hover{background:var(--plum2);transform:translateY(-2px)}
+.btn-p .ar{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--quince);color:var(--plum);transition:transform .3s var(--ease)}
+.btn-p:hover .ar{transform:rotate(-45deg)}
+.btn-g{background:var(--paper);border:1.5px solid var(--line)}
+.btn-g:hover{border-color:var(--ink)}
+.btn-q{background:var(--quince);color:var(--plum)}
+.btn-q:hover{transform:translateY(-2px)}
+section{position:relative}
+main{overflow-x:clip}
+.sec{padding:120px 0}
+.h2{font-size:clamp(40px,6vw,84px)}
+.h2 em{color:var(--coral)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:560px}
+/* reveal */
+.js .r{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .r.in{opacity:1;transform:none}
+.js .r.d1{transition-delay:.1s}.js .r.d2{transition-delay:.2s}.js .r.d3{transition-delay:.3s}
+/* progress */
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--coral),var(--quince));z-index:100}
+/* header */
+header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
+.nav{pointer-events:auto;width:min(1200px,94vw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 10px 10px 22px;border-radius:999px;background:rgba(255,253,249,.72);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(230,221,214,.8);transition:box-shadow .3s}
+.nav.sh{box-shadow:0 12px 40px -20px rgba(29,20,24,.35)}
+.logo{font-weight:800;font-size:30px;letter-spacing:-.05em;text-decoration:none;font-stretch:85%;color:var(--plum);position:relative;line-height:1}
+.logo .i{position:relative;display:inline-block}.logo .i::before{content:"";position:absolute;left:50%;transform:translateX(-50%);top:.04em;width:.19em;height:.19em;border-radius:50%;background:var(--coral)}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:15px;font-weight:500}
+.nav-r{display:flex;align-items:center;gap:8px}
+.mbtn{display:none;width:46px;height:46px;border-radius:50%;background:var(--soft);position:relative}
+.mbtn i{position:absolute;left:14px;right:14px;height:2px;border-radius:2px;background:var(--plum);transition:.35s var(--ease)}
+.mbtn i:first-child{top:18px}.mbtn i:last-child{top:26px}
+.menu-open .mbtn i:first-child{top:22px;transform:rotate(45deg)}.menu-open .mbtn i:last-child{top:22px;transform:rotate(-45deg)}
+.msheet{pointer-events:none;position:fixed;inset:0;z-index:-1;background:rgba(29,20,24,.3);opacity:0;transition:opacity .35s}
+.ms-in{position:absolute;left:3vw;right:3vw;top:88px;background:var(--paper);border-radius:28px;padding:10px 22px 22px;box-shadow:0 40px 80px -30px rgba(29,20,24,.5);transform:translateY(-14px);transition:transform .4s var(--ease)}
+.ms-in a:not(.btn){display:flex;justify-content:space-between;align-items:baseline;padding:16px 2px;border-bottom:1px solid var(--line);font-size:24px;font-weight:700;font-stretch:85%;letter-spacing:-.02em;text-decoration:none;color:var(--plum)}
+.ms-in a span{font-size:13px;font-weight:500;color:var(--mute);letter-spacing:0;font-stretch:100%}
+.ms-cta{width:100%;justify-content:center;margin-top:18px}
+.menu-open .msheet{opacity:1;pointer-events:auto}.menu-open .ms-in{transform:none}
+.nav ul a{text-decoration:none;position:relative}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav ul a:hover::after{transform:scaleX(1)}
+.nav .btn{padding:11px 18px;font-size:15px}
+/* hero */
+.hero{padding:108px 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-10%;top:-20%;width:70vw;height:120%;background:radial-gradient(closest-side,rgba(242,193,78,.28),rgba(255,122,90,.12) 55%,transparent 75%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center;position:relative}
+.hero h1{font-size:clamp(50px,6.3vw,92px);margin:16px 0 18px;color:var(--plum)}
+.hero h1 em{color:var(--coral)}
+.hero .lead{margin-bottom:22px;color:#4e3f46}
+.strip{margin-top:-10px;margin-bottom:8px;position:relative;z-index:2}
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tip{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px 22px 22px;position:relative;overflow:hidden;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center}
+.tip .n{grid-row:span 2;font-size:34px;font-stretch:80%;letter-spacing:-.03em}
+.tip>*{position:relative;z-index:1}
+.tip b{display:block;font-size:19px;line-height:1.2;margin:0 0 3px}
+.tip span{font-size:14.5px;color:var(--mute);line-height:1.35;display:block}
+.tip .n{color:var(--coral);line-height:1;font-weight:800}
+.tip::before{content:"";position:absolute;inset:0;background:#fcefc9;transform:scaleX(0);transform-origin:left;animation:tipfill 9s var(--ease) infinite;z-index:0}
+.tip::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--quince);transform:scaleX(0);transform-origin:left;animation:tipfill 9s var(--ease) infinite;z-index:1}
+.tip:nth-child(2)::before,.tip:nth-child(2)::after{animation-delay:3s}.tip:nth-child(3)::before,.tip:nth-child(3)::after{animation-delay:6s}
+@keyframes tipfill{0%{transform:scaleX(0);opacity:1}26%{transform:scaleX(1);opacity:1}33%{transform:scaleX(1);opacity:1}38%,100%{transform:scaleX(1);opacity:0}}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.trust{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:14px;color:var(--mute)}
+.trust .av{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--paper);box-shadow:0 0 0 1.5px var(--line)}
+.trust b{color:var(--ink);font-weight:600}
+.hero-vis{position:relative;height:min(76vh,640px);min-height:540px}
+.sun{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:var(--quince);right:2%;top:2%}
+.dotc{position:absolute;width:16%;aspect-ratio:1;border-radius:50%;background:var(--coral);left:14%;top:12%}
+.arch{position:absolute;right:10%;bottom:0;width:62%;height:90%;border-radius:400px 400px 28px 28px;overflow:hidden;background:var(--soft);box-shadow:0 40px 80px -40px rgba(58,21,52,.55)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:saturate(.92) contrast(1.02) sepia(.06)}
+.notif{position:absolute;left:0;top:64%;width:300px;background:rgba(255,253,249,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:22px;padding:14px 16px;box-shadow:0 30px 60px -28px rgba(29,20,24,.5);border:1px solid rgba(255,255,255,.8);z-index:2}
+.ni-h{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute);margin-bottom:6px}
+.ni-h b{color:var(--ink);font-size:13px}.ni-h span:last-child{margin-left:auto}
+.ni-ic{width:26px;height:26px;border-radius:8px;background:var(--plum);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:17px;line-height:1;position:relative;padding-bottom:2px}.ni-ic::after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:var(--coral);right:4px;top:5px}
+.ni-ic .i{position:relative;display:inline-block}.ni-ic .i::before{content:"";position:absolute;left:50%;transform:translateX(-50%);top:.04em;width:.22em;height:.22em;border-radius:50%;background:var(--coral)}
+.notif p{font-size:14px;line-height:1.4;color:var(--mute)}.notif p b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.okpill{position:absolute;right:0;top:14%;display:flex;align-items:center;gap:8px;background:var(--leaf);color:#fff;font-weight:700;font-size:14px;padding:11px 16px 11px 12px;border-radius:99px;box-shadow:0 20px 40px -20px rgba(29,20,24,.5);z-index:2}
+.okpill i{font-style:normal;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:12px}
+.fh{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.ev{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:var(--soft);margin-bottom:6px}
+.ev .e{font-size:17px}.ev .d{font-weight:700;width:32px;font-size:13px;color:var(--plum)}
+.ev .t{font-size:13.5px}
+.stat{margin-top:8px;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;font-weight:600;font-size:13.5px;background:var(--leaf);color:#fff}
+.stat small{display:block;font-weight:500;opacity:.8;font-size:12px}
+.q{font-weight:600;margin-bottom:10px}
+.moods{display:flex;gap:6px}
+.mood{flex:1;padding:8px 4px;border-radius:12px;background:var(--soft);text-align:center;font-size:12px;line-height:1.2;border:1.5px solid transparent}
+.mood span{display:block;font-size:20px;margin-bottom:2px}
+.mood.sel{background:#fff;border-color:var(--coral)}
+.reply{margin-top:10px;padding:10px 12px;border-radius:14px 14px 14px 4px;background:var(--plum);color:#fff;font-size:13px;line-height:1.4}
+.rot{position:absolute;right:2%;top:2%;width:118px;height:118px;display:grid;place-items:center}
+.rot svg{position:absolute;inset:0;animation:sp 22s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.rot text{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;fill:var(--plum)}
+.rot .core{width:56px;height:56px;border-radius:50%;background:var(--quince);display:grid;place-items:center;font-size:24px;color:var(--plum);box-shadow:0 8px 20px -8px rgba(58,21,52,.5)}
+.rot::before{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(255,253,249,.9);backdrop-filter:blur(6px)}.rot svg,.rot .core{z-index:1}.rot .core{position:relative}
+/* marquee */
+.mqw{overflow:hidden;padding:30px 0 22px;margin-bottom:-56px;position:relative;z-index:3}
+.mq{background:var(--coral);color:var(--plum);overflow:hidden;padding:22px 0;transform:rotate(-1.8deg);box-shadow:0 20px 40px -20px rgba(58,21,52,.5);margin:10px -2vw;width:104vw}
+.mq-t{display:flex;gap:48px;width:max-content;animation:mq 75s linear infinite;font-size:clamp(24px,3vw,38px);font-weight:700;font-stretch:80%;letter-spacing:-.02em}
+.mq-t span{display:flex;align-items:center;gap:48px;white-space:nowrap}
+.mq-t em{color:#fff;font-size:1.1em}
+.mq-t i{font-style:normal;color:var(--plum)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* problem */
+.prob-head{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end;margin-bottom:60px}
+.lanes{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:36px 36px 28px}
+.lane{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;margin-bottom:22px}
+.lane-l b{display:block;font-size:18px}.lane-l span{font-size:13px;color:var(--mute)}
+.cells{display:grid;grid-template-columns:repeat(12,1fr);gap:6px}
+.cell{height:54px;border-radius:12px;background:var(--soft);position:relative;display:grid;place-items:center;font-size:16px;transition:background .5s var(--ease),transform .5s var(--ease)}
+.cell.f{background:var(--leaf);transform:scaleY(1)}
+.cell.f.br{background:repeating-linear-gradient(135deg,#d9cfc8 0 6px,#e9e1da 6px 12px)}
+.cell.f.ev{background:var(--quince)}
+.lane.a .cell.f:not(.br):not(.ev){background:#b8a3ae}
+.cell .tg{position:absolute;top:-26px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:700;white-space:nowrap;background:var(--ink);color:#fff;padding:3px 8px;border-radius:99px;opacity:0;transition:.4s}
+.cell.f .tg{opacity:1}
+.wk{display:grid;grid-template-columns:150px 1fr;gap:20px;font-size:12px;color:var(--mute)}
+.wk div{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;text-align:center}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:6px}
+/* how */
+.how{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.how-top{text-align:center;max-width:780px;margin:0 auto 40px}
+.how-top .lead{margin:18px auto 0}
+.how-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.step{min-height:78vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .5s}
+.step.act{opacity:1}
+.step .num{font-weight:800;font-stretch:80%;font-size:56px;letter-spacing:-.03em;color:var(--coral);line-height:1}
+.step h3{font-size:clamp(34px,4vw,54px);margin:8px 0 14px}
+.step p{color:var(--mute);font-size:18px;max-width:420px}
+.step .mini{display:none}
+.how-phone{position:sticky;top:12vh;height:76vh;display:grid;place-items:center}
+.phone{width:min(330px,100%);aspect-ratio:9/18.5;max-height:72vh;border-radius:46px;background:var(--ink);padding:12px;box-shadow:0 50px 90px -40px rgba(58,21,52,.7),inset 0 0 0 2px #3b2d33;position:relative}
+.phone::before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:20px;background:#000;z-index:3}
+.screens{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:var(--bg)}
+.scr{position:absolute;inset:0;padding:58px 18px 18px;opacity:0;transform:scale(.96);transition:opacity .5s,transform .6s var(--ease);display:flex;flex-direction:column;gap:9px;font-size:13.5px}
+.scr.cur{opacity:1;transform:none}
+.sh{font-weight:800;font-size:22px;letter-spacing:-.03em;line-height:1.05;font-stretch:85%;margin-bottom:4px}
+.sh small{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin-bottom:6px;font-stretch:100%}
+.scr .x{opacity:0;transform:translateY(10px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.scr.on .x{opacity:1;transform:none}
+.scr.on .x:nth-child(2){transition-delay:.15s}.scr.on .x:nth-child(3){transition-delay:.45s}.scr.on .x:nth-child(4){transition-delay:.75s}.scr.on .x:nth-child(5){transition-delay:1.05s}.scr.on .x:nth-child(6){transition-delay:1.35s}.scr.on .x:nth-child(7){transition-delay:1.65s}
+.fld{background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 12px}
+.fld small{display:block;font-size:11px;color:var(--mute)}
+.fld b{font-weight:600}
+.fld b::after{content:"";display:inline-block;width:2px;height:14px;background:var(--coral);margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.blk .row{display:flex;justify-content:space-between;font-weight:600;margin-bottom:7px}
+.blk .row span{font-weight:500;color:var(--mute);font-size:12px}
+.bar{height:7px;border-radius:9px;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:9px;background:var(--plum);transition:width 1.1s var(--ease) .6s}
+.scr.on .bar i{width:var(--w)}
+.ml{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-weight:600}
+.ml i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#e3efe8;color:var(--leaf);display:grid;place-items:center;font-size:12px}
+.meal{background:#fff;border:1.5px solid var(--plum);border-radius:16px;overflow:hidden}
+.mimg{position:relative;height:96px}.mimg svg{width:100%;height:100%;display:block}
+.mimg span{position:absolute;left:10px;top:10px;background:var(--plum);color:#fff;font-size:11px;font-weight:700;padding:4px 8px;border-radius:99px}
+.mb{padding:10px 12px 12px}.mb b{display:block;line-height:1.25}.mb small{color:var(--mute);font-size:11.5px}
+.mlinks{display:flex;gap:8px;margin-top:8px}.mlinks a{font-size:12px;font-weight:700;color:var(--plum);background:var(--soft);padding:6px 10px;border-radius:99px}
+.mlinks a:first-child{background:var(--quince)}
+.ok-b{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;background:#e3efe8;color:var(--leaf);font-weight:700;font-size:12px;padding:6px 10px;border-radius:99px}
+.chat{display:flex;flex-direction:column;gap:8px}
+.bub{max-width:86%;padding:10px 12px;border-radius:16px 16px 16px 4px;background:#fff;border:1px solid var(--line);line-height:1.4}
+.bub.me{align-self:flex-end;background:var(--plum);color:#fff;border:0;border-radius:16px 16px 4px 16px}
+.opts{display:flex;gap:6px}
+.opts span{flex:1;text-align:center;padding:8px 2px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:12px;transition:.3s}
+.scr.on .opts span.pk{background:var(--coral);color:#fff;border-color:var(--coral);transition-delay:1.2s}
+.ring{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+.ring svg{width:70px;height:70px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:8}
+.ring .bg{stroke:var(--soft)}.ring .fg{stroke:var(--coral);stroke-linecap:round;stroke-dasharray:176;stroke-dashoffset:176;transition:stroke-dashoffset 1.4s var(--ease) .5s}
+.scr.on .ring .fg{stroke-dashoffset:50}
+.ring b{font-size:22px;display:block;line-height:1;font-weight:800}
+.ring span{font-size:12px;color:var(--mute)}
+.chg{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 12px;line-height:1.35}
+.chg i{font-style:normal;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font-weight:800;font-size:13px;flex:none;background:var(--soft);color:var(--plum)}
+.chg i.p{background:#e3efe8;color:var(--leaf)}.chg i.u{background:#fff1d6;color:#9a6b00}
+/* simulator */
+.sim{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:56px}
+.sim-l,.sim-r{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:30px}
+.sim-r{background:var(--plum);color:#fff;border:0;position:relative;overflow:hidden}
+.sim-r::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(242,193,78,.35),transparent 70%);right:-120px;top:-120px}
+.days{pointer-events:none;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:22px 0 18px}
+.day{min-width:0;aspect-ratio:.72;border-radius:18px;border:1.5px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:10px 4px;transition:.35s var(--ease);background:var(--bg)}
+
+.day b{font-size:13px}
+.day .em{font-size:28px;transition:transform .4s var(--ease)}
+.day.has{border-style:solid;border-color:transparent;background:var(--soft)}
+.day.has .em{animation:pop .45s var(--ease)}
+@keyframes pop{0%{transform:scale(.3) rotate(-20deg)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
+.day small{font-size:10.5px;color:var(--mute);text-align:center;line-height:1.1;min-height:2.2em}
+.pal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.pal button{display:flex;align-items:center;gap:10px;text-align:left;padding:11px 12px;border-radius:14px;border:1.5px solid var(--line);font-size:14.5px;font-weight:600;background:#fff;transition:.25s var(--ease);line-height:1.25}
+.pal button:hover{border-color:var(--plum)}
+.pal button .cb{width:22px;height:22px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;flex:none;font-size:13px;color:transparent;transition:.25s}
+.pal button .em2{font-size:18px}
+.pal button.sel{background:var(--plum);color:#fff;border-color:var(--plum)}
+.pal button.sel .cb{background:var(--quince);border-color:var(--quince);color:var(--plum)}
+.hint{font-size:13px;color:var(--mute);margin-top:14px}
+.cnt{display:flex;gap:26px;margin:4px 0 20px;position:relative}
+.cnt div b{font-size:56px;font-weight:800;font-stretch:80%;line-height:1;display:block;letter-spacing:-.04em}
+.cnt div span{font-size:13px;opacity:.75}
+.cnt div:nth-child(2) b{color:var(--quince)}
+.adj{list-style:none;display:flex;flex-direction:column;gap:8px;position:relative;min-height:180px}
+.adj li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:11px 14px;font-size:14.5px;line-height:1.4;animation:slin .5s var(--ease) both}
+.adj li b{color:var(--quince);font-weight:700;min-width:34px}
+@keyframes slin{from{opacity:0;transform:translateX(18px)}}
+.adj .empty{opacity:.7;background:none;border-style:dashed}
+.sim-note{font-size:12px;opacity:.6;margin-top:16px;position:relative}
+/* beliefs */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.bc{border-radius:30px;padding:30px;min-height:380px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;transition:transform .5s var(--ease)}
+.bc:hover{transform:translateY(-6px) rotate(-.6deg)}
+.bc h3{font-size:clamp(30px,3vw,40px);margin-bottom:10px}
+.bc p{font-size:16px;opacity:.85}
+.bc0{grid-column:1/-1;min-height:0;background:var(--plum);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.bc0:hover{transform:none}
+.bc0 h3{font-size:clamp(34px,3.6vw,52px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:10px 16px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-weight:600;font-size:15px;opacity:0;transform:translateY(12px) scale(.9);transition:.5s var(--ease)}
+.bc0.in .chips span{opacity:1;transform:none}
+.chips span.me{background:var(--quince);color:var(--plum);border-color:var(--quince)}
+.bc1{background:var(--quince);color:var(--plum)}
+.bc2{background:var(--coral);color:#fff}
+.bc3{background:var(--leaf);color:#fff}
+.dots7{display:flex;gap:10px;margin-bottom:28px}
+.dots7 i{width:34px;height:34px;border-radius:50%;background:rgba(58,21,52,.14);transform:scale(.4);transition:transform .5s var(--ease)}
+.bc1.in .dots7 i{transform:scale(1)}
+.dots7 i.lv{background:var(--plum)}
+.bc1.in .dots7 i.lv{animation:hb 1.6s ease-in-out 1s infinite}
+@keyframes hb{50%{transform:scale(1.18)}}
+.dots7 i:nth-child(2){transition-delay:.08s}.dots7 i:nth-child(3){transition-delay:.16s}.dots7 i:nth-child(4){transition-delay:.24s}.dots7 i:nth-child(5){transition-delay:.32s}.dots7 i:nth-child(6){transition-delay:.4s}.dots7 i:nth-child(7){transition-delay:.48s}
+.spark{width:100%;height:110px;margin-bottom:16px}
+.spark path{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2.2s var(--ease) .2s}
+.bc2.in .spark path{stroke-dashoffset:0}
+.spark text{fill:#fff;font-size:13px;font-weight:700;font-family:var(--sans);opacity:0;transition:opacity .5s 1.6s}
+.bc2.in .spark text{opacity:1}
+.spark circle{fill:var(--plum);opacity:0;transition:opacity .4s 1s}
+.bc2.in .spark circle{opacity:1}
+.grid28{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:22px}
+.grid28 i{aspect-ratio:1;border-radius:7px;background:rgba(255,255,255,.14);transition:background .3s}
+.grid28 i.on{background:var(--quince)}
+.grid28 i.half{background:rgba(242,193,78,.45)}
+/* quiz */
+.quiz-sec{background:var(--plum);color:#fff;overflow:hidden;padding-top:150px}
+.quiz-sec .eyebrow{color:rgba(255,255,255,.7)}
+.quiz-sec .lead{color:rgba(255,255,255,.75)}
+.qz{margin-top:44px;position:relative;min-height:600px}
+.stage{display:none}
+.stage.show{display:block;animation:stin .55s var(--ease)}
+@keyframes stin{from{opacity:0;transform:translateY(18px)}}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.intro h3{font-size:clamp(40px,5vw,72px)}
+.intro h3 em{color:var(--quince)}
+.intro p{opacity:.8;margin:18px 0 28px;max-width:460px}
+.intro .meta{display:flex;gap:18px;font-size:14px;opacity:.75;margin-top:18px}
+.fan{position:relative;height:420px}
+.fan .mc{position:absolute;left:50%;top:50%;width:220px;height:310px;margin:-155px 0 0 -110px;border-radius:24px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);transition:transform .7s var(--ease)}
+.fan .mc b{font-size:24px;font-weight:800;font-stretch:80%;line-height:1;letter-spacing:-.02em}
+.fan .mc small{font-size:12px;opacity:.75;margin-top:6px}
+.fan .mc .av{position:absolute;top:20px;left:20px;width:64px;height:64px}
+.fan .mc:nth-child(1){transform:rotate(-14deg) translate(-110px,14px)}
+.fan .mc:nth-child(2){transform:rotate(0) translateY(-12px);z-index:2}
+.fan .mc:nth-child(3){transform:rotate(14deg) translate(110px,14px)}
+.fan:hover .mc:nth-child(1){transform:rotate(-20deg) translate(-150px,20px)}
+.fan:hover .mc:nth-child(3){transform:rotate(20deg) translate(150px,20px)}
+.fan .mc .qm{position:absolute;right:18px;top:12px;font-weight:800;font-size:40px;opacity:.5}
+.qbox{max-width:640px;margin:0 auto;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:28px;padding:26px 26px 22px}
+.qtop{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.qback{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);display:grid;place-items:center;transition:.25s;flex:none}
+.qback:hover{background:rgba(255,255,255,.1)}
+.qback:disabled{opacity:.25;cursor:default}
+.qbar{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden}
+.qbar i{display:block;height:100%;background:var(--quince);border-radius:9px;transition:width .5s var(--ease)}
+.qn{font-size:14px;opacity:.7;font-variant-numeric:tabular-nums;min-width:38px;text-align:right}
+.qt{font-size:clamp(24px,2.6vw,32px);font-weight:700;font-stretch:85%;letter-spacing:-.03em;line-height:1.08;margin-bottom:10px}
+.qh{font-size:14px;opacity:.65;margin-bottom:16px;min-height:1.4em}
+.ops{display:flex;flex-direction:column;gap:8px}
+.op{display:flex;align-items:center;gap:14px;text-align:left;padding:12px 14px;border-radius:16px;line-height:1.35;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.14);font-size:16px;transition:.25s var(--ease);animation:stin .5s var(--ease) both}
+.op:focus-visible{outline:2px solid var(--quince);outline-offset:2px}
+.op:hover{background:rgba(255,255,255,.12);transform:translateX(4px)}
+.op .k{width:28px;height:28px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:14px;background:rgba(255,255,255,.1);flex:none;transition:.25s}
+.op.sel{background:#fff;color:var(--plum);border-color:#fff}
+.op.sel .k{background:var(--coral);color:#fff}
+.op:disabled{opacity:.4;cursor:default;transform:none}
+.qnext{margin-top:14px;display:flex;justify-content:flex-end}.qnext:empty{display:none}
+.qnext .btn[disabled]{opacity:.35;pointer-events:none}
+.proc{text-align:center;padding:80px 0}
+.orb{width:120px;height:120px;margin:0 auto 34px;border-radius:50%;background:conic-gradient(from 0deg,var(--quince),var(--coral),var(--rose),var(--quince));animation:sp 2.2s linear infinite;position:relative;filter:blur(.3px)}
+.orb::after{content:"";position:absolute;inset:10px;border-radius:50%;background:var(--plum)}
+.proc p{font-size:22px;font-weight:600;min-height:1.6em;transition:opacity .3s}
+.res{display:grid;grid-template-columns:400px 1fr;gap:50px;align-items:start}
+.flip{perspective:1600px;width:100%;max-width:400px;aspect-ratio:400/580;cursor:pointer;margin:0 auto}
+.flip-in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s var(--ease);animation:deal 1s var(--ease)}
+@keyframes deal{from{transform:translateY(40px) rotateY(180deg) scale(.85);opacity:0}}
+.flip.fl .flip-in{transform:rotateY(180deg)}
+.face{text-align:left;position:absolute;inset:0;border-radius:30px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;padding:28px;display:flex;flex-direction:column;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.front{color:var(--plum)}
+.front .top{display:flex;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.front .avw{flex:1;display:grid;place-items:center}
+.front .avw svg{width:62%;height:auto;animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px) rotate(2deg)}}
+.front .pn{font-size:44px;font-weight:800;font-stretch:78%;letter-spacing:-.035em;line-height:.95}
+.front .fs{font-weight:500;font-size:19px;line-height:1.3;letter-spacing:-.01em;margin-top:12px}
+.front .ft{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:14px;border-top:1.5px solid currentColor;font-size:13px;font-weight:600}
+.front .ft .lg{font-weight:800;font-size:20px;letter-spacing:-.05em}
+.fliphint{display:flex;margin:16px auto 0;align-items:center;gap:10px;padding:12px 20px;border-radius:99px;background:var(--quince);color:var(--plum);font-weight:700;font-size:15px;animation:hintp 1.8s ease-in-out infinite}
+.fliphint.seen{background:transparent;color:rgba(255,255,255,.75);border:1.5px solid rgba(255,255,255,.25);animation:none;font-size:13px;padding:9px 16px}
+@keyframes hintp{50%{transform:scale(1.05);box-shadow:0 0 0 8px rgba(242,193,78,.18)}}
+.flip.peek .flip-in{animation:deal 1s var(--ease),peek 1.4s var(--ease) 1.1s}
+@keyframes peek{30%{transform:rotateY(-28deg)}60%{transform:rotateY(8deg)}100%{transform:none}}
+.flip:not(.seen) .front .tap{display:none}
+.front .tap{position:absolute;right:20px;top:50%;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;writing-mode:vertical-rl;opacity:.55;animation:nud 2s ease-in-out infinite}
+@keyframes nud{50%{transform:translateX(-4px)}}
+.back{transform:rotateY(180deg);background:var(--paper);color:var(--ink)}
+.back h4{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin-bottom:12px}
+.back .bt{flex:1;overflow:auto;font-size:15px;line-height:1.55;padding-right:6px}
+.back .bt p{margin-bottom:10px}
+.back .bt p:last-child{font-weight:600;color:var(--plum)}
+.back .bk{font-size:12px;color:var(--mute);margin-top:10px;text-align:center}
+.det h3{font-size:clamp(34px,4vw,54px);margin-bottom:6px}
+.det .sub{opacity:.75;margin-bottom:22px}
+.trait{display:inline-flex;gap:10px;align-items:center;background:rgba(242,193,78,.14);border:1px solid rgba(242,193,78,.4);color:var(--quince);padding:8px 14px;border-radius:99px;font-size:14px;font-weight:600;margin-bottom:8px}
+.trait-d{font-size:14px;opacity:.75;margin-bottom:24px}
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dc{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px;opacity:0;transform:translateY(14px);transition:.6s var(--ease)}
+.dc.in{opacity:1;transform:none}
+.dc small{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;font-weight:700}
+.dc p{margin-top:6px;font-size:15px;line-height:1.45}
+.dc.w{grid-column:1/-1}
+.dc ul{margin:8px 0 0 18px;font-size:15px;line-height:1.5}
+.share{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.share .btn{white-space:normal}
+.share .btn-g{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.share .btn-g:hover{border-color:#fff}
+.amod{position:fixed;inset:0;z-index:150;background:rgba(29,20,24,.45);display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.amod.on{opacity:1;pointer-events:auto}
+.am-in{width:min(620px,100%);height:min(86vh,760px);background:var(--paper);border-radius:28px;display:flex;flex-direction:column;overflow:hidden;transform:translateY(20px) scale(.98);transition:transform .4s var(--ease);box-shadow:0 50px 100px -40px rgba(0,0,0,.6)}
+.amod.on .am-in{transform:none}
+.am-h{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.am-h b{display:block;font-size:19px;color:var(--plum)}.am-h span{font-size:13px;color:var(--mute)}
+.am-x{width:40px;height:40px;border-radius:50%;background:var(--soft);font-size:16px;flex:none}
+.am-b{flex:1;position:relative;background:#fff}.am-b iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.am-f{padding:10px 22px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);text-align:center}.am-f a{color:var(--plum);font-weight:700}
+@media(max-width:600px){.amod{padding:0;place-items:end center}.am-in{height:92vh;border-radius:24px 24px 0 0}}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:99px;font-size:14px;opacity:0;transition:.4s var(--ease);z-index:90;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.disc{font-size:12px;opacity:.5;margin-top:18px}
+/* founder */
+.fo{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.fcard{position:relative;perspective:1200px}
+.fcard-in{position:relative;border-radius:34px;overflow:hidden;aspect-ratio:3/4;transform-style:preserve-3d;transition:transform .2s linear;box-shadow:0 50px 90px -40px rgba(58,21,52,.6)}
+.fcard-in img{width:100%;height:100%;object-fit:cover}
+.fcard-in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(29,20,24,.75));pointer-events:none}
+.fcard .glare{position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,30%),rgba(255,255,255,.28),transparent 45%);pointer-events:none;z-index:2;mix-blend-mode:overlay}
+.fname{position:absolute;left:26px;right:26px;bottom:24px;color:#fff;z-index:3}
+.fname b{display:block;font-size:30px;font-weight:800;font-stretch:80%;letter-spacing:-.03em;line-height:1}
+.fname span{font-size:14px;opacity:.85}
+.fcard .rot{right:-40px;top:30px;z-index:4}
+.fcard .rot .core{background:var(--coral);color:#fff}
+.f-tag{position:absolute;left:-22px;top:46%;z-index:4;background:var(--quince);color:var(--plum);font-weight:800;padding:10px 16px;border-radius:14px;transform:rotate(-6deg);box-shadow:0 14px 30px -12px rgba(58,21,52,.5);font-size:15px}
+.fq{font-weight:500;font-size:clamp(22px,2.2vw,30px);line-height:1.3;letter-spacing:-.015em;color:var(--plum);margin:22px 0 34px;position:relative}
+.fq .wd{opacity:.15;transition:opacity .4s}
+.fq .wd.on{opacity:1}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:24px}
+.st{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:22px}
+.st b{display:block;font-size:64px;font-weight:800;font-stretch:78%;letter-spacing:-.04em;line-height:.9;color:var(--plum)}
+.st b sup{font-size:.45em;color:var(--coral);vertical-align:top;margin-left:2px}
+.st span{font-size:14px;color:var(--mute)}
+.inst{display:flex;gap:8px;flex-wrap:wrap}
+.inst span{padding:9px 14px;border-radius:99px;background:var(--soft);font-size:14px;font-weight:600}
+.inst span:first-child{background:transparent;color:var(--mute);font-weight:500;padding-left:0}
+/* offer */
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:stretch;margin-top:50px}
+.seats{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:34px;display:flex;flex-direction:column;justify-content:space-between}
+.seat-g{display:grid;grid-template-columns:repeat(10,1fr);gap:10px;margin:26px 0}
+.seat-g i{aspect-ratio:1;border-radius:50%;border:2px solid var(--plum);transform:scale(0);transition:transform .5s var(--ease)}
+.seat-g i.full{background:var(--plum)}
+.seat-g i.left{border-color:var(--coral);border-style:dashed}
+.seats.in .seat-g i.left{animation:seatp 1.6s ease-in-out 1.2s infinite}
+@keyframes seatp{50%{transform:scale(1.18);background:rgba(255,122,90,.15)}}
+.seat-c{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:var(--mute);margin-top:-12px;margin-bottom:18px}.seat-c b{color:var(--coral);font-size:15px}
+.seats.in .seat-g i{transform:scale(1)}
+.seat-g i:hover{background:var(--quince)}
+.seats p{color:var(--mute)}
+.seats b.big{font-size:clamp(34px,4vw,52px);font-weight:800;font-stretch:80%;letter-spacing:-.03em;line-height:1;display:block;color:var(--plum)}
+.ocard{background:var(--ink);color:#fff;border-radius:32px;padding:36px;position:relative;overflow:hidden}
+.ocard::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,90,.35),transparent 65%);right:-160px;top:-180px;animation:glow 8s ease-in-out infinite alternate}
+@keyframes glow{to{transform:translate(-60px,40px)}}
+.ocard .tag{display:inline-block;background:var(--quince);color:var(--plum);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:8px;position:relative}
+.ocard h3{font-size:44px;margin:16px 0 4px;position:relative}
+.ocard .pr{opacity:.7;margin-bottom:24px;position:relative}
+.ocard ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px;position:relative}
+.ocard li{display:flex;gap:12px;align-items:flex-start}
+.ocard li i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;font-style:normal;font-size:12px;margin-top:2px}
+.ocard .small{font-size:13px;opacity:.6;margin-top:14px;position:relative}
+.ocard .btn{position:relative}
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+.qa{border-top:1.5px solid var(--line)}
+.qa:last-child{border-bottom:1.5px solid var(--line)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;text-align:left;font-size:20px;font-weight:600}
+.qa button .pl{width:36px;height:36px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;transition:transform .4s var(--ease),background .3s}
+.qa.op2 button .pl{transform:rotate(45deg);background:var(--quince)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.qa.op2 .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden}
+.qa .ans p{padding:0 50px 24px 0;color:var(--mute)}
+/* close */
+.close{background:var(--coral);color:var(--plum);text-align:center;overflow:hidden;padding:140px 0}
+.close h2{font-size:clamp(56px,10vw,150px)}
+.close h2 em{color:#fff}
+.close p{font-size:19px;margin:24px 0 34px}
+.close .float-e{position:absolute;font-size:44px;animation:bob 6s ease-in-out infinite}
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:70px 0 40px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer .logo{color:#fff;font-size:40px}
+footer h5{color:#fff;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.legal{border-top:1px solid rgba(255,255,255,.12);margin-top:50px;padding-top:24px;font-size:12.5px;opacity:.7}
+/* responsive */
+@media(max-width:960px){
+.nav ul{display:none}
+.mbtn{display:block}
+.nav-r .btn{padding:11px 16px}
+.hero{padding-top:100px}
+.hero-grid,.prob-head,.sim,.intro,.res,.fo,.offer,.faq{grid-template-columns:1fr}
+.hero h1{font-size:clamp(44px,12vw,64px)}
+.hero-vis{display:none}
+.hero{padding-bottom:28px}
+.rot{width:96px;height:96px;right:2%}
+.tips{grid-template-columns:1fr}
+.tip{padding:14px 16px}.strip{margin-top:0}
+.tip .n{font-size:26px}
+.tip b{margin:0}
+.sec{padding:90px 0}
+.lanes{padding:24px 16px}
+.lane,.wk{grid-template-columns:1fr;gap:10px}
+.wk>span{display:none}
+.cell{height:40px;border-radius:8px;font-size:12px}
+.cells,.wk div{gap:3px}
+.how-grid{grid-template-columns:1fr;gap:0}
+.how-phone{display:none}
+.step{min-height:0;opacity:1;padding:40px 0;border-top:1px solid var(--line)}
+.step .mini{display:block;margin-top:24px}
+.step .mini .phone{margin:0 auto;width:280px;max-height:none}
+.bento{grid-template-columns:1fr}.bc0{grid-template-columns:1fr;gap:24px}.pal{grid-template-columns:1fr}
+.bc{min-height:320px}
+.fan{height:360px}
+.fan .mc{width:180px;height:260px;margin:-130px 0 0 -90px}
+.fan .mc:nth-child(1){transform:rotate(-12deg) translate(-80px,14px)}
+.fan .mc:nth-child(3){transform:rotate(12deg) translate(80px,14px)}
+.res{gap:34px}
+.dg{grid-template-columns:1fr}
+.fo{gap:50px}
+.fcard{max-width:420px;margin:0 auto;width:86%}
+.fcard .rot{right:-24px}
+.fgrid{grid-template-columns:1fr 1fr}
+.qa button{font-size:18px}
+}
+@media(max-width:520px){.sim-l,.sim-r{padding:22px 18px}.day{aspect-ratio:.6}.days{gap:4px}.day{border-radius:12px;padding:8px 2px}.day .em{font-size:22px}.day small{display:none}.st b{font-size:50px}.front .pn{font-size:38px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header><nav class="nav" id="nav">
+<a href="#top" class="logo" aria-label="aybi">ayb<span class="i">ı</span></a>
+<ul><li><a href="#profil">Profil testi</a></li><li><a href="#sistem">Nasıl çalışır</a></li><li><a href="#hafta">Haftanı kur</a></li><li><a href="#kurucu">Kurucu</a></li><li><a href="#sss">Sorular</a></li></ul>
+<div class="nav-r"><a class="btn btn-p" href="https://tally.so/r/BE7b81" target="_blank" rel="noopener">Başvur <span class="ar">→</span></a><button class="mbtn" id="mbtn" aria-label="Menüyü aç" aria-expanded="false"><i></i><i></i></button></div>
+</nav>
+<div class="msheet" id="msheet"><div class="ms-in">
+<a href="#profil">Profil testi <span>2 dk</span></a><a href="#sistem">Nasıl çalışır</a><a href="#hafta">Haftanı kur</a><a href="#kurucu">Kurucu <span>Dyt. Şule Güzelsoy</span></a><a href="#basvur">Erken katılım</a><a href="#sss">Sık sorulanlar</a>
+<a class="btn btn-p ms-cta" href="https://tally.so/r/BE7b81" target="_blank" rel="noopener">Erken katılım için başvur <span class="ar">→</span></a>
+</div></div></header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy">
+<span class="eyebrow"><i></i>Erken katılım açık · İlk 20 kişi</span>
+<h1 class="disp">Hayatın değişir.<br><em>Planın da.</em></h1>
+<p class="lead">Aybi; seyahatine, davetine, yoğun haftana göre <b>her hafta yeniden kurulan</b> kişisel beslenme planı ve takibi. Diyetisyen kontrolünde, tamamen online.</p>
+<div class="ctas">
+<a class="btn btn-p" href="https://tally.so/r/BE7b81" target="_blank" rel="noopener">Erken katılım için başvur <span class="ar">→</span></a>
+<a class="btn btn-g" href="#profil">Profilini keşfet · 2 dk</a>
+</div>
+<div class="trust"><img class="av" id="trustAv" alt=""><div><b>Dyt. Şule Güzelsoy</b> kurdu · 12 yıl, 1000'den fazla danışan</div></div>
+</div>
+<div class="hero-vis" aria-hidden="true">
+<div class="sun"></div><div class="dotc"></div>
+<div class="arch"><img src="hero.jpg" alt=""></div>
+<div class="notif"><div class="ni-h"><span class="ni-ic">a</span><b>Aybi</b><span>şimdi</span></div><p><b>Cuma doğum günün planlandı 🎂</b>Gün içi ritmini buna göre ayarladım. Masada yasak yok.</p></div>
+<div class="okpill"><i>✓</i>Planın bu haftaya göre hazır</div>
+</div>
+</div></section>
+<div class="wrap strip"><div class="tips">
+<div class="tip"><span class="n">01</span><b>Seni tanır</b><span>Kısa bir tanışmayla gerçek gününü öğrenir.</span></div>
+<div class="tip"><span class="n">02</span><b>Planını kurar</b><span>Sana özel plan, her gün kısa bir kontrol.</span></div>
+<div class="tip"><span class="n">03</span><b>Her hafta yeniler</b><span>Önündeki haftaya göre plan güncellenir.</span></div>
+</div></div>
+
+<div class="mqw" aria-hidden="true"><div class="mq"><div class="mq-t">
+<span>Yasak yok, <em>sıklık var</em> <i>✺</i> Zor gün <em>istisna değil</em> <i>✺</i> Tartı değil, <em>düzen</em> <i>✺</i> Sosyal hayatını <em>iptal etmeden</em> <i>✺</i> Her hafta <em>yeniden</em> <i>✺</i></span>
+<span>Yasak yok, <em>sıklık var</em> <i>✺</i> Zor gün <em>istisna değil</em> <i>✺</i> Tartı değil, <em>düzen</em> <i>✺</i> Sosyal hayatını <em>iptal etmeden</em> <i>✺</i> Her hafta <em>yeniden</em> <i>✺</i></span>
+</div></div></div>
+
+<!-- QUIZ -->
+<section class="quiz-sec sec" id="profil"><div class="wrap">
+<div class="qz" id="qz">
+<div class="stage show" id="stIntro"><div class="intro">
+<div>
+<span class="eyebrow r"><i></i>Profil testi</span>
+<h3 class="disp r" style="margin-top:16px">Senin Aybi profilin <em>hangisi?</em></h3>
+<p class="r d1">7 kısa soru. Sonunda davranış döngünü yakalayan, arkadaşına atmak isteyeceğin bir profil kartı. Teşhis değil; seni biraz daha iyi tanımanın eğlenceli yolu.</p>
+<button class="btn btn-q r d2" id="qStart">Testi başlat <span>→</span></button>
+<div class="meta r d3"><span>⏱ 2 dakika</span><span>🔒 Kayıt gerekmez</span><span>🎴 5 profil</span></div>
+</div>
+<div class="fan r d1" id="fan"></div>
+</div></div>
+<div class="stage" id="stQ"><div class="qbox">
+<div class="qtop"><button class="qback" id="qBack" aria-label="Geri">←</button><div class="qbar"><i id="qBar"></i></div><span class="qn" id="qN">1/7</span></div>
+<div class="qt" id="qT"></div><div class="qh" id="qH"></div>
+<div class="ops" id="qO"></div>
+<div class="qnext" id="qNext"></div>
+</div></div>
+<div class="stage" id="stP"><div class="proc"><div class="orb"></div><p id="pTxt">Cevaplarını okuyoruz…</p></div></div>
+<div class="stage" id="stR"><div class="res">
+<div style="text-align:center"><div class="flip" id="flip"><div class="flip-in"><div class="face front" id="cFront"></div><div class="face back" id="cBack"></div></div></div><button class="fliphint" id="flipHint">↻ Kartı çevir, arkasında seni anlattık</button></div>
+<div class="det" id="det"></div>
+</div></div>
+</div>
+</div></section>
+
+<!-- HOW -->
+<section class="how sec" id="sistem"><div class="wrap">
+<div class="how-top">
+<span class="eyebrow r">Nasıl çalışır</span>
+<h2 class="h2 disp r" style="margin-top:14px">Sadece bir liste değil. <em>Devam eden</em> bir sistem.</h2>
+<p class="lead r d1">Sana özel beslenme planın hazırlanır. Sonra her gün kısa bir kontrolle yanında oluruz ve planın her hafta, yaşadığın haftaya göre yeniden ayarlanır.</p>
+</div>
+<div class="how-grid">
+<div class="how-steps">
+<article class="step" data-i="0"><span class="num">01</span><h3 class="disp">Seni tanır.</h3><p>Ne zaman kalkıyorsun, öğlen nerede yiyorsun, en çok hangi saatte zorlanıyorsun? Plan senin gerçek gününden başlar.</p><div class="mini"></div></article>
+<article class="step" data-i="1"><span class="num">02</span><h3 class="disp">Planını hazırlar.</h3><p>Sana özel, ev ölçüsüyle bir beslenme planı: öğünlerin, tariflerin ve alternatiflerin hazır. Sabit bir liste değil; ritmine, sevdiklerine ve zor anlarına göre kurulur.</p><div class="mini"></div></article>
+<article class="step" data-i="2"><span class="num">03</span><h3 class="disp">Her gün 20 saniye.</h3><p>Uzun formlar yok. Tek dokunuşluk bir kontrol. Zor bir gün mü geçti? Kaldığın yerden devam etmenin yolu hemen gelir.</p><div class="mini"></div></article>
+<article class="step" data-i="3"><span class="num">04</span><h3 class="disp">Her hafta yenilenir.</h3><p>İşe yarayan kalır, zorlayan değişir. Önündeki haftada ne varsa plan ona göre hazırlanır.</p><div class="mini"></div></article>
+</div>
+<div class="how-phone"><div class="phone"><div class="screens" id="screens">
+<div class="scr" data-s="0"><div class="sh x"><small>Tanışma</small>Seni biraz tanıyalım</div>
+<div class="fld x"><small>Güne kaçta başlıyorsun?</small><b>07:30</b></div>
+<div class="fld x"><small>Öğlen genelde nerede yiyorsun?</small><b>Ofiste</b></div>
+<div class="fld x"><small>En çok zorlandığın an?</small><b>Akşam eve gelince</b></div>
+<div class="fld x"><small>Bu ay seyahat var mı?</small><b>2 kez, iş</b></div>
+<div class="fld x"><small>Vazgeçmek istemediğin şey?</small><b>Hafta sonu kahvaltısı</b></div></div>
+<div class="scr" data-s="1"><div class="sh x"><small>Salı · Bugünün planı</small>Planın hazır</div>
+<div class="ml x"><span>☀️ Kahvaltı · 08:00</span><i>✓</i></div>
+<div class="ml x"><span>🥗 Öğle · 13:00</span><i>✓</i></div>
+<div class="meal x"><div class="mimg"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice"><rect width="120" height="80" fill="#e9dccd"/><rect y="52" width="120" height="28" fill="#c9a98a"/><ellipse cx="60" cy="44" rx="40" ry="26" fill="#fffdf9"/><ellipse cx="60" cy="44" rx="31" ry="19" fill="#f4ede4"/><ellipse cx="50" cy="42" rx="13" ry="8" fill="#c9824b"/><ellipse cx="52" cy="40" rx="8" ry="4" fill="#dfa06a"/><circle cx="70" cy="36" r="5" fill="#e0603f"/><circle cx="76" cy="44" r="4.5" fill="#f2c14e"/><circle cx="68" cy="49" r="4" fill="#e0603f"/><path d="M58 52c6-6 14-6 20-2-6 4-14 6-20 2z" fill="#5e8f4e"/><path d="M40 50c4-5 10-5 14-2-4 3-10 4-14 2z" fill="#7fae5e"/><circle cx="96" cy="30" r="8" fill="#fffdf9"/><circle cx="96" cy="30" r="5.5" fill="#f3efe6"/></svg><span>Akşam · 19:30</span></div><div class="mb"><b>Fırında sebzeli tavuk, yoğurtlu salata</b><small>25 dk · ev ölçüsüyle porsiyon</small><div class="mlinks"><a>Tarifi gör →</a><a>Dışarıdaysan →</a></div></div></div>
+<div class="ok-b x">✓ Diyetisyen kontrolünde</div></div>
+<div class="scr" data-s="2"><div class="sh x"><small>21:04 · WhatsApp</small>Günlük kontrol</div>
+<div class="chat x"><div class="bub">Bugün nasıl geçti? Birini seçmen yeterli.</div></div>
+<div class="opts x"><span>😌 İyi</span><span>🙂 İdare</span><span class="pk">😵‍💫 Zor</span></div>
+<div class="chat x"><div class="bub me">Zor. Toplantı uzadı, akşam toparlayamadım.</div></div>
+<div class="chat x"><div class="bub">Olur böyle günler, hiçbir şey bozulmadı. Yarın kaldığın yerden. Akşam için küçük bir hazırlık hatırlatması koydum.</div></div></div>
+<div class="scr" data-s="3"><div class="sh x"><small>Pazar · Haftalık not</small>Yeni haftan hazır</div>
+<div class="ring x"><svg viewBox="0 0 70 70"><circle class="bg" cx="35" cy="35" r="28"/><circle class="fg" cx="35" cy="35" r="28"/></svg><div><b>5 / 7</b><span>gün düzende kaldın</span></div></div>
+<div class="chg x"><i class="u">↻</i><div>Akşam stratejisi senin saatine göre güncellendi</div></div>
+<div class="chg x"><i class="p">+</i><div>Cuma doğum günü yemeği planlandı</div></div>
+<div class="chg x"><i>−</i><div>Seni zorlayan bir alışkanlık sadeleştirildi</div></div></div>
+</div></div></div>
+</div>
+
+<!-- SIMULATOR -->
+<div id="hafta" class="sim">
+<div class="sim-l r">
+<span class="eyebrow">Dene</span>
+<h3 class="disp" style="font-size:clamp(32px,3.4vw,46px);margin-top:10px">Önündeki haftada <em style="color:var(--coral)">neler var?</em></h3>
+<p style="color:var(--mute);margin-top:8px">Bu hafta sende olanları işaretle. Aybi'nin planı nasıl ayarladığını sağda gör.</p>
+<div class="pal" id="pal"></div>
+<div class="days" id="days"></div>
+</div>
+<div class="sim-r r d1">
+<span class="eyebrow" style="color:rgba(255,255,255,.7);position:relative">Aybi bu haftayı böyle karşılar</span>
+<div class="cnt" style="margin-top:16px"><div><b id="nAdj">0</b><span>ayar</span></div><div><b>0</b><span>yasak</span></div></div>
+<ul class="adj" id="adj"></ul>
+<p class="sim-note">Örnek gösterim. Gerçek planın tanışma sonrası sana göre hazırlanır.</p>
+</div>
+</div>
+</div></section>
+
+<!-- BELIEFS -->
+<section class="sec"><div class="wrap">
+<h2 class="h2 disp r" style="max-width:1000px">Bildiğin diyetlerden farkı: <em>tamamen sana özel.</em></h2>
+<div class="bento">
+<div class="bc bc0 r" id="bc0"><div><h3 class="disp">Hazır liste yok.<br>Senin planın var.</h3><p>Plan; saatlerine, sevdiklerine, zorlandığın anlara ve önündeki haftaya göre sıfırdan kurulur. İki kişinin planı birbirine benzemez.</p></div>
+<div class="chips"><span>⏰ 07:30 kalkış</span><span>🏢 Öğle ofiste</span><span>🌙 Akşam zor saat</span><span>🥐 Hafta sonu kahvaltısı vazgeçilmez</span><span>✈️ Ayda 2 seyahat</span><span>🏃 Salı-Perşembe spor</span><span class="me">= senin planın</span></div></div>
+<div class="bc bc1 r" id="bc1"><div><div class="dots7"><i></i><i class="lv"></i><i></i><i></i><i></i><i class="lv"></i><i></i></div></div><div><h3 class="disp">Yasak yok, sıklık var.</h3><p>Sevdiğin şeyi bırakmazsın. Ne kadar sık ve hangi günle dengeleneceği planın içinde.</p></div></div>
+<div class="bc bc2 r d1" id="bc2"><svg class="spark" viewBox="0 0 300 110" preserveAspectRatio="none"><path d="M5,40 C40,38 60,34 90,38 S120,92 140,90 S170,46 200,40 S260,30 295,26"/><circle cx="140" cy="90" r="7"/><text x="154" y="104">zor gün</text><text x="244" y="18">devam</text></svg><div><h3 class="disp">Zor gün istisna değil.</h3><p>Seyahat, davet, regl dönemi, yoğun proje haftası. Hepsi planın parçası, önceden hazırlanır.</p></div></div>
+<div class="bc bc3 r d2" id="bc3"><div class="grid28" id="g28"></div><div><h3 class="disp">Tartı değil, düzen.</h3><p>Kalori saymazsın, tartıyla yaşamazsın. Hedef, sürdürebileceğin bir düzen.</p></div></div>
+</div>
+</div></section>
+
+<!-- PROBLEM -->
+<section class="sec"><div class="wrap">
+<div class="prob-head">
+<h2 class="h2 disp r">Diyetler pazartesi başlar, <em>ilk seyahatte</em> biter.</h2>
+<p class="lead r d1">Sorun ne yiyeceğini bilmemek değil. Sabit bir plan, değişen bir hayata dayanamıyor. Aybi zor hafta gelmeden planı ona göre ayarlar; böylece “yeniden başlamak” zorunda kalmazsın.</p>
+</div>
+<div class="lanes r" id="lanes">
+<div class="lane a"><div class="lane-l"><b>Sabit plan</b><span>Bir kez yazılır</span></div><div class="cells" id="laneA"></div></div>
+<div class="lane b"><div class="lane-l"><b>Aybi</b><span>Her hafta ayarlanır</span></div><div class="cells" id="laneB"></div></div>
+<div class="wk"><span></span><div id="wkn"></div></div>
+<div class="legend"><span><i style="background:var(--leaf)"></i>Planda</span><span><i style="background:var(--quince)"></i>Zor hafta, plan ayarlandı</span><span><i style="background:#ddd3cc"></i>Kopuş</span><span>Temsili gösterim</span></div>
+</div>
+</div></section>
+
+<!-- FOUNDER -->
+<section class="sec" id="kurucu"><div class="wrap fo">
+<div class="fcard r" id="fcard">
+<div class="fcard-in" id="fcardIn"><img id="fimg" src="founder.jpg" alt="Dyt. Şule Güzelsoy"><div class="glare"></div><div class="fname"><b>Dyt. Şule Güzelsoy</b><span>Kurucu, Aybi</span></div></div>
+<div class="rot"><svg viewBox="0 0 120 120"><defs><path id="c2" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#c2" textLength="290" lengthAdjust="spacing">kurucu · diyetisyen · aybi ·</textPath></text></svg><span class="core">✦</span></div>
+<div class="f-tag">Merhaba 👋</div>
+</div>
+<div>
+<span class="eyebrow r">Kurucu</span>
+<h2 class="h2 disp r" style="margin-top:14px">Aybi'yi bir <em>diyetisyen</em> kurdu.</h2>
+<p class="fq" id="fq">“12 yılda şunu gördüm: insanlar ne yiyeceğini biliyor. Zorlandıkları an, hayatın plana uymadığı an. Aybi'yi o anlar için kurduk.”</p>
+<div class="stats r" id="stats"><div class="st"><b data-c="12">0</b><span>yıl birebir danışan deneyimi</span></div><div class="st"><b data-c="1000">0</b><span>danışanla çalışıldı</span></div></div>
+<div class="inst r d1"><span>Deneyim:</span><span>Etiler Memorial</span><span>Nutricia</span><span>Mass Sport</span></div>
+</div>
+</div></section>
+
+<!-- OFFER -->
+<section class="sec" id="basvur" style="padding-top:40px"><div class="wrap">
+<span class="eyebrow r"><i></i>Erken katılım</span>
+<h2 class="h2 disp r" style="margin-top:14px;max-width:900px">İlk <em>20 kişiyle</em> başlıyoruz.</h2>
+<div class="offer">
+<div class="seats r" id="seats"><div><b class="big" id="seatBig">Son 6 yer</b><div class="seat-g" id="seatG"></div><div class="seat-c"><span id="seatTxt">14/20 başvuru alındı</span><b id="seatLeft">6 yer kaldı</b></div><p>Aybi'yi ilk kullanacak 20 kişiye özel erken katılım fiyatı ve kurucumuzla daha yakın bir başlangıç. Başvurunu değerlendirip 24 saat içinde WhatsApp'tan dönüyoruz.</p></div></div>
+<div class="ocard r d1"><span class="tag">Erken katılım</span><h3 class="disp">Aybi Takip</h3><p class="pr">Aylık · erken katılım fiyatı başvurudan sonra paylaşılır</p>
+<ul><li><i>✓</i>Sana özel başlangıç değerlendirmesi ve plan</li><li><i>✓</i>Her gün kısa WhatsApp kontrolü</li><li><i>✓</i>Her hafta güncellenen plan ve haftalık not</li><li><i>✓</i>Seyahat, davet ve yoğun haftalar için önceden hazırlık</li><li><i>✓</i>Sağlık durumun varsa diyetisyen değerlendirmesi</li></ul>
+<a class="btn btn-q" href="https://tally.so/r/BE7b81" target="_blank" rel="noopener">Erken katılım için başvur <span>→</span></a>
+<p class="small">İlk 14 gün koşulsuz iade · İstediğin ay bırakabilirsin</p></div>
+</div>
+</div></section>
+
+<!-- FAQ -->
+<section class="sec" id="sss" style="padding-top:40px"><div class="wrap faq">
+<div><span class="eyebrow r">Sorular</span><h2 class="h2 disp r" style="margin-top:14px">Aklında <em>kalmasın.</em></h2></div>
+<div id="faq"></div>
+</div></section>
+
+<!-- CLOSE -->
+<section class="close"><div class="wrap" style="position:relative">
+<span class="float-e" style="left:4%;top:-20px">✺</span><span class="float-e" style="right:6%;bottom:10px;animation-delay:-2s">✦</span>
+<h2 class="disp r">Bu kez sadece başlama. <em>Devam et.</em></h2>
+<p class="r d1">Başvuru 2 dakika. Uygunluğuna bakıp 24 saat içinde dönüyoruz.</p>
+<a class="btn btn-p r d2" href="https://tally.so/r/BE7b81" target="_blank" rel="noopener">Erken katılım için başvur <span class="ar">→</span></a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a href="#top" class="logo" aria-label="aybi">ayb<span class="i">ı</span></a><p style="margin-top:14px;max-width:280px">Her hafta yeniden ayarlanan kişisel beslenme takibi. Diyetisyen kontrolünde, online.</p></div>
+<div><h5>Aybi</h5><ul><li><a href="#sistem">Nasıl çalışır</a></li><li><a href="#profil">Profil testi</a></li><li><a href="#kurucu">Kurucu</a></li></ul></div>
+<div><h5>Destek</h5><ul><li><a href="#sss">Sık sorulanlar</a></li><li><a href="#basvur">Erken katılım</a></li></ul></div>
+<div><h5>Yasal</h5><ul><li><a href="#">KVKK aydınlatma metni</a></li><li><a href="#">Satış ve iade koşulları</a></li></ul></div>
+</div>
+<p class="legal">© 2026 Aybi · Online beslenme danışmanlığı. Tıbbi tanı ve tedavinin yerine geçmez. Profil testi eğlence ve farkındalık amaçlıdır; sağlık değerlendirmesi değildir.</p>
+</div></footer>
+<div class="toast" id="toast"></div>
+<div class="amod" id="amod" role="dialog" aria-modal="true" aria-label="Erken katılım başvurusu"><div class="am-in">
+<div class="am-h"><div><b>Erken katılım başvurusu</b><span>2 dakika · 24 saat içinde WhatsApp'tan dönüyoruz</span></div><button class="am-x" id="amx" aria-label="Kapat">✕</button></div>
+<div class="am-b"><iframe id="amf" title="Aybi başvuru formu" loading="lazy"></iframe></div>
+<div class="am-f">Form açılmadıysa <a id="amalt" target="_blank" rel="noopener">yeni sekmede aç →</a></div>
+</div></div>
+
+<script>
+document.documentElement.classList.add('js');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const TALLY='https://tally.so/r/BE7b81';
+/* progress + nav */
+const prog=$('#prog'),nav=$('#nav');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight))+')';nav.classList.toggle('sh',h.scrollTop>20);lanesTick();},{passive:true});
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.18});
+$$('.r,.bc,.seats').forEach(el=>io.observe(el));
+$$('.chips span').forEach((c,i)=>c.style.transitionDelay=(i*.12+.2)+'s');
+$('#trustAv').src=$('#fimg').src;
+
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+/* lanes */
+const LA=$('#laneA'),LB=$('#laneB');
+for(let i=1;i<=12;i++){
+ let a='',b='',ta='',tb='',ea='',eb='';
+ if(i===4){a='br';ea='✈️';ta='<span class="tg">Seyahat</span>';b='ev';eb='✈️';tb='<span class="tg">Ayarlandı</span>';}
+ else if(i>4){a='br';}
+ if(i===8){b='ev';eb='🎂';tb='<span class="tg">Davet</span>';}
+ if(i===11){b='ev';eb='💼';}
+ LA.insertAdjacentHTML('beforeend',`<div class="cell ${a}" data-i="${i}">${ea}${ta}</div>`);
+ LB.insertAdjacentHTML('beforeend',`<div class="cell ${b}" data-i="${i}">${eb}${tb}</div>`);
+ $('#wkn').insertAdjacentHTML('beforeend',`<span>${i}.</span>`);
+}
+const lanesEl=$('#lanes'),cellsAll=$$('#lanes .cell');
+function lanesTick(){}
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();for(let n=1;n<=12;n++)setTimeout(()=>cellsAll.forEach(c=>{if(+c.dataset.i===n)c.classList.add('f')}),RM?0:n*110);}}),{threshold:.25}).observe(lanesEl);
+
+/* how: sticky phone */
+const scrs=$$('#screens .scr'),steps=$$('.step');
+steps.forEach((s,i)=>{const ph=document.createElement('div');ph.className='phone';const sc=document.createElement('div');sc.className='screens';const cl=scrs[i].cloneNode(true);cl.classList.add('cur');sc.appendChild(cl);ph.appendChild(sc);s.querySelector('.mini').appendChild(ph);});
+function showScr(i){scrs.forEach((s,j)=>{s.classList.toggle('cur',j===i);s.classList.remove('on');});requestAnimationFrame(()=>requestAnimationFrame(()=>scrs[i].classList.add('on')));steps.forEach((s,j)=>s.classList.toggle('act',j===i));}
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){showScr(+e.target.dataset.i);const m=e.target.querySelector('.mini .scr');m.classList.remove('on');requestAnimationFrame(()=>requestAnimationFrame(()=>m.classList.add('on')));}}),{rootMargin:'-40% 0px -40% 0px'});
+steps.forEach(s=>sio.observe(s));showScr(0);
+
+/* simulator */
+const EVT={yogun:{e:"💼",n:"Salı geç biten toplantı",d:1,t:"Hazırlıksız gün planı devrede: o akşam en pratik seçenek önceden belli."},spor:{e:"🏃",n:"Çarşamba antrenman",d:2,t:"Öğün saatleri antrenman saatine göre kaydırılır."},regl:{e:"🌙",n:"Perşembe regl dönemi",d:3,t:"Daha esnek bir ritim; tatlı isteğine önceden yer açılır."},davet:{e:"🎂",n:"Cuma doğum günü",d:4,t:"Davet günü planlandı. Gün içi ritim buna göre ayarlanır; masada yasak yok."},disari:{e:"🍽️",n:"Cumartesi dışarıda yemek",d:5,t:"Menüye sınav gibi bakmaman için basit bir dışarıda yemek rehberi."},yol:{e:"🚗",n:"Pazar uzun yol",d:6,t:"Bir gün önceden hazırlık mesajı ve yolda pratik öğün stratejisi."}};
+const DN=["Pzt","Sal","Çar","Per","Cum","Cmt","Paz"];
+const on=new Set(["yogun","davet","yol"]);let last=null;
+const pal=$('#pal'),days=$('#days'),adj=$('#adj');
+pal.innerHTML=Object.entries(EVT).map(([k,v])=>`<button data-k="${k}" aria-pressed="false"><span class="cb">✓</span><span class="em2">${v.e}</span><span>${v.n}</span></button>`).join('');
+pal.onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);last=on.has(k)?EVT[k].d:null;drawSim();};
+function drawSim(){[...pal.children].forEach(b=>{const o=on.has(b.dataset.k);b.classList.toggle('sel',o);b.setAttribute('aria-pressed',o);});
+ const byDay=DN.map((_,i)=>Object.entries(EVT).find(([k,v])=>v.d===i&&on.has(k)));
+ days.innerHTML=DN.map((d,i)=>{const x=byDay[i];return `<div class="day ${x?'has':''}"><b>${d}</b><span class="em" ${i===last?'':'style="animation:none"'}>${x?x[1].e:'·'}</span><small>${x?'ayarlandı':''}</small></div>`}).join('');
+ const items=byDay.map((x,i)=>x?{d:DN[i],t:x[1].t}:null).filter(Boolean);
+ $('#nAdj').textContent=items.length;
+ adj.innerHTML=items.length?items.map((x,j)=>`<li style="animation-delay:${j*.07}s"><b>${x.d}</b><span>${x.t}</span></li>`).join(''):'<li class="empty">Sakin bir hafta mı? Plan da sakin. Soldan haftanda olanları işaretle.</li>';}
+drawSim();
+
+/* beliefs grid */
+const g28=$('#g28');const pat="1111011111101111111111101111".split('');
+g28.innerHTML=pat.map(()=>'<i></i>').join('');
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();[...g28.children].forEach((c,i)=>setTimeout(()=>c.classList.add(pat[i]==='1'?'on':'half'),RM?0:i*70));}}),{threshold:.4}).observe(g28);
+
+/* founder: tilt, counters, quote words */
+const fc=$('#fcard'),fci=$('#fcardIn');
+fc.addEventListener('pointermove',e=>{if(RM||e.pointerType!=='mouse')return;const r=fci.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;fci.style.transform=`rotateY(${(x-.5)*12}deg) rotateX(${(.5-y)*10}deg)`;fci.style.setProperty('--gx',x*100+'%');fci.style.setProperty('--gy',y*100+'%');});
+fc.addEventListener('pointerleave',()=>{fci.style.transform='';});
+const fq=$('#fq');fq.innerHTML=fq.textContent.split(' ').map(w=>`<span class="wd">${w}</span>`).join(' ');
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();[...fq.children].forEach((w,i)=>setTimeout(()=>w.classList.add('on'),RM?0:i*90));}}),{threshold:.6}).observe(fq);
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();$$('#stats b').forEach(b=>{const t=+b.dataset.c,t0=performance.now(),D=RM?0:1600;(function f(now){const p=D?Math.min(1,(now-t0)/D):1,v=Math.round(t*(1-Math.pow(1-p,3)));b.innerHTML=v.toLocaleString('tr-TR')+'<sup>+</sup>';if(p<1)requestAnimationFrame(f);})(t0);});}}),{threshold:.5}).observe($('#stats'));
+/* seats */
+/* Gerçek başvuru sayısına göre güncelle */
+const SEATS_TOTAL=20,SEATS_FILLED=14,left=SEATS_TOTAL-SEATS_FILLED;
+$('#seatG').innerHTML=Array.from({length:SEATS_TOTAL},(_,i)=>`<i class="${i<SEATS_FILLED?'full':'left'}" style="transition-delay:${i*.04}s"></i>`).join('');
+$('#seatBig').textContent=`Son ${left} yer`;$('#seatTxt').textContent=`${SEATS_FILLED}/${SEATS_TOTAL} başvuru alındı`;$('#seatLeft').textContent=`${left} yer kaldı`;
+
+/* menu */
+const mb=$('#mbtn');mb.onclick=()=>{const o=document.body.classList.toggle('menu-open');mb.setAttribute('aria-expanded',o);};
+$('#msheet').addEventListener('click',e=>{if(e.target.closest('a')||e.target.id==='msheet'){document.body.classList.remove('menu-open');mb.setAttribute('aria-expanded',false);}});
+/* apply modal: Tally embed inside the site */
+const amod=$('#amod'),amf=$('#amf');
+function openApply(url){const u=new URL(url),q=u.searchParams;q.set('transparentBackground','1');q.set('hideTitle','1');q.set('dynamicHeight','0');
+ const emb='https://tally.so/embed/BE7b81?'+q.toString();if(amf.src!==emb)amf.src=emb;$('#amalt').href=url;amod.classList.add('on');document.body.style.overflow='hidden';}
+function closeApply(){amod.classList.remove('on');document.body.style.overflow='';}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="https://tally.so/r/"]');if(!a||a.id==='amalt')return;e.preventDefault();document.body.classList.remove('menu-open');openApply(a.href);});
+$('#amx').onclick=closeApply;amod.addEventListener('click',e=>{if(e.target===amod)closeApply();});addEventListener('keydown',e=>{if(e.key==='Escape')closeApply();});
+/* faq */
+const FAQ=[["Aybi nasıl çalışıyor?","Kısa bir başvuru ve tanışma formundan sonra planın hazırlanır. Her gün WhatsApp'tan tek dokunuşluk bir kontrol gelir, her hafta planın yaşadığın haftaya göre güncellenir."],["Planımı kim hazırlıyor?","Planın diyetisyen kontrolünde hazırlanır. Sağlık durumu gerektiren başvurular ayrıca değerlendirilir."],["Planım ne zaman gelir?","Tanışma formunu tamamladıktan sonra en geç 48 saat içinde."],["Her gün mesajlara cevap vermek zorunda mıyım?","Hayır. Kontroller birkaç saniyelik ve destek için var, ödev değil. Cevap vermediğin günler plan bozulmuş sayılmaz."],["Herkes için uygun mu?","18 yaş altı, hamilelik dönemi ve çok kısa sürede çok kilo verme beklentisi için uygun değil. Emzirme, yeme bozukluğu geçmişi ya da ciddi bir sağlık durumu varsa başvurun ayrıca değerlendirilir."],["Memnun kalmazsam?","İlk 14 gün içinde sebep sormadan ücretinin tamamını iade ediyoruz. Sonrasında da istediğin ay bırakabilirsin."]];
+$('#faq').innerHTML=FAQ.map((q,i)=>`<div class="qa r ${i===0?'op2':''}"><button aria-expanded="${i===0}"><span>${q[0]}</span><span class="pl">+</span></button><div class="ans"><div><p>${q[1]}</p></div></div></div>`).join('');
+$$('#faq .qa').forEach(el=>{io.observe(el);el.querySelector('button').onclick=()=>{const o=el.classList.toggle('op2');el.querySelector('button').setAttribute('aria-expanded',o);};});
+
+/* ===== QUIZ ===== */
+const P={P:"Motivasyon Perisi",D:"Dolap Dedektifi",K:"Koşturmaca Kraliçesi",T:"Takım Oyuncusu",G:"Sosyal Gurme"};
+const TR={sk:["Sapınca Kopma Riski","Tek bir aksak gün, bütün haftayı bırakma sebebine dönüşebiliyor."],hs:["Hızlı Sonuç Baskısı","Sonucu hemen görmek isteyince sabır en zor kısım oluyor."],gi:["Görünür İlerleme İhtiyacı","İlerlediğini gördüğünde devam etmek senin için çok daha kolay."],hz:["Hazırlıksızlık Riski","Niyet var; ama hazırlık olmayınca gün başka yöne akabiliyor."],hv:["Günlük Hesap Verebilirlik İhtiyacı","Biri sorduğunda, sen de daha kolay devam ediyorsun."],se:["Sosyal Esneklik İhtiyacı","Planın sofraya, davete ve buluşmaya yer açması gerekiyor."],as:["Akşam Savunması İhtiyacı","Günün en zor saati akşam; onu önceden kurmak işini kolaylaştırır."],ky:["Kısıtlayıcı Yöntem Riski","Sonuç gecikince daha sert yöntemler cazip görünebiliyor. Oysa kalıcı olan, sürdürebildiğin."],tg:["Toparlanma Gücü","Aksadığında kaldığın yerden devam edebiliyorsun. Bu büyük bir avantaj."]};
+const SAME={D:"as",G:"se",K:"hz",T:"hv",P:"hs"};
+const QS=[
+{t:"Kilo verme konusunda hangisi sana daha yakın?",o:[["Daha önce birkaç kez denedim ama sürdüremedim.",{T:2,P:1,sk:1}],["Başlayınca iyi gidiyorum, sonra düzenim bozuluyor.",{P:2,T:1,sk:1}],["Ne yapmam gerektiğini biliyorum ama bir türlü başlayamıyorum.",{T:2,K:1,hv:1}],["Daha önce ciddi bir program uygulamadım.",{T:1,K:1,hv:1}],["Şu an bir şeyler yapıyorum ama istediğim sonucu alamıyorum.",{P:2,gi:1,hs:1}]]},
+{t:"Daha düzenli beslenmenin önüne en çok ne geçiyor?",m:2,o:[["Akşam gelen açlık ve tatlı isteği",{D:3,as:2},"ev"],["İş, okul veya günlük koşturmaca",{K:3,hz:1},"bz"],["Ne hazırlayacağımı bilememek",{K:2,T:1,hz:2},"bz"],["Hafta sonu, davet veya dışarıda yemek",{G:3,se:2},"so"],["Birkaç gün sonra motivasyonumun düşmesi",{P:2,T:1,sk:1}],["Çok hızlı sonuç görmek istemem",{P:2,hs:2}]]},
+{t:"Bir gün istediğin gibi gitmediğinde genellikle ne yaparsın?",o:[["Sonraki öğünde kaldığım yerden devam ederim.",{tg:2}],["“Bugün zaten bozuldu” deyip günü bırakırım.",{P:1,T:1,sk:3}],["Birkaç gün uzaklaşıp sonra yeniden başlamaya çalışırım.",{T:2,sk:3}],["Kendime kızarım ve motivasyonum düşer.",{T:1,P:1,sk:2}],["Nasıl toparlayacağımı bilemem.",{T:2,hv:2,sk:2}]]},
+{t:"En çok hangi anlarda kontrolü kaybettiğini hissediyorsun?",m:2,o:[["Akşam eve geldiğimde",{D:3,as:2},"ev"],["Tatlı veya atıştırmalık gördüğümde",{D:2,as:1},"ev"],["Çok yoğun ve yorgun olduğumda",{K:2,D:1,hz:1},"bz"],["Arkadaşlarımla veya ailemle dışarıdayken",{G:3,se:2},"so"],["Tartıda istediğim sonucu göremediğimde",{P:2,gi:2,hs:1}],["Evde hazırlıklı hiçbir şey olmadığında",{K:3,hz:2},"bz"]]},
+{t:"Bir destek sistemi senin için en çok ne yapsın isterdin?",o:[["Her gün kısa bir şekilde beni kontrol etsin.",{T:3,hv:2},"sp"],["Zorlandığım anda ne yapacağımı söylesin.",{T:2,sk:1},"sp"],["Bana net hedefler versin.",{P:1,T:1,hv:1}],["İlerlememi görünür hale getirsin.",{P:1,gi:3}],["Günlük hayatıma göre planı değiştirsin.",{K:2,G:1,hz:1}]]},
+{t:"Sonuçları istediğin hızda göremediğinde ne olur?",o:[["Sabırlı olur ve devam ederim.",{tg:2}],["Biraz motivasyonum düşer ama bırakmam.",{P:1,hs:1}],["Daha sert bir yöntem aramaya başlarım.",{P:3,hs:3,ky:2}],["Programın işe yaramadığını düşünürüm.",{P:2,hs:2,gi:1}],["Tartıya veya ölçülere çok sık bakarım.",{P:1,gi:3}]]},
+{t:"Bu kez en çok neyin farklı olmasını istiyorsun?",o:[["Kilo vermeye başlayıp devam edebilmek",{P:2,T:1,sk:1}],["Sağlıklı beslenmeyi hayatıma gerçekten uydurmak",{K:2,hz:1}],["Aç kalmadan ve kendimi kısıtlanmış hissetmeden ilerlemek",{P:1,ky:2}],["Verdiğim kiloyu yeniden almamak",{T:1,sk:2}],["Bu süreci tek başıma yürütmemek",{T:3,hv:2},"sp"]]}];
+const PR={
+P:{c:"#f2c14e",fg:"#3a1534",f:"Başlayınca sende ışık yanıyor. Mesele, o ışığı sönmeden taşımakta.",b:["Senin meselen başlamak değil. Karar verdiğinde moda girebiliyorsun. Hatta ilk günlerde senden hızlısı zor bulunur.","Ama sonra gerçek hayat geliyor. Tartı hemen oynamıyor, aynı heyecan birkaç gün sonra biraz azalıyor, bir gün aksayınca da insanın içinden “tamam ya, yine olmadı” geçebiliyor.","Haklısın. Sürekli yeniden başlamak da yorucu. İnsan her seferinde kendini sıfırdan ikna etmek zorunda kalınca bir noktada sıkılıyor.","Aybi ilk haftanda seni tekrar tekrar başa döndürmemeye odaklanacak. Bir gün aksadığında sana “baştan başla” demek yerine, kaldığın yerden nasıl devam edeceğini göstereceğiz."],s:"Harekete geçebilmen. Bir şeye karar verdiğinde enerjini hızlıca toparlayabiliyor ve o ilk kıvılcımı yakabiliyorsun.",r:"İlk heyecan azalınca veya sonuç hemen görünmeyince “galiba yine olmadı” hissi gelebilir.",w:"Başlangıç motivasyonunu kısa süreli bir gaz olmaktan çıkarıp, devam edebileceğin bir ritme çevirmek.",h:["Haftaya yayılan kısa mesajlarla odağını hatırlatır.","Küçük aksamalarda “her şey bozuldu” hissini durdurur.","Haftalık notta ilerlemeni görünür hale getirir."]},
+D:{c:"#5b3a8c",fg:"#fff",f:"Gündüz gayet iyisin. Akşam dolap kapağı biraz fazla açılıp kapanıyor.",b:["Senin meselen sadece tatlı istemek değil. Gün içinde düzeni bir şekilde götürüyorsun. Ama akşama geldiğinde yorgunluk, açlık ve “bugün zaten çok şey yaptım” hissi üst üste biniyor.","O saatten sonra mükemmel kararlar vermek gerçekten kolay değil. Bir de küçük bir şey yedikten sonra insan bazen “eyvah, bozuldu” diye düşünüp günü komple bırakabiliyor.","Biliyorum, akşam mutfağa girince insanın iç sesi biraz fazla yaratıcı çalışıyor. “Bir lokmadan bir şey olmaz” diye başlayıp sonra kendine kızmak çok tanıdık bir döngü.","Aybi ilk haftanda akşamı şansa bırakmayacak. Gün içinde küçük hazırlık mesajlarıyla ve akşam kontrolüyle o saatleri daha kolay yönetmene yardım edecek."],s:"Kendini tanıyorsun. Hangi saatlerde zorlandığını ve hangi duygunun seni yemeğe götürdüğünü fark edebiliyorsun. Bu çok güçlü bir başlangıç.",r:"Akşam yorgunluğu, açlık ve atıştırma isteği planı bozabilir.",w:"Akşam saatlerini önceden hazırlamak ve küçük kaçamakları büyütmeden toparlamak.",h:["Akşam öncesi kısa hazırlık mesajları gönderir.","“Bugün bozuldu” hissinde günü kapatmana değil, toparlamana yardım eder.","Haftalık notta akşam döngünü görünür hale getirir."]},
+K:{c:"#ff7a5a",fg:"#3a1534",f:"Niyet var. Plan var. Ama gün bazen kendi kafasına göre ilerliyor.",b:["Senin sorunun ne yiyeceğini hiç bilmemek değil. Çoğu zaman biliyorsun zaten. Ama onu gerçek günün içine sığdırmak başka mesele.","Bir iş uzuyor, evde hazırlık olmuyor, saat kayıyor, açlık bastırıyor ve bir anda en kolay seçenek en mantıklı seçenek gibi geliyor.","Haklısın. Yoğun bir günde sağlıklı seçim yapmak sadece “iradeli olayım” demekle olmuyor. İnsan bazen önce günü kurtarmaya çalışıyor.","Aybi ilk haftanda sana ideal hayat için değil, senin gerçek günlerin için plan kuracak. Hazırlıksız yakalandığında da “şu an en mantıklı seçenek ne?” diye yanında olacak."],s:"Farkındalığın yüksek. Hayat ne kadar yoğun olursa olsun kendini tamamen bırakmayan güçlü bir tarafın var.",r:"Yoğunluk ve hazırlıksızlık yüzünden plan uygulanamaz hale gelebilir.",w:"Gerçek hayata uyan pratik bir düzen ve hazırlıksız gün stratejileri oluşturmak.",h:["Günlük planını net ve pratik şekilde gösterir.","Hazırlıksız günler için önceden belirlenmiş bir B planı sunar.","Yeni haftanın planını gerçek temponla günceller."]},
+T:{c:"#2f5d4a",fg:"#fff",f:"Tek başına da yaparsın. Ama biri “nasıl gidiyor?” deyince dünya daha güzel.",b:["Senin meselen ne yapacağını hiç bilmemek değil. Çoğu zaman biliyorsun zaten.","Ama kimse sormayınca, gün içinde konu biraz kaynayıp gidiyor. Sonra akşam oluyor, yorgunluk geliyor ve insanın içinden şu geçiyor: “Bugün kendimi de ben mi motive edeceğim?”","Haklısın. Her şeyi kendi kendine takip etmek bazen başlı başına iş. Hayat zaten yeterince yoğunken, insan yanında biri var gibi hissetmek istiyor.","Aybi burada sana baskı yapmak için değil, yol arkadaşı olmak için var. İlk haftanda seni sıkmadan ama tamamen salmadan yanında olacağız."],s:"İletişime açıksın ve gelişimi seviyorsun. Bu çok kıymetli.",r:"Tek başına kalınca konu gündemden düşebilir ve devamlılık zorlaşabilir.",w:"Günlük kısa mesajlarla süreci görünür tutmak ve seni yalnız bırakmadan ilerletmek.",h:["Her gün kısa ve isteğe bağlı bir kontrolle yanında olur.","İyi giden şeyleri haftalık notta gösterir.","Seni sıkmadan ama salmadan takip eder."]},
+G:{c:"#e0607e",fg:"#fff",f:"Senin olayın yasaklar değil. Keyfi kaçırmadan dengeyi bulmak.",b:["Senin meselen sosyal hayatı sevmek değil. Onu zaten seviyoruz, onda sorun yok.","Asıl mesele, dışarıdayken “şimdi burada en doğru seçim ne?” diye düşünmenin bazen bütün keyfi kaçırması. Arkadaşlarınla oturmuşken menüye sınav sorusu gibi bakmak aşırı sinir bozucu.","Bir yandan keyif almak istiyorsun, bir yandan da “aman her şey bozulmasın” diye düşünüyorsun. Bu ikisinin arasında kalmak yorucu.","Aybi ilk haftanda sana sosyal hayatını iptal ettirmeden, daha kolay karar verebileceğin bir düzen kuracak. Dışarıda da “ne yapacağım şimdi?” diye kalmayacaksın."],s:"Keyif almayı biliyorsun. Kalıcı bir düzen, hayatı kısmadan kurulduğunda gerçekten sürdürülebilir olur.",r:"Dışarıda yemek, davetler, aile sofraları ve spontane planlar düzeni zorlayabilir.",w:"Sosyal hayatı iptal etmeden, dışarıda daha rahat seçim yapabileceğin basit kurallar oluşturmak.",h:["Restoran, davet ve aile sofrası için önceden hazırlık yapar.","Kaçamak olduğunda günü bırakmadan toparlamanı sağlar.","Yeni haftanın planında sosyal hayatını da hesaba katar."]}};
+const AV={
+P:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M38 88 L74 52"/><path d="M80 22 l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z" fill="currentColor" fill-opacity=".18"/><path d="M28 40l3 6 6 3-6 3-3 6-3-6-6-3 6-3z"/><path d="M92 76l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/><circle cx="54" cy="24" r="2.5" fill="currentColor"/></svg>`,
+D:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="14" width="50" height="92" rx="8"/><path d="M22 46h50M30 26v10M30 56v14"/><circle cx="78" cy="68" r="17" fill="currentColor" fill-opacity=".14"/><path d="M90 80l16 16"/><path d="M72 62a8 8 0 0 1 8-3"/></svg>`,
+K:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 50l12 14 14-24 14 24 12-14-4 26H28z" fill="currentColor" fill-opacity=".16"/><path d="M28 84h44"/><path d="M78 66h22v22a10 10 0 0 1-10 10h-2a10 10 0 0 1-10-10z"/><path d="M100 72h4a6 6 0 0 1 0 12h-4"/><path d="M84 54c0-4 4-4 4-8M93 54c0-4 4-4 4-8"/></svg>`,
+T:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 26h52a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H38l-14 12V66h-8a8 8 0 0 1-8-8V34a8 8 0 0 1 8-8z" fill="currentColor" fill-opacity=".14"/><path d="M84 50h20a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8h-4v12L88 88H64a8 8 0 0 1-8-8v-6"/><path d="M42 54c-8-6-12-9-12-14a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 5-4 8-12 14z"/></svg>`,
+G:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="66" r="32" fill="currentColor" fill-opacity=".14"/><circle cx="60" cy="66" r="20"/><path d="M16 36v20a6 6 0 0 0 12 0V36M22 36v70M104 36c-8 4-10 14-10 26h10v44"/><path d="M60 72c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 3-3 6-9 10z" fill="currentColor"/><path d="M48 14l3 6M60 10v7M72 14l-3 6"/></svg>`};
+
+let qi=0,ans=[];
+const stg=id=>{$$('.stage').forEach(s=>s.classList.remove('show'));$(id).classList.add('show');};
+$('#fan').innerHTML=['P','D','G'].map(k=>`<div class="mc" style="background:${PR[k].c};color:${PR[k].fg}"><div class="av">${AV[k]}</div><span class="qm">?</span><b>${P[k]}</b><small>Senin profilin bu mu?</small></div>`).join('');
+$('#qStart').onclick=()=>{qi=0;ans=QS.map(()=>[]);stg('#stQ');drawQ();focusQ();};
+function focusQ(){const el=$('#stQ .qbox'),t=el.getBoundingClientRect().top+scrollY-92;scrollTo({top:t,behavior:RM?'auto':'smooth'});const f=$('#qO .op:not(:disabled)');if(f)setTimeout(()=>f.focus({preventScroll:true}),RM?0:350);}
+function focusQz(){const t=$('#qz').getBoundingClientRect().top+scrollY-92;scrollTo({top:t,behavior:RM?'auto':'smooth'});}
+function scrollQ(){const t=$('#profil').getBoundingClientRect().top+scrollY-80;if(Math.abs(scrollY-t)>120)scrollTo({top:t,behavior:'smooth'});}
+function drawQ(){const q=QS[qi],m=q.m||1;$('#qT').textContent=q.t;$('#qH').textContent=m>1?'En fazla 2 seçim yapabilirsin.':'Sana en yakın olanı seç.';$('#qN').textContent=(qi+1)+'/'+QS.length;$('#qBar').style.width=((qi)/QS.length*100)+'%';$('#qBack').disabled=qi===0;
+ const a=ans[qi];$('#qO').innerHTML=q.o.map((o,j)=>`<button class="op ${a.includes(j)?'sel':''}" data-j="${j}" style="animation-delay:${j*.05}s" ${m>1&&a.length>=m&&!a.includes(j)?'disabled':''}><span class="k">${'ABCDEF'[j]}</span><span>${o[0]}</span></button>`).join('');
+ $('#qNext').innerHTML=m>1?`<button class="btn btn-q" ${a.length?'':'disabled'} id="qGo">Devam <span>→</span></button>`:'';
+ if(m>1)$('#qGo').onclick=next;}
+$('#qO').onclick=e=>{const b=e.target.closest('.op');if(!b||b.disabled)return;const j=+b.dataset.j,q=QS[qi],a=ans[qi];
+ if((q.m||1)===1){ans[qi]=[j];drawQ();setTimeout(next,320);}else{const k=a.indexOf(j);k>-1?a.splice(k,1):a.length<q.m&&a.push(j);drawQ();}};
+$('#qBack').onclick=()=>{if(qi>0){qi--;drawQ();focusQ();}};
+function next(){if(qi<QS.length-1){qi++;drawQ();focusQ();}else finish();}
+function score(){const sc={P:0,D:0,K:0,T:0,G:0},tr={sk:0,hs:0,gi:0,hz:0,hv:0,se:0,as:0,ky:0,tg:0},tag={ev:0,bz:0,so:0,sp:0};
+ QS.forEach((q,i)=>ans[i].forEach(j=>{const o=q.o[j];for(const k in o[1])(k in sc?sc:tr)[k]+=o[1][k];if(o[2])tag[o[2]]++;}));
+ const mx=Math.max(...Object.values(sc));let tied=Object.keys(sc).filter(k=>sc[k]===mx),main;
+ if(tied.length===1)main=tied[0];else{const rules=[["D",tag.ev>0],["G",tag.so>=2],["K",tag.bz>=2],["T",tag.sp>0],["P",true]];main=(rules.find(([k,c])=>c&&tied.includes(k))||[tied[0]])[0];}
+ const tk=Object.keys(tr).filter(k=>k!==SAME[main]&&tr[k]>0).sort((a,b)=>tr[b]-tr[a]);
+ return{main,trait:tk[0]||null};}
+async function finish(){$('#qBar').style.width='100%';stg('#stP');focusQz();const L=["Cevaplarını okuyoruz…","Döngünü buluyoruz…","Kartını hazırlıyoruz…"];for(const l of L){$('#pTxt').textContent=l;await wait(RM?50:850);}
+ const r=score();showRes(r);}
+function showRes({main,trait}){const p=PR[main],n=P[main];stg('#stR');const fl=$('#flip'),fh=$('#flipHint');fl.classList.remove('fl','seen');fl.classList.add('peek');fh.classList.remove('seen');fh.textContent='↻ Kartı çevir, arkasında seni anlattık';
+ $('#cFront').style.background=`linear-gradient(160deg,${p.c},${shade(p.c)})`;$('#cFront').style.color=p.fg;
+ $('#cFront').innerHTML=`<div class="top"><span>Aybi profilim</span><span>0${'PDKTG'.indexOf(main)+1}/05</span></div><div class="avw">${AV[main]}</div><div class="pn">${n}</div><div class="fs">${p.f}</div><div class="ft"><span>Senin profilin hangisi?</span><span class="lg">aybi</span></div><span class="tap">Çevirmek için dokun ↻</span>`;
+ $('#cBack').innerHTML=`<h4>${n}</h4><div class="bt">${p.b.map(x=>`<p>${x}</p>`).join('')}</div><div class="bk">↻ Ön yüze dönmek için dokun</div>`;
+ const t=trait?TR[trait]:null;
+ $('#det').innerHTML=`<span class="eyebrow" style="color:rgba(255,255,255,.7)">Sonucun</span><h3 class="disp" style="margin-top:10px">Sen bir <em style="color:var(--quince)">${n}${main==='T'?'sun':'sin'}</em>.</h3><p class="sub">Kartına dokun, arkasında seni neyin zorladığını anlattık.</p>
+ ${t?`<div class="trait">✦ İkincil özelliğin: ${t[0]}</div><p class="trait-d">${t[1]}</p>`:''}
+ <div class="dg"><div class="dc"><small>Güçlü yönün</small><p>${p.s}</p></div><div class="dc"><small>Dikkat noktası</small><p>${p.r}</p></div><div class="dc w"><small>İlk hafta odağı</small><p>${p.w}</p></div><div class="dc w"><small>Aybi nasıl destek olur?</small><ul>${p.h.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+ <div class="share"><button class="btn btn-q" id="shBtn">Kartını paylaş <span>↗</span></button><a class="btn btn-g" id="waBtn" target="_blank" rel="noopener">WhatsApp</a><button class="btn btn-g" id="reBtn">Yeniden çöz</button></div>
+ <div class="share"><a class="btn btn-p" style="background:#fff;color:var(--plum)" href="${TALLY}?profil=${encodeURIComponent(n)}" target="_blank" rel="noopener">Bu profille erken katılıma başvur <span class="ar">→</span></a></div>
+ <p class="disc">Bu test eğlence ve farkındalık amaçlıdır; sağlık veya psikolojik değerlendirme değildir.</p>`;
+ $$('#det .dc').forEach((d,i)=>setTimeout(()=>d.classList.add('in'),RM?0:700+i*180));
+ const txt=`Benim Aybi profilim: ${n} ✦ “${p.f}” Seninki hangisi?`;
+ $('#waBtn').href='https://wa.me/?text='+encodeURIComponent(txt);
+ $('#shBtn').onclick=async()=>{try{if(navigator.share){await navigator.share({title:'Aybi profilim',text:txt});return;}}catch(e){if(e.name==='AbortError')return;}copy(txt);};
+ $('#reBtn').onclick=()=>{stg('#stIntro');scrollQ();};
+ const doFlip=()=>{const on=fl.classList.toggle('fl');fl.classList.remove('peek');fl.classList.add('seen');fh.classList.add('seen');fh.textContent=on?'↻ Ön yüze dön':'↻ Kartı çevir';};fl.onclick=doFlip;fh.onclick=doFlip;
+ setTimeout(focusQz,50);}
+function shade(h){const n=parseInt(h.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;r=Math.round(r*.78);g=Math.round(g*.78);b=Math.round(b*.78);return`rgb(${r},${g},${b})`;}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2600);}
+async function copy(t){try{await navigator.clipboard.writeText(t);toast('Kopyalandı! İstediğin yere yapıştırabilirsin.');}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();toast(ok?'Kopyalandı!':'Paylaşım bu önizlemede kapalı; WhatsApp butonunu deneyebilirsin.');}}
+</script>
+</body>
+</html>
