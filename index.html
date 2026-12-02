@@ -510,6 +510,21 @@ footer a:hover{color:#fff}
 }
 @media(max-width:520px){.sim-l,.sim-r{padding:22px 18px}.day{aspect-ratio:.6}.days{gap:4px}.day{border-radius:12px;padding:8px 2px}.day .em{font-size:22px}.day small{display:none}.st b{font-size:50px}.front .pn{font-size:38px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
+/* cookie consent */
+.ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:140;display:flex;justify-content:center;pointer-events:none}
+.ck[hidden]{display:none}
+.ck-in{pointer-events:auto;width:min(560px,100%);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:18px 20px;box-shadow:0 24px 60px -20px rgba(29,20,24,.45);font-size:14.5px;line-height:1.5}
+.ck-in b{display:block;font-size:16px;color:var(--plum);margin-bottom:4px}
+.ck-in a{color:var(--plum);font-weight:600}
+.ck-opts{margin:12px 0 0;display:grid;gap:10px}
+.ck-opts label{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:10px 12px;cursor:pointer}
+.ck-opts input{margin-top:3px;accent-color:var(--plum);width:17px;height:17px;flex:none}
+.ck-opts small{display:block;color:var(--mute)}
+.ck-b{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.ck-b button{flex:1 1 0;min-width:96px;padding:11px 14px;border-radius:999px;border:1.5px solid var(--plum);background:#fff;color:var(--plum);font:inherit;font-weight:700;cursor:pointer}
+.ck-b button:hover{background:var(--plum);color:#fff}
+.flink{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.flink:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -714,11 +729,18 @@ footer a:hover{color:#fff}
 <div><a href="#top" class="logo" aria-label="aybi">ayb<span class="i">ı</span></a><p style="margin-top:14px;max-width:280px">Her hafta yeniden ayarlanan kişisel beslenme takibi. Diyetisyen kontrolünde, online.</p></div>
 <div><h5>Aybi</h5><ul><li><a href="#sistem">Nasıl çalışır</a></li><li><a href="#profil">Profil testi</a></li><li><a href="#kurucu">Kurucu</a></li></ul></div>
 <div><h5>Destek</h5><ul><li><a href="#sss">Sık sorulanlar</a></li><li><a href="#basvur">Erken katılım</a></li></ul></div>
-<div><h5>Yasal</h5><ul><li><a href="#">KVKK aydınlatma metni</a></li><li><a href="#">Satış ve iade koşulları</a></li></ul></div>
+<div><h5>Yasal</h5><ul><li><a href="#">KVKK aydınlatma metni</a></li><li><a href="#">Satış ve iade koşulları</a></li><li><a href="cerez-politikasi.html">Çerez politikası</a></li><li id="ckLi" hidden><button class="flink" id="ckOpen" type="button">Çerez tercihleri</button></li></ul></div>
 </div>
 <p class="legal">© 2026 Aybi · Online beslenme danışmanlığı. Tıbbi tanı ve tedavinin yerine geçmez. Profil testi eğlence ve farkındalık amaçlıdır; sağlık değerlendirmesi değildir.</p>
 </div></footer>
 <div class="toast" id="toast"></div>
+<div class="ck" id="ck" role="dialog" aria-label="Çerez tercihleri" hidden><div class="ck-in">
+<b>Çerez tercihlerin</b>
+<p>Sitenin çalışması için gerekli olanlar dışındaki çerezleri yalnızca onay verirsen kullanırız. Ayrıntılar <a href="cerez-politikasi.html">Çerez Politikası</a>'nda.</p>
+<div class="ck-opts" id="ckOpts" hidden></div>
+<div class="ck-b"><button type="button" data-ck="reject">Reddet</button><button type="button" data-ck="prefs">Tercihler</button><button type="button" data-ck="accept">Kabul et</button></div>
+</div></div>
+
 <div class="amod" id="amod" role="dialog" aria-modal="true" aria-label="Erken katılım başvurusu"><div class="am-in">
 <div class="am-h"><div><b>Erken katılım başvurusu</b><span>2 dakika · 24 saat içinde WhatsApp'tan dönüyoruz</span></div><button class="am-x" id="amx" aria-label="Kapat">✕</button></div>
 <div class="am-b"><iframe id="amf" title="Aybi başvuru formu" loading="lazy"></iframe></div>
@@ -881,6 +903,38 @@ function showRes({main,trait}){const p=PR[main],n=P[main];stg('#stR');const fl=$
 function shade(h){const n=parseInt(h.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;r=Math.round(r*.78);g=Math.round(g*.78);b=Math.round(b*.78);return`rgb(${r},${g},${b})`;}
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2600);}
 async function copy(t){try{await navigator.clipboard.writeText(t);toast('Kopyalandı! İstediğin yere yapıştırabilirsin.');}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();toast(ok?'Kopyalandı!':'Paylaşım bu önizlemede kapalı; WhatsApp butonunu deneyebilirsin.');}}
+</script>
+<script>
+/* Çerez onayı (KVKK). Bir kategori yalnızca on:true olduğunda bant görünür.
+   Analitik/pazarlama aracı eklerken: kategoriyi on:true yap, aracı aybiConsent.on('analytics',()=>{...yükle...}) içinde yükle. */
+(function(){
+const KEY='aybi_consent',VER=1,TTL=365*864e5;
+const CATS={
+ analytics:{on:false,label:'Analitik',desc:'Siteyi nasıl kullandığını ölçmemize yardımcı olur.'},
+ marketing:{on:false,label:'Pazarlama',desc:'Reklamlarımızın etkisini ölçmemize yardımcı olur.'}
+};
+const act=Object.keys(CATS).filter(k=>CATS[k].on),L={};
+const el=id=>document.getElementById(id);
+function read(){try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&v.v===VER&&Date.now()-v.ts<TTL)return v;}catch(e){}return null;}
+function run(c){for(const k in c)if(c[k])(L[k]||[]).splice(0).forEach(f=>{try{f()}catch(e){}});}
+function save(c){const prev=read();try{localStorage.setItem(KEY,JSON.stringify({v:VER,ts:Date.now(),c}))}catch(e){}hide();
+ if(prev&&Object.keys(prev.c).some(k=>prev.c[k]&&!c[k]))location.reload();else run(c);}
+function all(x){const c={};act.forEach(k=>c[k]=x);return c;}
+function opts(open){const o=el('ckOpts'),st=read();o.innerHTML=act.map(k=>`<label><input type="checkbox" data-k="${k}"${st&&st.c[k]?' checked':''}><span><strong>${CATS[k].label}</strong><small>${CATS[k].desc}</small></span></label>`).join('');o.hidden=!open;
+ el('ck').querySelector('[data-ck="prefs"]').textContent=open?'Kaydet':'Tercihler';}
+function show(withOpts){if(!act.length)return;opts(!!withOpts);el('ck').hidden=false;}
+function hide(){el('ck').hidden=true;}
+window.aybiConsent={has:k=>{const v=read();return!!(v&&v.c[k]);},on:(k,f)=>{(L[k]=L[k]||[]).push(f);if(window.aybiConsent.has(k))run({[k]:true});},open:()=>show(true)};
+document.addEventListener('DOMContentLoaded',()=>{
+ if(!act.length)return;
+ el('ckLi').hidden=false;el('ckOpen').onclick=()=>show(true);
+ el('ck').addEventListener('click',e=>{const b=e.target.closest('[data-ck]');if(!b)return;const a=b.dataset.ck;
+  if(a==='accept')save(all(true));else if(a==='reject')save(all(false));
+  else if(el('ckOpts').hidden)opts(true);
+  else{const c=all(false);el('ckOpts').querySelectorAll('input').forEach(i=>c[i.dataset.k]=i.checked);save(c);}});
+ const st=read();if(st)run(st.c);else show(false);
+});
+})();
 </script>
 </body>
 </html>
