@@ -1,2 +1,3 @@
-# aybi-site
-Aybi landing page (getaybi.com)
+# Aybi landing page
+
+https://getaybi.com sitesinin kaynak dosyaları (GitHub Pages).
