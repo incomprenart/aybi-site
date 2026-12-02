@@ -369,8 +369,8 @@ header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
 .share{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.share .btn{white-space:normal}
 .share .btn-g{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
 .share .btn-g:hover{border-color:#fff}
-.amod{position:fixed;inset:0;z-index:150;background:rgba(29,20,24,.45);display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
-.amod.on{opacity:1;pointer-events:auto}
+.amod{position:fixed;inset:0;z-index:150;background:rgba(29,20,24,.45);display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility 0s linear .3s;overscroll-behavior:contain}
+.amod.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .3s,visibility 0s}
 .am-in{width:min(620px,100%);height:min(86vh,760px);background:var(--paper);border-radius:28px;display:flex;flex-direction:column;overflow:hidden;transform:translateY(20px) scale(.98);transition:transform .4s var(--ease);box-shadow:0 50px 100px -40px rgba(0,0,0,.6)}
 .amod.on .am-in{transform:none}
 .am-h{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line)}
@@ -790,8 +790,12 @@ $('#msheet').addEventListener('click',e=>{if(e.target.closest('a')||e.target.id=
 /* apply modal: Tally embed inside the site */
 const amod=$('#amod'),amf=$('#amf');
 function openApply(url){const u=new URL(url),q=u.searchParams;q.set('transparentBackground','1');q.set('hideTitle','1');q.set('dynamicHeight','0');
- const emb='https://tally.so/embed/BE7b81?'+q.toString();if(amf.src!==emb)amf.src=emb;$('#amalt').href=url;amod.classList.add('on');document.body.style.overflow='hidden';}
-function closeApply(){amod.classList.remove('on');document.body.style.overflow='';}
+ const emb='https://tally.so/embed/BE7b81?'+q.toString();if(amf.src!==emb)amf.src=emb;$('#amalt').href=url;lockScroll();amod.classList.add('on');}
+/* iOS ve Instagram içi tarayıcı: kaydırmayı body'yi sabitleyerek kilitle, kapatınca eski konuma dön */
+let amY=0,amLocked=false,amOpener=null;
+function lockScroll(){if(amLocked)return;amLocked=true;amOpener=document.activeElement;amY=scrollY;const b=document.body.style;b.position='fixed';b.top=(-amY)+'px';b.left='0';b.right='0';b.width='100%';b.overflow='hidden';}
+function unlockScroll(){if(!amLocked)return;amLocked=false;const b=document.body.style;b.position=b.top=b.left=b.right=b.width=b.overflow='';document.documentElement.style.scrollBehavior='auto';scrollTo(0,amY);document.documentElement.style.scrollBehavior='';}
+function closeApply(){if(!amod.classList.contains('on'))return;amod.classList.remove('on');unlockScroll();try{amf.blur();if(amOpener&&amOpener.focus)amOpener.focus({preventScroll:true});else window.focus();}catch(e){}}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="https://tally.so/r/"]');if(!a||a.id==='amalt')return;e.preventDefault();document.body.classList.remove('menu-open');openApply(a.href);});
 $('#amx').onclick=closeApply;amod.addEventListener('click',e=>{if(e.target===amod)closeApply();});addEventListener('keydown',e=>{if(e.key==='Escape')closeApply();});
 /* faq */
