@@ -12,9 +12,8 @@
 <meta property="og:title" content="Aybi · Hayatın değişir, planın da">
 <meta property="og:description" content="Seyahatine, davetine, yoğun haftana göre her hafta yeniden kurulan kişisel beslenme planı ve takibi. Diyetisyen kontrolünde, online.">
 <meta name="theme-color" content="#3a1534">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Bricolage Grotesque';src:url('/fonts/bricolage-grotesque-var.woff2') format('woff2');font-weight:200 800;font-stretch:75% 100%;font-style:normal;font-display:swap}</style>
 <style>
 :root{--bg:#f7f4ef;--paper:#fffdf9;--ink:#1d1418;--mute:#6c5c63;--plum:#3a1534;--plum2:#4d1d45;--quince:#f2c14e;--coral:#ff7a5a;--line:#e6ddd6;--soft:#efe8e1;--leaf:#2f5d4a;--rose:#e0607e;--violet:#5b3a8c;
 --sans:'Bricolage Grotesque',system-ui,sans-serif;--serif:'Bricolage Grotesque',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
@@ -387,6 +386,7 @@ header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
 .fcard{position:relative;perspective:1200px}
 .fcard-in{position:relative;border-radius:34px;overflow:hidden;aspect-ratio:3/4;transform-style:preserve-3d;transition:transform .2s linear;box-shadow:0 50px 90px -40px rgba(58,21,52,.6)}
 .fcard-in img{width:100%;height:100%;object-fit:cover}
+.arch picture,.fcard-in picture{display:block;width:100%;height:100%}
 .fcard-in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(29,20,24,.75));pointer-events:none}
 .fcard .glare{position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,30%),rgba(255,255,255,.28),transparent 45%);pointer-events:none;z-index:2;mix-blend-mode:overlay}
 .fname{position:absolute;left:26px;right:26px;bottom:24px;color:#fff;z-index:3}
@@ -499,6 +499,7 @@ footer a:hover{color:#fff}
 @media(max-width:520px){.sim-l,.sim-r{padding:22px 18px}.day{aspect-ratio:.6}.days{gap:4px}.day{border-radius:12px;padding:8px 2px}.day .em{font-size:22px}.day small{display:none}.st b{font-size:50px}.front .pn{font-size:38px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Aybi", "url": "https://getaybi.com/", "logo": "https://getaybi.com/apple-touch-icon.png", "email": "merhaba@getaybi.com", "description": "Her hafta yenilenen, diyetisyen kontrolünde online beslenme takibi.", "sameAs": ["https://www.instagram.com/getaybi/"]}</script>
 </head>
 <body>
 <div id="prog"></div>
@@ -527,7 +528,7 @@ footer a:hover{color:#fff}
 </div>
 <div class="hero-vis" aria-hidden="true">
 <div class="sun"></div><div class="dotc"></div>
-<div class="arch"><img src="hero.jpg" alt=""></div>
+<div class="arch"><picture><source srcset="hero.webp" type="image/webp"><img src="hero.jpg" alt=""></picture></div>
 <div class="notif"><div class="ni-h"><span class="ni-ic">a</span><b>Aybi</b><span>şimdi</span></div><p><b>Cuma doğum günün planlandı 🎂</b>Gün içi ritmini buna göre ayarladım. Masada yasak yok.</p></div>
 <div class="okpill"><i>✓</i>Planın bu haftaya göre hazır</div>
 </div>
@@ -656,7 +657,7 @@ footer a:hover{color:#fff}
 <!-- FOUNDER -->
 <section class="sec" id="kurucu"><div class="wrap fo">
 <div class="fcard r" id="fcard">
-<div class="fcard-in" id="fcardIn"><img id="fimg" src="founder.jpg" alt="Dyt. Şule Güzelsoy"><div class="glare"></div><div class="fname"><b>Dyt. Şule Güzelsoy</b><span>Kurucu, Aybi</span></div></div>
+<div class="fcard-in" id="fcardIn"><picture><source srcset="founder.webp" type="image/webp"><img id="fimg" src="founder.jpg" alt="Dyt. Şule Güzelsoy"></picture><div class="glare"></div><div class="fname"><b>Dyt. Şule Güzelsoy</b><span>Kurucu, Aybi</span></div></div>
 <div class="rot"><svg viewBox="0 0 120 120"><defs><path id="c2" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#c2" textLength="290" lengthAdjust="spacing">kurucu · diyetisyen · aybi ·</textPath></text></svg><span class="core">✦</span></div>
 <div class="f-tag">Merhaba 👋</div>
 </div>
