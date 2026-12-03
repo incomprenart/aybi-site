@@ -821,9 +821,12 @@ $('#seatBig').textContent=`Son ${left} yer`;$('#seatTxt').textContent=`${SEATS_F
 /* menu */
 const mb=$('#mbtn');mb.onclick=()=>{const o=document.body.classList.toggle('menu-open');mb.setAttribute('aria-expanded',o);};
 $('#msheet').addEventListener('click',e=>{if(e.target.closest('a')||e.target.id==='msheet'){document.body.classList.remove('menu-open');mb.setAttribute('aria-expanded',false);}});
+/* Clarity özel olayları (yalnızca onay varsa Clarity yüklüdür; kişisel veri ya da cevap içermez) */
+function ce(n){try{if(window.clarity)window.clarity('event',n);}catch(e){}}
+addEventListener('message',e=>{try{const d=typeof e.data==='string'?e.data:JSON.stringify(e.data);if(/tally\.so/.test(e.origin)&&d.includes('Tally.FormSubmitted'))ce('basvuru_gonderildi');}catch(_){}});
 /* apply modal: Tally embed inside the site */
 const amod=$('#amod'),amf=$('#amf');
-function openApply(url){const u=new URL(url),q=u.searchParams;q.set('transparentBackground','1');q.set('hideTitle','1');q.set('dynamicHeight','0');
+function openApply(url){ce('basvuru_acildi');const u=new URL(url),q=u.searchParams;q.set('transparentBackground','1');q.set('hideTitle','1');q.set('dynamicHeight','0');
  const pq=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign'].forEach(k=>{if(pq.get(k))q.set(k,pq.get(k));});if(!q.get('kaynak'))q.set('kaynak','site');
  const emb='https://tally.so/embed/BE7b81?'+q.toString();if(amf.src!==emb)amf.src=emb;$('#amalt').href=url;lockScroll();amod.classList.add('on');}
 /* iOS ve Instagram içi tarayıcı: kaydırmayı body'yi sabitleyerek kilitle, kapatınca eski konuma dön */
@@ -866,7 +869,7 @@ G:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.
 let qi=0,ans=[];
 const stg=id=>{$$('.stage').forEach(s=>s.classList.remove('show'));$(id).classList.add('show');};
 $('#fan').innerHTML=['P','D','G'].map(k=>`<div class="mc" style="background:${PR[k].c};color:${PR[k].fg}"><div class="av">${AV[k]}</div><span class="qm">?</span><b>${P[k]}</b><small>Senin profilin bu mu?</small></div>`).join('');
-$('#qStart').onclick=()=>{qi=0;ans=QS.map(()=>[]);stg('#stQ');drawQ();focusQ();};
+$('#qStart').onclick=()=>{ce('test_basladi');qi=0;ans=QS.map(()=>[]);stg('#stQ');drawQ();focusQ();};
 function focusQ(){const el=$('#stQ .qbox'),t=el.getBoundingClientRect().top+scrollY-92;scrollTo({top:t,behavior:RM?'auto':'smooth'});const f=$('#qO .op:not(:disabled)');if(f)setTimeout(()=>f.focus({preventScroll:true}),RM?0:350);}
 function focusQz(){const t=$('#qz').getBoundingClientRect().top+scrollY-92;scrollTo({top:t,behavior:RM?'auto':'smooth'});}
 function scrollQ(){const t=$('#profil').getBoundingClientRect().top+scrollY-80;if(Math.abs(scrollY-t)>120)scrollTo({top:t,behavior:'smooth'});}
@@ -884,7 +887,7 @@ function score(){const sc={P:0,D:0,K:0,T:0,G:0},tr={sk:0,hs:0,gi:0,hz:0,hv:0,se:
  if(tied.length===1)main=tied[0];else{const rules=[["D",tag.ev>0],["G",tag.so>=2],["K",tag.bz>=2],["T",tag.sp>0],["P",true]];main=(rules.find(([k,c])=>c&&tied.includes(k))||[tied[0]])[0];}
  const tk=Object.keys(tr).filter(k=>k!==SAME[main]&&tr[k]>0).sort((a,b)=>tr[b]-tr[a]);
  return{main,trait:tk[0]||null};}
-async function finish(){$('#qBar').style.width='100%';stg('#stP');focusQz();const L=["Cevaplarını okuyoruz…","Döngünü buluyoruz…","Kartını hazırlıyoruz…"];for(const l of L){$('#pTxt').textContent=l;await wait(RM?50:850);}
+async function finish(){ce('test_bitti');$('#qBar').style.width='100%';stg('#stP');focusQz();const L=["Cevaplarını okuyoruz…","Döngünü buluyoruz…","Kartını hazırlıyoruz…"];for(const l of L){$('#pTxt').textContent=l;await wait(RM?50:850);}
  const r=score();showRes(r);}
 function showRes({main,trait}){const p=PR[main],n=P[main];stg('#stR');const fl=$('#flip'),fh=$('#flipHint');fl.classList.remove('fl','seen');fl.classList.add('peek');fh.classList.remove('seen');fh.textContent='↻ Kartı çevir, arkasında seni anlattık';
  $('#cFront').style.background=`linear-gradient(160deg,${p.c},${shade(p.c)})`;$('#cFront').style.color=p.fg;
