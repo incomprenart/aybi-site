@@ -750,7 +750,7 @@ footer a:hover{color:#fff}
 <div class="toast" id="toast"></div>
 <div class="ck" id="ck" role="dialog" aria-label="Çerez tercihleri" hidden><div class="ck-in">
 <b>Çerez tercihlerin</b>
-<p>Siteyi iyileştirmek için yalnızca onay verirsen analitik çerez kullanırız. <a href="cerez-politikasi.html">Çerez Politikası</a></p>
+<p>Analitik çerezleri yalnızca onay verirsen kullanırız. Onay vermesen de çerez kullanmadan, sınırlı bir sayfa ölçümü yaparız. <a href="cerez-politikasi.html">Çerez Politikası</a></p>
 <div class="ck-opts" id="ckOpts" hidden></div>
 <div class="ck-b"><button type="button" data-ck="reject">Reddet</button><button type="button" data-ck="prefs">Tercihler</button><button type="button" data-ck="accept">Kabul et</button></div>
 </div></div>
@@ -962,8 +962,12 @@ document.addEventListener('DOMContentLoaded',()=>{
 try{var _e=new URLSearchParams(location.search).get('ekip');if(_e==='1')localStorage.setItem('aybi_ekip','1');if(_e==='0')localStorage.removeItem('aybi_ekip');}catch(e){}
 </script>
 <script>
-/* Microsoft Clarity: yalnızca analitik çerez onayından sonra yüklenir. Katı maskeleme açık, profil testi maskeli. */
-aybiConsent.on('analytics',function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zndvmw47rq');window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'granted'});try{if(localStorage.getItem('aybi_ekip')==='1')window.clarity('set','ekip','1');}catch(e){}});
+/* Microsoft Clarity (onay modu v2): her ziyarette yüklenir, varsayılan 'onay yok' = çerezsiz, sınırlı ölçüm (her sayfa ayrı kimlik).
+   Analitik onayı gelince tam moda geçer; onay geri alınınca sayfa yenilenir ve yeniden çerezsiz başlar. Kullanıcı girdileri maskeli, profil testi kayıt dışı. */
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zndvmw47rq');
+window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'denied'});
+try{if(localStorage.getItem('aybi_ekip')==='1')window.clarity('set','ekip','1');}catch(e){}
+aybiConsent.on('analytics',function(){window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'granted'});});
 </script>
 </body>
 </html>
