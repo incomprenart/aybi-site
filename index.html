@@ -958,8 +958,12 @@ document.addEventListener('DOMContentLoaded',()=>{
 })();
 </script>
 <script>
+/* Ekip cihazı işareti: getaybi.com/?ekip=1 bir kez açılınca bu tarayıcı 'ekip' sayılır (?ekip=0 kaldırır). Kişisel veri yok; yalnızca iç trafiği raporlardan ayırmak için. */
+try{var _e=new URLSearchParams(location.search).get('ekip');if(_e==='1')localStorage.setItem('aybi_ekip','1');if(_e==='0')localStorage.removeItem('aybi_ekip');}catch(e){}
+</script>
+<script>
 /* Microsoft Clarity: yalnızca analitik çerez onayından sonra yüklenir. Katı maskeleme açık, profil testi maskeli. */
-aybiConsent.on('analytics',function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zndvmw47rq');window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'granted'});});
+aybiConsent.on('analytics',function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zndvmw47rq');window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'granted'});try{if(localStorage.getItem('aybi_ekip')==='1')window.clarity('set','ekip','1');}catch(e){}});
 </script>
 </body>
 </html>
