@@ -98,7 +98,7 @@ header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
 .tip>*{position:relative;z-index:1}
 .tip b{display:block;font-size:19px;line-height:1.2;margin:0 0 3px}
 .tip span{font-size:14.5px;color:var(--mute);line-height:1.35;display:block}
-.tip .n{color:var(--coral);line-height:1;font-weight:800}
+.tip .n{color:#e8573a;line-height:1;font-weight:800}
 .tip::before{content:"";position:absolute;inset:0;background:#fcefc9;transform:scaleX(0);transform-origin:left;animation:tipfill 9s var(--ease) infinite;z-index:0}
 .tip::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--quince);transform:scaleX(0);transform-origin:left;animation:tipfill 9s var(--ease) infinite;z-index:1}
 .tip:nth-child(2)::before,.tip:nth-child(2)::after{animation-delay:3s}.tip:nth-child(3)::before,.tip:nth-child(3)::after{animation-delay:6s}
@@ -144,7 +144,7 @@ header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
 .mq{background:var(--coral);color:var(--plum);overflow:hidden;padding:22px 0;transform:rotate(-1.8deg);box-shadow:0 20px 40px -20px rgba(58,21,52,.5);margin:10px -2vw;width:104vw}
 .mq-t{display:flex;gap:48px;width:max-content;animation:mq 75s linear infinite;font-size:clamp(24px,3vw,38px);font-weight:700;font-stretch:80%;letter-spacing:-.02em}
 .mq-t span{display:flex;align-items:center;gap:48px;white-space:nowrap}
-.mq-t em{color:#fff;font-size:1.1em}
+.mq-t em{color:var(--plum);font-size:1.1em;font-weight:800}
 .mq-t i{font-style:normal;color:var(--plum)}
 @keyframes mq{to{transform:translateX(-50%)}}
 /* problem */
@@ -171,7 +171,7 @@ header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
 .how-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
 .step{min-height:78vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .5s}
 .step.act{opacity:1}
-.step .num{font-weight:800;font-stretch:80%;font-size:56px;letter-spacing:-.03em;color:var(--coral);line-height:1}
+.step .num{font-weight:800;font-stretch:80%;font-size:56px;letter-spacing:-.03em;color:#e8573a;line-height:1}
 .step h3{font-size:clamp(34px,4vw,54px);margin:8px 0 14px}
 .step p{color:var(--mute);font-size:18px;max-width:420px}
 .step .mini{display:none}
@@ -182,7 +182,7 @@ header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
 .scr{position:absolute;inset:0;padding:58px 18px 18px;opacity:0;transform:scale(.96);transition:opacity .5s,transform .6s var(--ease);display:flex;flex-direction:column;gap:9px;font-size:13.5px}
 .scr.cur{opacity:1;transform:none}
 .sh{font-weight:800;font-size:22px;letter-spacing:-.03em;line-height:1.05;font-stretch:85%;margin-bottom:4px}
-.sh small{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin-bottom:6px;font-stretch:100%}
+.sh small{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c9472a;margin-bottom:6px;font-stretch:100%}
 .scr .x{opacity:0;transform:translateY(10px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
 .scr.on .x{opacity:1;transform:none}
 .scr.on .x:nth-child(2){transition-delay:.15s}.scr.on .x:nth-child(3){transition-delay:.45s}.scr.on .x:nth-child(4){transition-delay:.75s}.scr.on .x:nth-child(5){transition-delay:1.05s}.scr.on .x:nth-child(6){transition-delay:1.35s}.scr.on .x:nth-child(7){transition-delay:1.65s}
@@ -297,8 +297,8 @@ header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
 .stage.show{display:block;animation:stin .55s var(--ease)}
 @keyframes stin{from{opacity:0;transform:translateY(18px)}}
 .intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.intro h3{font-size:clamp(40px,5vw,72px)}
-.intro h3 em{color:var(--quince)}
+.intro h2{font-size:clamp(40px,5vw,72px)}
+.intro h2 em{color:var(--quince)}
 .intro p{opacity:.8;margin:18px 0 28px;max-width:460px}
 .intro .meta{display:flex;gap:18px;font-size:14px;opacity:.75;margin-top:18px}
 .fan{position:relative;height:420px}
@@ -407,8 +407,8 @@ header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
 .fcard .rot .core{background:var(--coral);color:#fff}
 .f-tag{position:absolute;left:-22px;top:46%;z-index:4;background:var(--quince);color:var(--plum);font-weight:800;padding:10px 16px;border-radius:14px;transform:rotate(-6deg);box-shadow:0 14px 30px -12px rgba(58,21,52,.5);font-size:15px}
 .fq{font-weight:500;font-size:clamp(22px,2.2vw,30px);line-height:1.3;letter-spacing:-.015em;color:var(--plum);margin:22px 0 34px;position:relative}
-.fq .wd{opacity:.15;transition:opacity .4s}
-.fq .wd.on{opacity:1}
+.fq .wd{color:#7a6874;transition:color .4s}
+.fq .wd.on{color:var(--plum)}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:24px}
 .st{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:22px}
 .st b{display:block;font-size:64px;font-weight:800;font-stretch:78%;letter-spacing:-.04em;line-height:.9;color:var(--plum)}
@@ -464,7 +464,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:70px 0 40px;fon
 .fcontact li{line-height:1.45}
 .paylogos{margin-top:40px}.paylogos img{display:block;max-width:100%;height:auto;opacity:.9}
 footer .logo{color:#fff;font-size:40px}
-footer h5{color:#fff;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+footer h2{color:#fff;font-weight:700;line-height:1.55;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
 footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
 footer a{text-decoration:none}
 footer a:hover{color:#fff}
@@ -581,7 +581,7 @@ footer a:hover{color:#fff}
 <div class="stage show" id="stIntro"><div class="intro">
 <div>
 <span class="eyebrow r"><i></i>Profil testi</span>
-<h3 class="disp r" style="margin-top:16px">Senin Aybi profilin <em>hangisi?</em></h3>
+<h2 class="disp r" style="margin-top:16px">Senin Aybi profilin <em>hangisi?</em></h2>
 <p class="r d1">7 kısa soru. Sonunda davranış döngünü yakalayan, arkadaşına atmak isteyeceğin bir profil kartı. Teşhis değil; seni biraz daha iyi tanımanın eğlenceli yolu.</p>
 <button class="btn btn-q r d2" id="qStart">Testi başlat <span>→</span></button>
 <div class="meta r d3"><span>⏱ 2 dakika</span><span>🔒 Kayıt gerekmez</span><span>🎴 5 profil</span></div>
@@ -732,10 +732,10 @@ footer a:hover{color:#fff}
 <footer><div class="wrap">
 <div class="fgrid">
 <div><a href="#top" class="logo" aria-label="aybi">ayb<span class="i">ı</span></a><p style="margin-top:14px;max-width:280px">Her hafta yeniden ayarlanan kişisel beslenme takibi. Diyetisyen kontrolünde, online.</p></div>
-<div><h5>Aybi</h5><ul><li><a href="#sistem">Nasıl çalışır</a></li><li><a href="#profil">Profil testi</a></li><li><a href="#kurucu">Kurucu</a></li><li><a href="hizmet-ve-fiyat.html">Hizmet ve fiyat</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li></ul></div>
-<div><h5>Destek</h5><ul><li><a href="#sss">Sık sorulanlar</a></li><li><a href="#basvur">Erken katılım</a></li></ul></div>
-<div><h5>Yasal</h5><ul><li><a href="kvkk.html">Gizlilik politikası ve KVKK</a></li><li><a href="satis-ve-iade.html">Teslimat ve iade koşulları</a></li><li><a href="mesafeli-hizmet-sozlesmesi.html">Mesafeli satış sözleşmesi</a></li><li><a href="cerez-politikasi.html">Çerez politikası</a></li><li id="ckLi" hidden><button class="flink" id="ckOpen" type="button">Çerez tercihleri</button></li></ul></div>
-<div class="fcontact"><h5>İletişim</h5><ul>
+<div><h2>Aybi</h2><ul><li><a href="#sistem">Nasıl çalışır</a></li><li><a href="#profil">Profil testi</a></li><li><a href="#kurucu">Kurucu</a></li><li><a href="hizmet-ve-fiyat.html">Hizmet ve fiyat</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li></ul></div>
+<div><h2>Destek</h2><ul><li><a href="#sss">Sık sorulanlar</a></li><li><a href="#basvur">Erken katılım</a></li></ul></div>
+<div><h2>Yasal</h2><ul><li><a href="kvkk.html">Gizlilik politikası ve KVKK</a></li><li><a href="satis-ve-iade.html">Teslimat ve iade koşulları</a></li><li><a href="mesafeli-hizmet-sozlesmesi.html">Mesafeli satış sözleşmesi</a></li><li><a href="cerez-politikasi.html">Çerez politikası</a></li><li id="ckLi" hidden><button class="flink" id="ckOpen" type="button">Çerez tercihleri</button></li></ul></div>
+<div class="fcontact"><h2>İletişim</h2><ul>
 <li>Şule Güzelsoy Bozüyük (Dyt. Şule Güzelsoy)</li>
 <li>Esentepe Mah. Yüzbaşı Kaya Aldoğan Sk. Pardus Plaza No: 4 İç Kapı No: 1, Şişli / İstanbul</li>
 <li>Zincirlikuyu V.D. · VKN 4530683768</li>
