@@ -837,7 +837,7 @@ const mb=$('#mbtn');mb.onclick=()=>{const o=document.body.classList.toggle('menu
 $('#msheet').addEventListener('click',e=>{if(e.target.closest('a')||e.target.id==='msheet'){document.body.classList.remove('menu-open');mb.setAttribute('aria-expanded',false);}});
 /* Clarity özel olayları (yalnızca onay varsa Clarity yüklüdür; kişisel veri ya da cevap içermez) */
 function ce(n){try{if(window.clarity)window.clarity('event',n);}catch(e){}}
-addEventListener('message',e=>{try{const d=typeof e.data==='string'?e.data:JSON.stringify(e.data);if(/tally\.so/.test(e.origin)&&d.includes('Tally.FormSubmitted'))ce('basvuru_gonderildi');}catch(_){}});
+addEventListener('message',e=>{try{const d=typeof e.data==='string'?e.data:JSON.stringify(e.data);if(/(^|\.)tally\.so$/.test(new URL(e.origin).hostname)&&d.includes('FormSubmitted')){ce('basvuru_gonderildi');try{window.clarity('set','basvuru','gonderildi');window.clarity('upgrade','basvuru_gonderildi');}catch(_){}}}catch(_){}});
 /* apply modal: Tally embed inside the site */
 const amod=$('#amod'),amf=$('#amf');
 function openApply(url){ce('basvuru_acildi');const u=new URL(url),q=u.searchParams;q.set('transparentBackground','1');q.set('hideTitle','1');q.set('dynamicHeight','0');
@@ -965,9 +965,12 @@ try{var _e=new URLSearchParams(location.search).get('ekip');if(_e==='1')localSto
 /* Microsoft Clarity (onay modu v2): her ziyarette yüklenir, varsayılan 'onay yok' = çerezsiz, sınırlı ölçüm (her sayfa ayrı kimlik).
    Analitik onayı gelince tam moda geçer; onay geri alınınca sayfa yenilenir ve yeniden çerezsiz başlar. Kullanıcı girdileri maskeli, profil testi kayıt dışı. */
 (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zndvmw47rq');
-window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'denied'});
-try{if(localStorage.getItem('aybi_ekip')==='1')window.clarity('set','ekip','1');}catch(e){}
-aybiConsent.on('analytics',function(){window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'granted'});});
+/* Onay daha önce verildiyse doğrudan tam modda başla: önce 'denied' sonra 'granted' demek her sayfada 0 sn'lik ikinci bir oturum açıyor ve ekip etiketi yeni oturuma geçmiyordu. */
+function _ekipTag(){try{if(localStorage.getItem('aybi_ekip')==='1')window.clarity('set','ekip','1');}catch(e){}}
+var _cg=false;try{_cg=aybiConsent.has('analytics');}catch(e){}
+window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:_cg?'granted':'denied'});
+_ekipTag();
+if(!_cg)aybiConsent.on('analytics',function(){window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'granted'});_ekipTag();});
 </script>
 </body>
 </html>
