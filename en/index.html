@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aybi | Dietitian-supervised nutrition planning, renewed every week</title>
+<meta name="description" content="Aybi: personal nutrition planning and follow-up, rebuilt every week around your trips, invitations and busy days. Supervised by dietitian Şule Güzelsoy, online.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://getaybi.com/en/">
+<link rel="alternate" hreflang="tr" href="https://getaybi.com/">
+<link rel="alternate" hreflang="en" href="https://getaybi.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://getaybi.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getaybi.com/en/">
+<meta property="og:title" content="Aybi · Your life changes. So does your plan.">
+<meta property="og:description" content="A personal nutrition plan and follow-up, rebuilt every week around your trips, invitations and busy days. Dietitian-supervised, online.">
+<meta name="theme-color" content="#3a1534">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:site_name" content="Aybi">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:image" content="https://getaybi.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aybi: Your life changes. So does your plan. (image text in Turkish)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aybi · Your life changes. So does your plan.">
+<meta name="twitter:description" content="A personal nutrition plan and follow-up, rebuilt every week. Dietitian-supervised, online.">
+<meta name="twitter:image" content="https://getaybi.com/og.jpg">
+<link rel="preload" href="/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Bricolage Grotesque';src:url('/fonts/bricolage-grotesque-var.woff2') format('woff2');font-weight:200 800;font-stretch:75% 100%;font-style:normal;font-display:swap}</style>
+<style>
+:root{--bg:#f7f4ef;--paper:#fffdf9;--ink:#1d1418;--mute:#6c5c63;--plum:#3a1534;--plum2:#4d1d45;--quince:#f2c14e;--coral:#ff7a5a;--line:#e6ddd6;--soft:#efe8e1;--leaf:#2f5d4a;--rose:#e0607e;--violet:#5b3a8c;
+--sans:'Bricolage Grotesque',system-ui,sans-serif;--serif:'Bricolage Grotesque',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;font-variation-settings:"opsz" 16;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+em,.ser{font-style:normal}
+.disp{font-weight:800;font-stretch:78%;letter-spacing:-.035em;line-height:.92;font-variation-settings:"opsz" 96}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 0 rgba(255,122,90,.6);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,122,90,.55)}80%,100%{box-shadow:0 0 0 10px rgba(255,122,90,0)}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .25s var(--ease),background .25s,box-shadow .25s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--plum);color:#fff;box-shadow:0 10px 30px -12px rgba(58,21,52,.6)}
+.btn-p:hover{background:var(--plum2);transform:translateY(-2px)}
+.btn-p .ar{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--quince);color:var(--plum);transition:transform .3s var(--ease)}
+.btn-p:hover .ar{transform:rotate(-45deg)}
+.btn-g{background:var(--paper);border:1.5px solid var(--line)}
+.btn-g:hover{border-color:var(--ink)}
+.btn-q{background:var(--quince);color:var(--plum)}
+.btn-q:hover{transform:translateY(-2px)}
+section{position:relative}
+main{overflow-x:clip}
+.sec{padding:120px 0}
+.h2{font-size:clamp(40px,6vw,84px)}
+.h2 em{color:var(--coral)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:560px}
+/* reveal */
+.js .r{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .r.in{opacity:1;transform:none}
+.js .r.d1{transition-delay:.1s}.js .r.d2{transition-delay:.2s}.js .r.d3{transition-delay:.3s}
+/* progress */
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--coral),var(--quince));z-index:100}
+/* header */
+header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
+.nav{pointer-events:auto;width:min(1200px,94vw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 10px 10px 22px;border-radius:999px;background:rgba(255,253,249,.72);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(230,221,214,.8);transition:box-shadow .3s}
+.nav.sh{box-shadow:0 12px 40px -20px rgba(29,20,24,.35)}
+.logo{font-weight:800;font-size:30px;letter-spacing:-.05em;text-decoration:none;font-stretch:85%;color:var(--plum);position:relative;line-height:1}
+.logo .i{position:relative;display:inline-block}.logo .i::before{content:"";position:absolute;left:50%;transform:translateX(-50%);top:.04em;width:.19em;height:.19em;border-radius:50%;background:var(--coral)}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:15px;font-weight:500}
+.nav-r{display:flex;align-items:center;gap:8px}
+.mbtn{display:none;width:46px;height:46px;border-radius:50%;background:var(--soft);position:relative}
+.mbtn i{position:absolute;left:14px;right:14px;height:2px;border-radius:2px;background:var(--plum);transition:.35s var(--ease)}
+.mbtn i:first-child{top:18px}.mbtn i:last-child{top:26px}
+.menu-open .mbtn i:first-child{top:22px;transform:rotate(45deg)}.menu-open .mbtn i:last-child{top:22px;transform:rotate(-45deg)}
+.msheet{pointer-events:none;position:fixed;inset:0;z-index:-1;background:rgba(29,20,24,.3);opacity:0;transition:opacity .35s}
+.ms-in{position:absolute;left:3vw;right:3vw;top:88px;background:var(--paper);border-radius:28px;padding:10px 22px 22px;box-shadow:0 40px 80px -30px rgba(29,20,24,.5);transform:translateY(-14px);transition:transform .4s var(--ease)}
+.ms-in a:not(.btn){display:flex;justify-content:space-between;align-items:baseline;padding:16px 2px;border-bottom:1px solid var(--line);font-size:24px;font-weight:700;font-stretch:85%;letter-spacing:-.02em;text-decoration:none;color:var(--plum)}
+.ms-in a span{font-size:13px;font-weight:500;color:var(--mute);letter-spacing:0;font-stretch:100%}
+.ms-cta{width:100%;justify-content:center;margin-top:18px}
+.menu-open .msheet{opacity:1;pointer-events:auto}.menu-open .ms-in{transform:none}
+.nav ul a{text-decoration:none;position:relative}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav ul a:hover::after{transform:scaleX(1)}
+.nav .btn{padding:11px 18px;font-size:15px}
+/* dil geçişi */
+.lang{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:44px;min-height:44px;padding:0 12px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;color:var(--plum)}
+.lang span{font-weight:500;color:var(--mute)}
+.lang:hover{background:var(--soft)}
+.lang:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+@media(max-width:960px){.lang{padding:0;background:var(--soft)}.lang span{display:none}}
+@media(max-width:360px){.nav{padding-left:16px}.nav-r{gap:6px}.nav-r .btn .ar{display:none}}
+/* hero */
+.hero{padding:108px 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-10%;top:-20%;width:70vw;height:120%;background:radial-gradient(closest-side,rgba(242,193,78,.28),rgba(255,122,90,.12) 55%,transparent 75%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center;position:relative}
+.hero h1{font-size:clamp(50px,6.3vw,92px);margin:16px 0 18px;color:var(--plum)}
+.hero h1 em{color:var(--coral)}
+.hero .lead{margin-bottom:22px;color:#4e3f46}
+.strip{margin-top:-10px;margin-bottom:8px;position:relative;z-index:2}
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tip{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px 22px 22px;position:relative;overflow:hidden;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center}
+.tip .n{grid-row:span 2;font-size:34px;font-stretch:80%;letter-spacing:-.03em}
+.tip>*{position:relative;z-index:1}
+.tip b{display:block;font-size:19px;line-height:1.2;margin:0 0 3px}
+.tip span{font-size:14.5px;color:var(--mute);line-height:1.35;display:block}
+.tip .n{color:#e8573a;line-height:1;font-weight:800}
+.tip::before{content:"";position:absolute;inset:0;background:#fcefc9;transform:scaleX(0);transform-origin:left;animation:tipfill 9s var(--ease) infinite;z-index:0}
+.tip::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--quince);transform:scaleX(0);transform-origin:left;animation:tipfill 9s var(--ease) infinite;z-index:1}
+.tip:nth-child(2)::before,.tip:nth-child(2)::after{animation-delay:3s}.tip:nth-child(3)::before,.tip:nth-child(3)::after{animation-delay:6s}
+@keyframes tipfill{0%{transform:scaleX(0);opacity:1}26%{transform:scaleX(1);opacity:1}33%{transform:scaleX(1);opacity:1}38%,100%{transform:scaleX(1);opacity:0}}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.trust{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:14px;color:var(--mute)}
+.trust .av{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--paper);box-shadow:0 0 0 1.5px var(--line)}
+.trust b{color:var(--ink);font-weight:600}
+.hero-vis{position:relative;height:min(76vh,640px);min-height:540px}
+.sun{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:var(--quince);right:2%;top:2%}
+.dotc{position:absolute;width:16%;aspect-ratio:1;border-radius:50%;background:var(--coral);left:14%;top:12%}
+.arch{position:absolute;right:10%;bottom:0;width:62%;height:90%;border-radius:400px 400px 28px 28px;overflow:hidden;background:var(--soft);box-shadow:0 40px 80px -40px rgba(58,21,52,.55)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:saturate(.92) contrast(1.02) sepia(.06)}
+.notif{position:absolute;left:0;top:64%;width:300px;background:rgba(255,253,249,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:22px;padding:14px 16px;box-shadow:0 30px 60px -28px rgba(29,20,24,.5);border:1px solid rgba(255,255,255,.8);z-index:2}
+.ni-h{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute);margin-bottom:6px}
+.ni-h b{color:var(--ink);font-size:13px}.ni-h span:last-child{margin-left:auto}
+.ni-ic{width:26px;height:26px;border-radius:8px;background:var(--plum);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:17px;line-height:1;position:relative;padding-bottom:2px}.ni-ic::after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:var(--coral);right:4px;top:5px}
+.ni-ic .i{position:relative;display:inline-block}.ni-ic .i::before{content:"";position:absolute;left:50%;transform:translateX(-50%);top:.04em;width:.22em;height:.22em;border-radius:50%;background:var(--coral)}
+.notif p{font-size:14px;line-height:1.4;color:var(--mute)}.notif p b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.okpill{position:absolute;right:0;top:14%;display:flex;align-items:center;gap:8px;background:var(--leaf);color:#fff;font-weight:700;font-size:14px;padding:11px 16px 11px 12px;border-radius:99px;box-shadow:0 20px 40px -20px rgba(29,20,24,.5);z-index:2}
+.okpill i{font-style:normal;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:12px}
+.fh{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.ev{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:var(--soft);margin-bottom:6px}
+.ev .e{font-size:17px}.ev .d{font-weight:700;width:32px;font-size:13px;color:var(--plum)}
+.ev .t{font-size:13.5px}
+.stat{margin-top:8px;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;font-weight:600;font-size:13.5px;background:var(--leaf);color:#fff}
+.stat small{display:block;font-weight:500;opacity:.8;font-size:12px}
+.q{font-weight:600;margin-bottom:10px}
+.moods{display:flex;gap:6px}
+.mood{flex:1;padding:8px 4px;border-radius:12px;background:var(--soft);text-align:center;font-size:12px;line-height:1.2;border:1.5px solid transparent}
+.mood span{display:block;font-size:20px;margin-bottom:2px}
+.mood.sel{background:#fff;border-color:var(--coral)}
+.reply{margin-top:10px;padding:10px 12px;border-radius:14px 14px 14px 4px;background:var(--plum);color:#fff;font-size:13px;line-height:1.4}
+.rot{position:absolute;right:2%;top:2%;width:118px;height:118px;display:grid;place-items:center}
+.rot svg{position:absolute;inset:0;animation:sp 22s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.rot text{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;fill:var(--plum)}
+.rot .core{width:56px;height:56px;border-radius:50%;background:var(--quince);display:grid;place-items:center;font-size:24px;color:var(--plum);box-shadow:0 8px 20px -8px rgba(58,21,52,.5)}
+.rot::before{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(255,253,249,.9);backdrop-filter:blur(6px)}.rot svg,.rot .core{z-index:1}.rot .core{position:relative}
+/* marquee */
+.mqw{overflow:hidden;padding:30px 0 22px;margin-bottom:-56px;position:relative;z-index:3}
+.mq{background:var(--coral);color:var(--plum);overflow:hidden;padding:22px 0;transform:rotate(-1.8deg);box-shadow:0 20px 40px -20px rgba(58,21,52,.5);margin:10px -2vw;width:104vw}
+.mq-t{display:flex;gap:48px;width:max-content;animation:mq 75s linear infinite;font-size:clamp(24px,3vw,38px);font-weight:700;font-stretch:80%;letter-spacing:-.02em}
+.mq-t span{display:flex;align-items:center;gap:48px;white-space:nowrap}
+.mq-t em{color:var(--plum);font-size:1.1em;font-weight:800}
+.mq-t i{font-style:normal;color:var(--plum)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* problem */
+.prob-head{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end;margin-bottom:60px}
+.lanes{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:36px 36px 28px}
+.lane{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;margin-bottom:22px}
+.lane-l b{display:block;font-size:18px}.lane-l span{font-size:13px;color:var(--mute)}
+.cells{display:grid;grid-template-columns:repeat(12,1fr);gap:6px}
+.cell{height:54px;border-radius:12px;background:var(--soft);position:relative;display:grid;place-items:center;font-size:16px;transition:background .5s var(--ease),transform .5s var(--ease)}
+.cell.f{background:var(--leaf);transform:scaleY(1)}
+.cell.f.br{background:repeating-linear-gradient(135deg,#d9cfc8 0 6px,#e9e1da 6px 12px)}
+.cell.f.ev{background:var(--quince)}
+.lane.a .cell.f:not(.br):not(.ev){background:#b8a3ae}
+.cell .tg{position:absolute;top:-26px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:700;white-space:nowrap;background:var(--ink);color:#fff;padding:3px 8px;border-radius:99px;opacity:0;transition:.4s}
+.cell.f .tg{opacity:1}
+.wk{display:grid;grid-template-columns:150px 1fr;gap:20px;font-size:12px;color:var(--mute)}
+.wk div{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;text-align:center}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:6px}
+/* how */
+.how{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.how-top{text-align:center;max-width:780px;margin:0 auto 40px}
+.how-top .lead{margin:18px auto 0}
+.how-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.step{min-height:78vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .5s}
+.step.act{opacity:1}
+.step .num{font-weight:800;font-stretch:80%;font-size:56px;letter-spacing:-.03em;color:#e8573a;line-height:1}
+.step h3{font-size:clamp(34px,4vw,54px);margin:8px 0 14px}
+.step p{color:var(--mute);font-size:18px;max-width:420px}
+.step .mini{display:none}
+.how-phone{position:sticky;top:12vh;height:76vh;display:grid;place-items:center}
+.phone{width:min(330px,100%);aspect-ratio:9/18.5;max-height:72vh;border-radius:46px;background:var(--ink);padding:12px;box-shadow:0 50px 90px -40px rgba(58,21,52,.7),inset 0 0 0 2px #3b2d33;position:relative}
+.phone::before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:20px;background:#000;z-index:3}
+.screens{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:var(--bg)}
+.scr{position:absolute;inset:0;padding:58px 18px 18px;opacity:0;transform:scale(.96);transition:opacity .5s,transform .6s var(--ease);display:flex;flex-direction:column;gap:9px;font-size:13.5px}
+.scr.cur{opacity:1;transform:none}
+.sh{font-weight:800;font-size:22px;letter-spacing:-.03em;line-height:1.05;font-stretch:85%;margin-bottom:4px}
+.sh small{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c9472a;margin-bottom:6px;font-stretch:100%}
+.scr .x{opacity:0;transform:translateY(10px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.scr.on .x{opacity:1;transform:none}
+.scr.on .x:nth-child(2){transition-delay:.15s}.scr.on .x:nth-child(3){transition-delay:.45s}.scr.on .x:nth-child(4){transition-delay:.75s}.scr.on .x:nth-child(5){transition-delay:1.05s}.scr.on .x:nth-child(6){transition-delay:1.35s}.scr.on .x:nth-child(7){transition-delay:1.65s}
+.fld{background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 12px}
+.fld small{display:block;font-size:11px;color:var(--mute)}
+.fld b{font-weight:600}
+.fld b::after{content:"";display:inline-block;width:2px;height:14px;background:var(--coral);margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.blk .row{display:flex;justify-content:space-between;font-weight:600;margin-bottom:7px}
+.blk .row span{font-weight:500;color:var(--mute);font-size:12px}
+.bar{height:7px;border-radius:9px;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:9px;background:var(--plum);transition:width 1.1s var(--ease) .6s}
+.scr.on .bar i{width:var(--w)}
+.ml{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-weight:600}
+.ml i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#e3efe8;color:var(--leaf);display:grid;place-items:center;font-size:12px}
+.meal{background:#fff;border:1.5px solid var(--plum);border-radius:16px;overflow:hidden}
+.mimg{position:relative;height:96px}.mimg svg{width:100%;height:100%;display:block}
+.mimg span{position:absolute;left:10px;top:10px;background:var(--plum);color:#fff;font-size:11px;font-weight:700;padding:4px 8px;border-radius:99px}
+.mb{padding:10px 12px 12px}.mb b{display:block;line-height:1.25}.mb small{color:var(--mute);font-size:11.5px}
+.mlinks{display:flex;gap:8px;margin-top:8px}.mlinks a{font-size:12px;font-weight:700;color:var(--plum);background:var(--soft);padding:6px 10px;border-radius:99px}
+.mlinks a:first-child{background:var(--quince)}
+.ok-b{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;background:#e3efe8;color:var(--leaf);font-weight:700;font-size:12px;padding:6px 10px;border-radius:99px}
+.chat{display:flex;flex-direction:column;gap:8px}
+.bub{max-width:86%;padding:10px 12px;border-radius:16px 16px 16px 4px;background:#fff;border:1px solid var(--line);line-height:1.4}
+.bub.me{align-self:flex-end;background:var(--plum);color:#fff;border:0;border-radius:16px 16px 4px 16px}
+.opts{display:flex;gap:6px}
+.opts span{flex:1;text-align:center;padding:8px 2px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:12px;transition:.3s}
+.scr.on .opts span.pk{background:var(--coral);color:#fff;border-color:var(--coral);transition-delay:1.2s}
+.ring{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+.ring svg{width:70px;height:70px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:8}
+.ring .bg{stroke:var(--soft)}.ring .fg{stroke:var(--coral);stroke-linecap:round;stroke-dasharray:176;stroke-dashoffset:176;transition:stroke-dashoffset 1.4s var(--ease) .5s}
+.scr.on .ring .fg{stroke-dashoffset:50}
+.ring b{font-size:22px;display:block;line-height:1;font-weight:800}
+.ring span{font-size:12px;color:var(--mute)}
+.chg{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 12px;line-height:1.35}
+.chg i{font-style:normal;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font-weight:800;font-size:13px;flex:none;background:var(--soft);color:var(--plum)}
+.chg i.p{background:#e3efe8;color:var(--leaf)}.chg i.u{background:#fff1d6;color:#9a6b00}
+/* simulator */
+.sim{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:56px}
+.sim-l,.sim-r{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:30px}
+.sim-r{background:var(--plum);color:#fff;border:0;position:relative;overflow:hidden}
+.sim-r::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(242,193,78,.35),transparent 70%);right:-120px;top:-120px}
+.days{pointer-events:none;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:22px 0 18px}
+.day{min-width:0;aspect-ratio:.72;border-radius:18px;border:1.5px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:10px 4px;transition:.35s var(--ease);background:var(--bg)}
+
+.day b{font-size:13px}
+.day .em{font-size:28px;transition:transform .4s var(--ease)}
+.day.has{border-style:solid;border-color:transparent;background:var(--soft)}
+.day.has .em{animation:pop .45s var(--ease)}
+@keyframes pop{0%{transform:scale(.3) rotate(-20deg)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
+.day small{font-size:10.5px;color:var(--mute);text-align:center;line-height:1.1;min-height:2.2em}
+.pal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.pal button{display:flex;align-items:center;gap:10px;text-align:left;padding:11px 12px;border-radius:14px;border:1.5px solid var(--line);font-size:14.5px;font-weight:600;background:#fff;transition:.25s var(--ease);line-height:1.25}
+.pal button:hover{border-color:var(--plum)}
+.pal button .cb{width:22px;height:22px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;flex:none;font-size:13px;color:transparent;transition:.25s}
+.pal button .em2{font-size:18px}
+.pal button.sel{background:var(--plum);color:#fff;border-color:var(--plum)}
+.pal button.sel .cb{background:var(--quince);border-color:var(--quince);color:var(--plum)}
+.hint{font-size:13px;color:var(--mute);margin-top:14px}
+.cnt{display:flex;gap:26px;margin:4px 0 20px;position:relative}
+.cnt div b{font-size:56px;font-weight:800;font-stretch:80%;line-height:1;display:block;letter-spacing:-.04em}
+.cnt div span{font-size:13px;opacity:.75}
+.cnt div:nth-child(2) b{color:var(--quince)}
+.adj{list-style:none;display:flex;flex-direction:column;gap:8px;position:relative;min-height:180px}
+.adj li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:11px 14px;font-size:14.5px;line-height:1.4;animation:slin .5s var(--ease) both}
+.adj li b{color:var(--quince);font-weight:700;min-width:34px}
+@keyframes slin{from{opacity:0;transform:translateX(18px)}}
+.adj .empty{opacity:.7;background:none;border-style:dashed}
+.sim-note{font-size:12px;opacity:.6;margin-top:16px;position:relative}
+/* beliefs */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.bc{border-radius:30px;padding:30px;min-height:380px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;transition:transform .5s var(--ease)}
+.bc:hover{transform:translateY(-6px) rotate(-.6deg)}
+.bc h3{font-size:clamp(30px,3vw,40px);margin-bottom:10px}
+.bc p{font-size:16px;opacity:.85}
+.bc0{grid-column:1/-1;min-height:0;background:var(--plum);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.bc0:hover{transform:none}
+.bc0 h3{font-size:clamp(34px,3.6vw,52px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:10px 16px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-weight:600;font-size:15px;opacity:0;transform:translateY(12px) scale(.9);transition:.5s var(--ease)}
+.bc0.in .chips span{opacity:1;transform:none}
+.chips span.me{background:var(--quince);color:var(--plum);border-color:var(--quince)}
+.bc1{background:var(--quince);color:var(--plum)}
+.bc2{background:var(--coral);color:#fff}
+.bc3{background:var(--leaf);color:#fff}
+.dots7{display:flex;gap:10px;margin-bottom:28px}
+.dots7 i{width:34px;height:34px;border-radius:50%;background:rgba(58,21,52,.14);transform:scale(.4);transition:transform .5s var(--ease)}
+.bc1.in .dots7 i{transform:scale(1)}
+.dots7 i.lv{background:var(--plum)}
+.bc1.in .dots7 i.lv{animation:hb 1.6s ease-in-out 1s infinite}
+@keyframes hb{50%{transform:scale(1.18)}}
+.dots7 i:nth-child(2){transition-delay:.08s}.dots7 i:nth-child(3){transition-delay:.16s}.dots7 i:nth-child(4){transition-delay:.24s}.dots7 i:nth-child(5){transition-delay:.32s}.dots7 i:nth-child(6){transition-delay:.4s}.dots7 i:nth-child(7){transition-delay:.48s}
+.spark{width:100%;height:110px;margin-bottom:16px}
+.spark path{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2.2s var(--ease) .2s}
+.bc2.in .spark path{stroke-dashoffset:0}
+.spark text{fill:#fff;font-size:13px;font-weight:700;font-family:var(--sans);opacity:0;transition:opacity .5s 1.6s}
+.bc2.in .spark text{opacity:1}
+.spark circle{fill:var(--plum);opacity:0;transition:opacity .4s 1s}
+.bc2.in .spark circle{opacity:1}
+.grid28{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:22px}
+.grid28 i{aspect-ratio:1;border-radius:7px;background:rgba(255,255,255,.14);transition:background .3s}
+.grid28 i.on{background:var(--quince)}
+.grid28 i.half{background:rgba(242,193,78,.45)}
+/* quiz */
+.quiz-sec{background:var(--plum);color:#fff;overflow:hidden;padding-top:150px}
+.quiz-sec .eyebrow{color:rgba(255,255,255,.7)}
+.quiz-sec .lead{color:rgba(255,255,255,.75)}
+.qz{margin-top:44px;position:relative;min-height:600px}
+.stage{display:none}
+.stage.show{display:block;animation:stin .55s var(--ease)}
+@keyframes stin{from{opacity:0;transform:translateY(18px)}}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.intro h2{font-size:clamp(40px,5vw,72px)}
+.intro h2 em{color:var(--quince)}
+.intro p{opacity:.8;margin:18px 0 28px;max-width:460px}
+.intro .meta{display:flex;gap:18px;font-size:14px;opacity:.75;margin-top:18px}
+.fan{position:relative;height:420px}
+.fan .mc{position:absolute;left:50%;top:50%;width:220px;height:310px;margin:-155px 0 0 -110px;border-radius:24px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);transition:transform .7s var(--ease)}
+.fan .mc b{font-size:24px;font-weight:800;font-stretch:80%;line-height:1;letter-spacing:-.02em}
+.fan .mc small{font-size:12px;opacity:.75;margin-top:6px}
+.fan .mc .av{position:absolute;top:20px;left:20px;width:64px;height:64px}
+.fan .mc:nth-child(1){transform:rotate(-14deg) translate(-110px,14px)}
+.fan .mc:nth-child(2){transform:rotate(0) translateY(-12px);z-index:2}
+.fan .mc:nth-child(3){transform:rotate(14deg) translate(110px,14px)}
+.fan:hover .mc:nth-child(1){transform:rotate(-20deg) translate(-150px,20px)}
+.fan:hover .mc:nth-child(3){transform:rotate(20deg) translate(150px,20px)}
+.fan .mc .qm{position:absolute;right:18px;top:12px;font-weight:800;font-size:40px;opacity:.5}
+.qbox{max-width:640px;margin:0 auto;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:28px;padding:26px 26px 22px}
+.qtop{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.qback{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);display:grid;place-items:center;transition:.25s;flex:none}
+.qback:hover{background:rgba(255,255,255,.1)}
+.qback:disabled{opacity:.25;cursor:default}
+.qbar{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden}
+.qbar i{display:block;height:100%;background:var(--quince);border-radius:9px;transition:width .5s var(--ease)}
+.qn{font-size:14px;opacity:.7;font-variant-numeric:tabular-nums;min-width:38px;text-align:right}
+.qt{font-size:clamp(24px,2.6vw,32px);font-weight:700;font-stretch:85%;letter-spacing:-.03em;line-height:1.08;margin-bottom:10px}
+.qh{font-size:14px;opacity:.65;margin-bottom:16px;min-height:1.4em}
+.ops{display:flex;flex-direction:column;gap:8px}
+.op{display:flex;align-items:center;gap:14px;text-align:left;padding:12px 14px;border-radius:16px;line-height:1.35;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.14);font-size:16px;transition:.25s var(--ease);animation:stin .5s var(--ease) both}
+.op:focus-visible{outline:2px solid var(--quince);outline-offset:2px}
+.op:hover{background:rgba(255,255,255,.12);transform:translateX(4px)}
+.op .k{width:28px;height:28px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:14px;background:rgba(255,255,255,.1);flex:none;transition:.25s}
+.op.sel{background:#fff;color:var(--plum);border-color:#fff}
+.op.sel .k{background:var(--coral);color:#fff}
+.op:disabled{opacity:.4;cursor:default;transform:none}
+.qnext{margin-top:14px;display:flex;justify-content:flex-end}.qnext:empty{display:none}
+.qnext .btn[disabled]{opacity:.35;pointer-events:none}
+.proc{text-align:center;padding:80px 0}
+.orb{width:120px;height:120px;margin:0 auto 34px;border-radius:50%;background:conic-gradient(from 0deg,var(--quince),var(--coral),var(--rose),var(--quince));animation:sp 2.2s linear infinite;position:relative;filter:blur(.3px)}
+.orb::after{content:"";position:absolute;inset:10px;border-radius:50%;background:var(--plum)}
+.proc p{font-size:22px;font-weight:600;min-height:1.6em;transition:opacity .3s}
+.res{display:grid;grid-template-columns:400px 1fr;gap:50px;align-items:start}
+.flip{perspective:1600px;width:100%;max-width:400px;aspect-ratio:400/580;cursor:pointer;margin:0 auto}
+.flip-in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s var(--ease);animation:deal 1s var(--ease)}
+@keyframes deal{from{transform:translateY(40px) rotateY(180deg) scale(.85);opacity:0}}
+.flip.fl .flip-in{transform:rotateY(180deg)}
+.face{text-align:left;position:absolute;inset:0;border-radius:30px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;padding:28px;display:flex;flex-direction:column;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.front{color:var(--plum)}
+.front .top{display:flex;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.front .avw{flex:1;display:grid;place-items:center}
+.front .avw svg{width:62%;height:auto;animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px) rotate(2deg)}}
+.front .pn{font-size:44px;font-weight:800;font-stretch:78%;letter-spacing:-.035em;line-height:.95}
+.front .fs{font-weight:500;font-size:19px;line-height:1.3;letter-spacing:-.01em;margin-top:12px}
+.front .ft{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:14px;border-top:1.5px solid currentColor;font-size:13px;font-weight:600}
+.front .ft .lg{font-weight:800;font-size:20px;letter-spacing:-.05em}
+.fliphint{display:flex;margin:16px auto 0;align-items:center;gap:10px;padding:12px 20px;border-radius:99px;background:var(--quince);color:var(--plum);font-weight:700;font-size:15px;animation:hintp 1.8s ease-in-out infinite}
+.fliphint.seen{background:transparent;color:rgba(255,255,255,.75);border:1.5px solid rgba(255,255,255,.25);animation:none;font-size:13px;padding:9px 16px}
+@keyframes hintp{50%{transform:scale(1.05);box-shadow:0 0 0 8px rgba(242,193,78,.18)}}
+.flip.peek .flip-in{animation:deal 1s var(--ease),peek 1.4s var(--ease) 1.1s}
+@keyframes peek{30%{transform:rotateY(-28deg)}60%{transform:rotateY(8deg)}100%{transform:none}}
+.flip:not(.seen) .front .tap{display:none}
+.front .tap{position:absolute;right:20px;top:50%;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;writing-mode:vertical-rl;opacity:.55;animation:nud 2s ease-in-out infinite}
+@keyframes nud{50%{transform:translateX(-4px)}}
+.back{transform:rotateY(180deg);background:var(--paper);color:var(--ink)}
+.back h4{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin-bottom:12px}
+.back .bt{flex:1;overflow:auto;font-size:15px;line-height:1.55;padding-right:6px}
+.back .bt p{margin-bottom:10px}
+.back .bt p:last-child{font-weight:600;color:var(--plum)}
+.back .bk{font-size:12px;color:var(--mute);margin-top:10px;text-align:center}
+.det h3{font-size:clamp(34px,4vw,54px);margin-bottom:6px}
+.det .sub{opacity:.75;margin-bottom:22px}
+.trait{display:inline-flex;gap:10px;align-items:center;background:rgba(242,193,78,.14);border:1px solid rgba(242,193,78,.4);color:var(--quince);padding:8px 14px;border-radius:99px;font-size:14px;font-weight:600;margin-bottom:8px}
+.trait-d{font-size:14px;opacity:.75;margin-bottom:24px}
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dc{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px;opacity:0;transform:translateY(14px);transition:.6s var(--ease)}
+.dc.in{opacity:1;transform:none}
+.dc small{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;font-weight:700}
+.dc p{margin-top:6px;font-size:15px;line-height:1.45}
+.dc.w{grid-column:1/-1}
+.dc ul{margin:8px 0 0 18px;font-size:15px;line-height:1.5}
+.share{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.share .btn{white-space:normal}
+.share .btn-g{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.share .btn-g:hover{border-color:#fff}
+.amod{position:fixed;inset:0;z-index:150;background:rgba(29,20,24,.45);display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility 0s linear .3s;overscroll-behavior:contain}
+.amod.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .3s,visibility 0s}
+.am-in{width:min(620px,100%);height:min(86vh,760px);background:var(--paper);border-radius:28px;display:flex;flex-direction:column;overflow:hidden;transform:translateY(20px) scale(.98);transition:transform .4s var(--ease);box-shadow:0 50px 100px -40px rgba(0,0,0,.6)}
+.amod.on .am-in{transform:none}
+.am-h{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.am-h b{display:block;font-size:19px;color:var(--plum)}.am-h span{font-size:13px;color:var(--mute)}
+.am-x{width:40px;height:40px;border-radius:50%;background:var(--soft);font-size:16px;flex:none}
+.am-b{flex:1;position:relative;background:#fff}.am-b iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.am-f{padding:10px 22px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);text-align:center}.am-f a{color:var(--plum);font-weight:700}
+@media(max-width:600px){.amod{padding:0;place-items:end center}.am-in{height:92vh;border-radius:24px 24px 0 0}}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:99px;font-size:14px;opacity:0;transition:.4s var(--ease);z-index:90;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.disc{font-size:12px;opacity:.5;margin-top:18px}
+/* founder */
+.fo{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.fcard{position:relative;perspective:1200px}
+.fcard-in{position:relative;border-radius:34px;overflow:hidden;aspect-ratio:3/4;transform-style:preserve-3d;transition:transform .2s linear;box-shadow:0 50px 90px -40px rgba(58,21,52,.6)}
+.fcard-in img{width:100%;height:100%;object-fit:cover}
+.arch picture,.fcard-in picture{display:block;width:100%;height:100%}
+.fcard-in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(29,20,24,.75));pointer-events:none}
+.fcard .glare{position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,30%),rgba(255,255,255,.28),transparent 45%);pointer-events:none;z-index:2;mix-blend-mode:overlay}
+.fname{position:absolute;left:26px;right:26px;bottom:24px;color:#fff;z-index:3}
+.fname b{display:block;font-size:30px;font-weight:800;font-stretch:80%;letter-spacing:-.03em;line-height:1}
+.fname span{font-size:14px;opacity:.85}
+.fcard .rot{right:-40px;top:30px;z-index:4}
+.fcard .rot .core{background:var(--coral);color:#fff}
+.f-tag{position:absolute;left:-22px;top:46%;z-index:4;background:var(--quince);color:var(--plum);font-weight:800;padding:10px 16px;border-radius:14px;transform:rotate(-6deg);box-shadow:0 14px 30px -12px rgba(58,21,52,.5);font-size:15px}
+.fq{font-weight:500;font-size:clamp(22px,2.2vw,30px);line-height:1.3;letter-spacing:-.015em;color:var(--plum);margin:22px 0 34px;position:relative}
+.fq .wd{color:#7a6874;transition:color .4s}
+.fq .wd.on{color:var(--plum)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:24px}
+.st{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:22px}
+.st b{display:block;font-size:64px;font-weight:800;font-stretch:78%;letter-spacing:-.04em;line-height:.9;color:var(--plum)}
+.st b sup{font-size:.45em;color:var(--coral);vertical-align:top;margin-left:2px}
+.st span{font-size:14px;color:var(--mute)}
+.inst{display:flex;gap:8px;flex-wrap:wrap}
+.inst span{padding:9px 14px;border-radius:99px;background:var(--soft);font-size:14px;font-weight:600}
+.inst span:first-child{background:transparent;color:var(--mute);font-weight:500;padding-left:0}
+/* offer */
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:stretch;margin-top:50px}
+.seats{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:34px;display:flex;flex-direction:column;justify-content:space-between}
+.seat-g{display:grid;grid-template-columns:repeat(10,1fr);gap:10px;margin:26px 0}
+.seat-g i{aspect-ratio:1;border-radius:50%;border:2px solid var(--plum);transform:scale(0);transition:transform .5s var(--ease)}
+.seat-g i.full{background:var(--plum)}
+.seat-g i.left{border-color:var(--coral);border-style:dashed}
+.seats.in .seat-g i.left{animation:seatp 1.6s ease-in-out 1.2s infinite}
+@keyframes seatp{50%{transform:scale(1.18);background:rgba(255,122,90,.15)}}
+.seat-c{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:var(--mute);margin-top:-12px;margin-bottom:18px}.seat-c b{color:var(--coral);font-size:15px}
+.seats.in .seat-g i{transform:scale(1)}
+.seat-g i:hover{background:var(--quince)}
+.seats p{color:var(--mute)}
+.steps3{list-style:none;margin:24px 0;padding:0;display:flex;flex-direction:column;gap:16px;counter-reset:st}.steps3 li{display:grid;grid-template-columns:40px 1fr;column-gap:14px;counter-increment:st}.steps3 li::before{content:counter(st);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font-weight:800}.steps3 b{color:var(--plum);font-size:17px}.steps3 span{color:var(--mute);font-size:15px;line-height:1.45}
+.seats b.big{font-size:clamp(34px,4vw,52px);font-weight:800;font-stretch:80%;letter-spacing:-.03em;line-height:1;display:block;color:var(--plum)}
+.ocard{background:var(--ink);color:#fff;border-radius:32px;padding:36px;position:relative;overflow:hidden}
+.ocard::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,90,.35),transparent 65%);right:-160px;top:-180px;animation:glow 8s ease-in-out infinite alternate}
+@keyframes glow{to{transform:translate(-60px,40px)}}
+.ocard .tag{display:inline-block;background:var(--quince);color:var(--plum);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:8px;position:relative}
+.ocard h3{font-size:44px;margin:16px 0 4px;position:relative}
+.ocard .pr{opacity:.7;margin-bottom:24px;position:relative}
+.ocard ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px;position:relative}
+.ocard li{display:flex;gap:12px;align-items:flex-start}
+.ocard li i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;font-style:normal;font-size:12px;margin-top:2px}
+.ocard .small{font-size:13px;opacity:.6;margin-top:14px;position:relative}
+.ocard .btn{position:relative}
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+.qa{border-top:1.5px solid var(--line)}
+.qa:last-child{border-bottom:1.5px solid var(--line)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;text-align:left;font-size:20px;font-weight:600}
+.qa button .pl{width:36px;height:36px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;transition:transform .4s var(--ease),background .3s}
+.qa.op2 button .pl{transform:rotate(45deg);background:var(--quince)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.qa.op2 .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden}
+.qa .ans p{padding:0 50px 24px 0;color:var(--mute)}
+/* close */
+.close{background:var(--coral);color:var(--plum);text-align:center;overflow:hidden;padding:140px 0}
+.close h2{font-size:clamp(56px,10vw,150px)}
+.close h2 em{color:#fff}
+.close p{font-size:19px;margin:24px 0 34px}
+.close .float-e{position:absolute;font-size:44px;animation:bob 6s ease-in-out infinite}
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:70px 0 40px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.3fr .8fr .8fr 1fr 1.3fr;gap:30px}
+.fcontact li{line-height:1.45}
+.paylogos{margin-top:40px}.paylogos img{display:block;max-width:100%;height:auto;opacity:.9}
+footer .logo{color:#fff;font-size:40px}
+footer h2{color:#fff;font-weight:700;line-height:1.55;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.legal{border-top:1px solid rgba(255,255,255,.12);margin-top:50px;padding-top:24px;font-size:12.5px;opacity:.7}
+/* responsive */
+@media(max-width:960px){
+.nav ul{display:none}
+.mbtn{display:block}
+.nav-r .btn{padding:11px 16px}
+.hero{padding-top:100px}
+.hero-grid,.prob-head,.sim,.intro,.res,.fo,.offer,.faq{grid-template-columns:1fr}
+.hero h1{font-size:clamp(44px,12vw,64px)}
+.hero-vis{display:none}
+.hero{padding-bottom:28px}
+.rot{width:96px;height:96px;right:2%}
+.tips{grid-template-columns:1fr}
+.tip{padding:14px 16px}.strip{margin-top:0}
+.tip .n{font-size:26px}
+.tip b{margin:0}
+.sec{padding:90px 0}
+.lanes{padding:24px 16px}
+.lane,.wk{grid-template-columns:1fr;gap:10px}
+.wk>span{display:none}
+.cell{height:40px;border-radius:8px;font-size:12px}
+.cells,.wk div{gap:3px}
+.how-grid{grid-template-columns:1fr;gap:0}
+.how-phone{display:none}
+.step{min-height:0;opacity:1;padding:40px 0;border-top:1px solid var(--line)}
+.step .mini{display:block;margin-top:24px}
+.step .mini .phone{margin:0 auto;width:280px;max-height:none}
+.bento{grid-template-columns:1fr}.bc0{grid-template-columns:1fr;gap:24px}.pal{grid-template-columns:1fr}
+.bc{min-height:320px}
+.fan{height:360px}
+.fan .mc{width:180px;height:260px;margin:-130px 0 0 -90px}
+.fan .mc:nth-child(1){transform:rotate(-12deg) translate(-80px,14px)}
+.fan .mc:nth-child(3){transform:rotate(12deg) translate(80px,14px)}
+.res{gap:34px}
+.dg{grid-template-columns:1fr}
+.fo{gap:50px}
+.fcard{max-width:420px;margin:0 auto;width:86%}
+.fcard .rot{right:-24px}
+.fgrid{grid-template-columns:1fr 1fr}.fcontact{grid-column:1/-1}
+.qa button{font-size:18px}
+}
+@media(max-width:520px){.sim-l,.sim-r{padding:22px 18px}.day{aspect-ratio:.6}.days{gap:4px}.day{border-radius:12px;padding:8px 2px}.day .em{font-size:22px}.day small{display:none}.st b{font-size:50px}.front .pn{font-size:38px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
+/* cookie consent */
+.ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:140;display:flex;justify-content:center;pointer-events:none}
+.ck[hidden]{display:none}
+.ck-in{pointer-events:auto;width:min(560px,100%);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:18px 20px;box-shadow:0 24px 60px -20px rgba(29,20,24,.45);font-size:14.5px;line-height:1.5}
+.ck-in b{display:block;font-size:16px;color:var(--plum);margin-bottom:4px}
+.ck-in a{color:var(--plum);font-weight:600}
+.ck-opts{margin:12px 0 0;display:grid;gap:10px}
+.ck-opts[hidden]{display:none}
+.ck-in p{margin:0}
+@media(max-width:600px){.ck{left:10px;right:10px;bottom:10px}.ck-in{padding:14px 16px;font-size:13.5px;border-radius:18px}.ck-in b{font-size:15px;margin-bottom:2px}.ck-b{margin-top:10px;gap:6px}.ck-b button{min-width:0;padding:9px 10px}}
+.ck-opts label{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:10px 12px;cursor:pointer}
+.ck-opts input{margin-top:3px;accent-color:var(--plum);width:17px;height:17px;flex:none}
+.ck-opts small{display:block;color:var(--mute)}
+.ck-b{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.ck-b button{flex:1 1 0;min-width:96px;padding:11px 14px;border-radius:999px;border:1.5px solid var(--plum);background:#fff;color:var(--plum);font:inherit;font-weight:700;cursor:pointer}
+.ck-b button:hover{background:var(--plum);color:#fff}
+.flink{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.flink:hover{color:#fff}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Aybi", "url": "https://getaybi.com/", "logo": "https://getaybi.com/apple-touch-icon.png", "email": "merhaba@getaybi.com", "description": "Dietitian-supervised online nutrition planning and follow-up, renewed every week.", "sameAs": ["https://www.instagram.com/getaybi/"]}</script>
+</head>
+<body>
+<div id="prog"></div>
+<header><nav class="nav" id="nav">
+<a href="#top" class="logo" aria-label="aybi">ayb<span class="i">ı</span></a>
+<ul><li><a href="#profil">Profile quiz</a></li><li><a href="#sistem">How it works</a></li><li><a href="#hafta">Build your week</a></li><li><a href="#kurucu">Founder</a></li><li><a href="#sss">FAQ</a></li></ul>
+<div class="nav-r"><a class="lang" id="lang" href="../" hreflang="tr" lang="tr" aria-label="TR, Türkçe sürüm"><span aria-hidden="true">EN /</span>TR</a><a class="btn btn-p" href="#basvur" data-apply target="_blank" rel="noopener">Get started <span class="ar">→</span></a><button class="mbtn" id="mbtn" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button></div>
+</nav>
+<div class="msheet" id="msheet"><div class="ms-in">
+<a href="#profil">Profile quiz <span>2 min</span></a><a href="#sistem">How it works</a><a href="#hafta">Build your week</a><a href="#kurucu">Founder <span>Dietitian Şule Güzelsoy</span></a><a href="#basvur">Early access</a><a href="#sss">FAQ</a>
+<a class="btn btn-p ms-cta" href="#basvur" data-apply target="_blank" rel="noopener">Get started <span class="ar">→</span></a>
+</div></div></header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy">
+<span class="eyebrow"><i></i>Early access is open · Fully online</span>
+<h1 class="disp">Your life changes.<br><em>So does your plan.</em></h1>
+<p class="lead">Aybi is a personal nutrition plan and follow-up, <b>rebuilt every week</b> around your trips, invitations and busy days. Dietitian-supervised, fully online.</p>
+<div class="ctas">
+<a class="btn btn-p" href="#basvur" data-apply target="_blank" rel="noopener">Get started <span class="ar">→</span></a>
+<a class="btn btn-g" href="#profil">Find your profile · 2 min</a>
+</div>
+<div class="trust"><img class="av" id="trustAv" alt=""><div>Founded by <b>Dietitian Şule Güzelsoy</b> · 12 years, more than 1,000 clients</div></div>
+</div>
+<div class="hero-vis" aria-hidden="true">
+<div class="sun"></div><div class="dotc"></div>
+<div class="arch"><picture><source srcset="../hero.webp" type="image/webp"><img src="../hero.jpg" alt=""></picture></div>
+<div class="notif"><div class="ni-h"><span class="ni-ic">a</span><b>Aybi</b><span>now</span></div><p><b>Friday’s birthday is planned 🎂</b>I’ve adjusted your day around it. Nothing is off limits at the table.</p></div>
+<div class="okpill"><i>✓</i>Your plan is ready for this week</div>
+</div>
+</div></section>
+<div class="wrap strip"><div class="tips">
+<div class="tip"><span class="n">01</span><b>Gets to know you</b><span>A short introduction to learn what your real day looks like.</span></div>
+<div class="tip"><span class="n">02</span><b>Builds your plan</b><span>A plan made for you, with a short check-in every day.</span></div>
+<div class="tip"><span class="n">03</span><b>Renews it weekly</b><span>The plan is updated for the week ahead of you.</span></div>
+</div></div>
+
+<div class="mqw" aria-hidden="true"><div class="mq"><div class="mq-t">
+<span>Not “never”, <em>just how often</em> <i>✺</i> Hard days are <em>part of the plan</em> <i>✺</i> Not the scale, <em>a routine</em> <i>✺</i> Without <em>cancelling your social life</em> <i>✺</i> Every week, <em>anew</em> <i>✺</i></span>
+<span>Not “never”, <em>just how often</em> <i>✺</i> Hard days are <em>part of the plan</em> <i>✺</i> Not the scale, <em>a routine</em> <i>✺</i> Without <em>cancelling your social life</em> <i>✺</i> Every week, <em>anew</em> <i>✺</i></span>
+</div></div></div>
+
+<!-- QUIZ -->
+<section class="quiz-sec sec" id="profil" data-clarity-mask="true"><div class="wrap">
+<div class="qz" id="qz">
+<div class="stage show" id="stIntro"><div class="intro">
+<div>
+<span class="eyebrow r"><i></i>Profile quiz</span>
+<h2 class="disp r" style="margin-top:16px">Which Aybi profile <em>are you?</em></h2>
+<p class="r d1">7 short questions. At the end, a profile card that captures your pattern, one you’ll want to send to a friend. It’s not a diagnosis, just a fun way to get to know yourself a little better.</p>
+<button class="btn btn-q r d2" id="qStart">Start the quiz <span>→</span></button>
+<div class="meta r d3"><span>⏱ 2 minutes</span><span>🔒 No sign-up</span><span>🎴 5 profiles</span></div>
+</div>
+<div class="fan r d1" id="fan"></div>
+</div></div>
+<div class="stage" id="stQ"><div class="qbox">
+<div class="qtop"><button class="qback" id="qBack" aria-label="Back">←</button><div class="qbar"><i id="qBar"></i></div><span class="qn" id="qN">1/7</span></div>
+<div class="qt" id="qT"></div><div class="qh" id="qH"></div>
+<div class="ops" id="qO"></div>
+<div class="qnext" id="qNext"></div>
+</div></div>
+<div class="stage" id="stP"><div class="proc"><div class="orb"></div><p id="pTxt">Reading your answers…</p></div></div>
+<div class="stage" id="stR"><div class="res">
+<div style="text-align:center"><div class="flip" id="flip"><div class="flip-in"><div class="face front" id="cFront"></div><div class="face back" id="cBack"></div></div></div><button class="fliphint" id="flipHint">↻ Flip the card, the back is about you</button></div>
+<div class="det" id="det"></div>
+</div></div>
+</div>
+</div></section>
+
+<!-- HOW -->
+<section class="how sec" id="sistem"><div class="wrap">
+<div class="how-top">
+<span class="eyebrow r">How it works</span>
+<h2 class="h2 disp r" style="margin-top:14px">Not just a list. A system that <em>keeps going.</em></h2>
+<p class="lead r d1">We prepare a nutrition plan made for you. Then we’re there every day with a short check-in, and every week your plan is readjusted to the week you’re actually living.</p>
+</div>
+<div class="how-grid">
+<div class="how-steps">
+<article class="step" data-i="0"><span class="num">01</span><h3 class="disp">Gets to know you.</h3><p>When do you wake up, where do you have lunch, what time of day is hardest? The plan starts from your real day.</p><div class="mini"></div></article>
+<article class="step" data-i="1"><span class="num">02</span><h3 class="disp">Prepares your plan.</h3><p>A nutrition plan made for you, in household measures, with your meals, recipes and alternatives ready. It’s not a fixed list; it’s built around your rhythm, the foods you love and your difficult moments.</p><div class="mini"></div></article>
+<article class="step" data-i="2"><span class="num">03</span><h3 class="disp">20 seconds a day.</h3><p>No long forms. Just a one-tap check-in. Had a hard day? You get a way to pick up where you left off right away.</p><div class="mini"></div></article>
+<article class="step" data-i="3"><span class="num">04</span><h3 class="disp">Renewed every week.</h3><p>What works stays, what’s hard changes. The plan is prepared around whatever is coming up in your week.</p><div class="mini"></div></article>
+</div>
+<div class="how-phone"><div class="phone"><div class="screens" id="screens">
+<div class="scr" data-s="0"><div class="sh x"><small>Introduction</small>Tell us a bit about you</div>
+<div class="fld x"><small>What time does your day start?</small><b>07:30</b></div>
+<div class="fld x"><small>Where do you usually have lunch?</small><b>At the office</b></div>
+<div class="fld x"><small>Your most difficult moment?</small><b>Getting home at night</b></div>
+<div class="fld x"><small>Any trips this month?</small><b>2, for work</b></div>
+<div class="fld x"><small>Something you won’t give up?</small><b>Weekend breakfast</b></div></div>
+<div class="scr" data-s="1"><div class="sh x"><small>Tuesday · Today’s plan</small>Your plan is ready</div>
+<div class="ml x"><span>☀️ Breakfast · 08:00</span><i>✓</i></div>
+<div class="ml x"><span>🥗 Lunch · 13:00</span><i>✓</i></div>
+<div class="meal x"><div class="mimg"><svg viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice"><rect width="120" height="80" fill="#e9dccd"/><rect y="52" width="120" height="28" fill="#c9a98a"/><ellipse cx="60" cy="44" rx="40" ry="26" fill="#fffdf9"/><ellipse cx="60" cy="44" rx="31" ry="19" fill="#f4ede4"/><ellipse cx="50" cy="42" rx="13" ry="8" fill="#c9824b"/><ellipse cx="52" cy="40" rx="8" ry="4" fill="#dfa06a"/><circle cx="70" cy="36" r="5" fill="#e0603f"/><circle cx="76" cy="44" r="4.5" fill="#f2c14e"/><circle cx="68" cy="49" r="4" fill="#e0603f"/><path d="M58 52c6-6 14-6 20-2-6 4-14 6-20 2z" fill="#5e8f4e"/><path d="M40 50c4-5 10-5 14-2-4 3-10 4-14 2z" fill="#7fae5e"/><circle cx="96" cy="30" r="8" fill="#fffdf9"/><circle cx="96" cy="30" r="5.5" fill="#f3efe6"/></svg><span>Dinner · 19:30</span></div><div class="mb"><b>Baked chicken with vegetables, yoghurt salad</b><small>25 min · portions in household measures</small><div class="mlinks"><a>Recipe →</a><a>Eating out →</a></div></div></div>
+<div class="ok-b x">✓ Dietitian-supervised</div></div>
+<div class="scr" data-s="2"><div class="sh x"><small>21:04 · WhatsApp</small>Daily check-in</div>
+<div class="chat x"><div class="bub">How was today? Just pick one.</div></div>
+<div class="opts x"><span>😌 Good</span><span>🙂 So-so</span><span class="pk">😵‍💫 Hard</span></div>
+<div class="chat x"><div class="bub me">Hard. My meeting ran late and the evening got away from me.</div></div>
+<div class="chat x"><div class="bub">Days like this happen, nothing is ruined. Tomorrow you carry on from where you were. I’ve added a small prep reminder for the evening.</div></div></div>
+<div class="scr" data-s="3"><div class="sh x"><small>Sunday · Weekly note</small>Your new week is ready</div>
+<div class="ring x"><svg viewBox="0 0 70 70"><circle class="bg" cx="35" cy="35" r="28"/><circle class="fg" cx="35" cy="35" r="28"/></svg><div><b>5 / 7</b><span>days on track</span></div></div>
+<div class="chg x"><i class="u">↻</i><div>Evening strategy updated to fit your hours</div></div>
+<div class="chg x"><i class="p">+</i><div>Friday’s birthday dinner is planned</div></div>
+<div class="chg x"><i>−</i><div>A habit you found hard was simplified</div></div></div>
+</div></div></div>
+</div>
+
+<!-- SIMULATOR -->
+<div id="hafta" class="sim">
+<div class="sim-l r">
+<span class="eyebrow">Try it</span>
+<h3 class="disp" style="font-size:clamp(32px,3.4vw,46px);margin-top:10px">What’s on <em style="color:var(--coral)">in your week?</em></h3>
+<p style="color:var(--mute);margin-top:8px">Tick what’s happening this week and see how Aybi adjusts the plan.</p>
+<div class="pal" id="pal"></div>
+<div class="days" id="days"></div>
+</div>
+<div class="sim-r r d1">
+<span class="eyebrow" style="color:rgba(255,255,255,.7);position:relative">How Aybi handles this week</span>
+<div class="cnt" style="margin-top:16px"><div><b id="nAdj">0</b><span>adjustments</span></div><div><b>0</b><span>forbidden foods</span></div></div>
+<ul class="adj" id="adj"></ul>
+<p class="sim-note">Example only. Your real plan is prepared for you after the introduction.</p>
+</div>
+</div>
+</div></section>
+
+<!-- BELIEFS -->
+<section class="sec"><div class="wrap">
+<h2 class="h2 disp r" style="max-width:1000px">Unlike the diets you know: <em>made entirely for you.</em></h2>
+<div class="bento">
+<div class="bc bc0 r" id="bc0"><div><h3 class="disp">No ready-made list.<br>Your own plan.</h3><p>The plan is built from scratch around your hours, the foods you love, your difficult moments and the week ahead. No two people’s plans look alike.</p></div>
+<div class="chips"><span>⏰ Up at 07:30</span><span>🏢 Lunch at the office</span><span>🌙 Evenings are hard</span><span>🥐 Weekend breakfast is a must</span><span>✈️ 2 trips a month</span><span>🏃 Workouts Tue & Thu</span><span class="me">= your plan</span></div></div>
+<div class="bc bc1 r" id="bc1"><div><div class="dots7"><i></i><i class="lv"></i><i></i><i></i><i></i><i class="lv"></i><i></i></div></div><div><h3 class="disp">Not “never”, just how often.</h3><p>You don’t give up what you love. How often, and which day balances it out, is part of the plan.</p></div></div>
+<div class="bc bc2 r d1" id="bc2"><svg class="spark" viewBox="0 0 300 110" preserveAspectRatio="none"><path d="M5,40 C40,38 60,34 90,38 S120,92 140,90 S170,46 200,40 S260,30 295,26"/><circle cx="140" cy="90" r="7"/><text x="154" y="104">hard day</text><text x="228" y="18">onwards</text></svg><div><h3 class="disp">Hard days aren’t exceptions.</h3><p>Trips, invitations, your period, a heavy project week. They’re all part of the plan and prepared for in advance.</p></div></div>
+<div class="bc bc3 r d2" id="bc3"><div class="grid28" id="g28"></div><div><h3 class="disp">Not the scale, a routine.</h3><p>No counting calories, no living by the scale. The goal is a routine you can keep up.</p></div></div>
+</div>
+</div></section>
+
+<!-- PROBLEM -->
+<section class="sec"><div class="wrap">
+<div class="prob-head">
+<h2 class="h2 disp r">Diets start on Monday and end <em>on the first trip.</em></h2>
+<p class="lead r d1">The problem isn’t not knowing what to eat. A fixed plan can’t hold up against a changing life. Aybi adjusts the plan before the hard week arrives, so you don’t have to “start over”.</p>
+</div>
+<div class="lanes r" id="lanes">
+<div class="lane a"><div class="lane-l"><b>Fixed plan</b><span>Written once</span></div><div class="cells" id="laneA"></div></div>
+<div class="lane b"><div class="lane-l"><b>Aybi</b><span>Adjusted every week</span></div><div class="cells" id="laneB"></div></div>
+<div class="wk"><span></span><div id="wkn"></div></div>
+<div class="legend"><span><i style="background:var(--leaf)"></i>On plan</span><span><i style="background:var(--quince)"></i>Hard week, plan adjusted</span><span><i style="background:#ddd3cc"></i>Dropped off</span><span>For illustration only</span></div>
+</div>
+</div></section>
+
+<!-- FOUNDER -->
+<section class="sec" id="kurucu"><div class="wrap fo">
+<div class="fcard r" id="fcard">
+<div class="fcard-in" id="fcardIn"><picture><source srcset="../founder.webp" type="image/webp"><img id="fimg" src="../founder.jpg" alt="Dietitian Şule Güzelsoy"></picture><div class="glare"></div><div class="fname"><b>Dietitian Şule Güzelsoy</b><span>Founder, Aybi</span></div></div>
+<div class="rot"><svg viewBox="0 0 120 120"><defs><path id="c2" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#c2" textLength="290" lengthAdjust="spacing">founder · dietitian · aybi ·</textPath></text></svg><span class="core">✦</span></div>
+<div class="f-tag">Hello 👋</div>
+</div>
+<div>
+<span class="eyebrow r">Founder</span>
+<h2 class="h2 disp r" style="margin-top:14px">Aybi was founded by a <em>dietitian.</em></h2>
+<p class="fq" id="fq">“Here’s what I’ve seen in 12 years: people know what to eat. The hard moment is when life doesn’t fit the plan. We built Aybi for those moments.”</p>
+<div class="stats r" id="stats"><div class="st"><b data-c="12">0</b><span>years of one-to-one client work</span></div><div class="st"><b data-c="1000">0</b><span>clients worked with</span></div></div>
+<div class="inst r d1"><span>Experience:</span><span>Etiler Memorial</span><span>Nutricia</span><span>Mass Sport</span></div>
+</div>
+</div></section>
+
+<!-- OFFER -->
+<section class="sec" id="basvur" style="padding-top:40px"><div class="wrap">
+<span class="eyebrow r"><i></i>Early access</span>
+<h2 class="h2 disp r" style="margin-top:14px;max-width:900px">From application to <em>your first plan.</em></h2>
+<div class="offer">
+<div class="seats r" id="seats"><div><b class="big">How do you start?</b><ol class="steps3"><li><b>A 2-minute application</b><span>A few short questions to check that Aybi is suitable for you.</span></li><li><b>A reply within 24 hours</b><span>Dietitian Şule Güzelsoy reviews your application and messages you on WhatsApp.</span></li><li><b>Your first plan within 2 working days</b><span>After the intake form, your plan arrives on WhatsApp.</span></li></ol></div><p>We’re starting with Aybi’s first clients, so you begin in closer contact with our founder.</p></div>
+<div class="ocard r d1"><span class="tag">Early access</span><h3 class="disp">Aybi Takip</h3><p class="pr"><b style="font-size:34px;opacity:1;color:#fff;font-weight:800">1,500 TL</b> / month</p>
+<ul><li><i>✓</i>A personal initial assessment and plan</li><li><i>✓</i>A short WhatsApp check-in every day</li><li><i>✓</i>A plan updated every week, with a weekly note</li><li><i>✓</i>Preparation in advance for trips, invitations and busy weeks</li><li><i>✓</i>A dietitian’s review if you have a health condition</li></ul>
+<a class="btn btn-q" href="#basvur" data-apply target="_blank" rel="noopener">Buy · 1,500 TL/month <span>→</span></a>
+<p class="small">Before you buy, there’s a 2-minute suitability form. If Aybi is suitable for you, you pay securely with iyzico through a link sent on WhatsApp. Unconditional refund in the first 14 days · Stop any month you like · <a href="../hizmet-ve-fiyat.html" hreflang="tr" style="color:inherit">Service and price details (in Turkish)</a></p></div>
+</div>
+</div></section>
+
+<!-- FAQ -->
+<section class="sec" id="sss" style="padding-top:40px"><div class="wrap faq">
+<div><span class="eyebrow r">Questions</span><h2 class="h2 disp r" style="margin-top:14px">Anything <em>on your mind?</em></h2></div>
+<div id="faq"></div>
+</div></section>
+
+<!-- CLOSE -->
+<section class="close"><div class="wrap" style="position:relative">
+<span class="float-e" style="left:4%;top:-20px">✺</span><span class="float-e" style="right:6%;bottom:10px;animation-delay:-2s">✦</span>
+<h2 class="disp r">This time, don’t just start. <em>Keep going.</em></h2>
+<p class="r d1">The suitability form takes 2 minutes. If Aybi is suitable for you, your payment link arrives within 24 hours.</p>
+<a class="btn btn-p r d2" href="#basvur" data-apply target="_blank" rel="noopener">Get started <span class="ar">→</span></a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a href="#top" class="logo" aria-label="aybi">ayb<span class="i">ı</span></a><p style="margin-top:14px;max-width:280px">Personal nutrition planning and follow-up, readjusted every week. Dietitian-supervised, online.</p></div>
+<div><h2>Aybi</h2><ul><li><a href="#sistem">How it works</a></li><li><a href="#profil">Profile quiz</a></li><li><a href="#kurucu">Founder</a></li><li><a href="../hizmet-ve-fiyat.html" hreflang="tr">Service and price (in Turkish)</a></li><li><a href="../hakkimizda.html" hreflang="tr">About us (in Turkish)</a></li></ul></div>
+<div><h2>Support</h2><ul><li><a href="#sss">FAQ</a></li><li><a href="#basvur">Early access</a></li></ul></div>
+<div><h2>Legal</h2><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="../satis-ve-iade.html" hreflang="tr">Delivery and refund terms (in Turkish)</a></li><li><a href="../mesafeli-hizmet-sozlesmesi.html" hreflang="tr">Distance sales contract (in Turkish)</a></li><li><a href="../cerez-politikasi.html" hreflang="tr">Cookie policy (in Turkish)</a></li><li id="ckLi" hidden><button class="flink" id="ckOpen" type="button">Cookie preferences</button></li></ul></div>
+<div class="fcontact"><h2>Contact</h2><ul>
+<li><a href="mailto:merhaba@getaybi.com">merhaba@getaybi.com</a></li>
+<li><a href="../hizmet-ve-fiyat.html" hreflang="tr">Seller details, address and phone (in Turkish)</a></li>
+</ul></div>
+</div>
+<div class="paylogos"><img src="../img/iyzico-logo-band-white@2x.png" width="456" height="32" alt="Pay with iyzico, Mastercard, Visa, American Express and Troy" loading="lazy"></div>
+<p class="legal">Last updated: 27 December 2026 · Content editor: Dietitian Şule Güzelsoy · <a href="mailto:merhaba@getaybi.com">merhaba@getaybi.com</a><br>© 2026 Aybi · Online nutrition follow-up programme. It does not replace medical diagnosis or treatment. The profile quiz is for fun and self-awareness; it is not a health assessment.</p>
+</div></footer>
+<div class="toast" id="toast"></div>
+<div class="ck" id="ck" role="dialog" aria-label="Cookie preferences" hidden><div class="ck-in">
+<b>Your cookie preferences</b>
+<p>We use analytics cookies only if you agree. If you don’t, we still do limited page measurement without cookies. <a href="../cerez-politikasi.html" hreflang="tr">Cookie Policy (in Turkish)</a></p>
+<div class="ck-opts" id="ckOpts" hidden></div>
+<div class="ck-b"><button type="button" data-ck="reject">Reject</button><button type="button" data-ck="prefs">Preferences</button><button type="button" data-ck="accept">Accept</button></div>
+</div></div>
+
+<div class="amod" id="amod" role="dialog" aria-modal="true" aria-label="Suitability form before you buy"><div class="am-in">
+<div class="am-h"><div><b>Suitability form before you buy</b><span>2 minutes · We reply on WhatsApp within 24 hours</span></div><button class="am-x" id="amx" aria-label="Close">✕</button></div>
+<div class="am-b"><iframe id="amf" title="Aybi application form" loading="lazy"></iframe></div>
+<div class="am-f">Form didn’t load? <a id="amalt" target="_blank" rel="noopener">Open it in a new tab →</a></div>
+</div></div>
+
+<script>
+document.documentElement.classList.add('js');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* BAŞVURU FORMU: İngilizce form adresi yalnızca burada değişir (tally.so/r/ sonrasındaki kod). */
+const FORM_ID='J107Nd';
+const TALLY='https://tally.so/r/'+FORM_ID;
+$$('a[data-apply]').forEach(a=>a.href=TALLY);
+/* progress + nav */
+const prog=$('#prog'),nav=$('#nav');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight))+')';nav.classList.toggle('sh',h.scrollTop>20);lanesTick();},{passive:true});
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.18});
+$$('.r,.bc,.seats').forEach(el=>io.observe(el));
+$$('.chips span').forEach((c,i)=>c.style.transitionDelay=(i*.12+.2)+'s');
+$('#trustAv').src=$('#fimg').currentSrc||$('#fimg').src;
+
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+/* lanes */
+const LA=$('#laneA'),LB=$('#laneB');
+for(let i=1;i<=12;i++){
+ let a='',b='',ta='',tb='',ea='',eb='';
+ if(i===4){a='br';ea='✈️';ta='<span class="tg">Trip</span>';b='ev';eb='✈️';tb='<span class="tg">Adjusted</span>';}
+ else if(i>4){a='br';}
+ if(i===8){b='ev';eb='🎂';tb='<span class="tg">Party</span>';}
+ if(i===11){b='ev';eb='💼';}
+ LA.insertAdjacentHTML('beforeend',`<div class="cell ${a}" data-i="${i}">${ea}${ta}</div>`);
+ LB.insertAdjacentHTML('beforeend',`<div class="cell ${b}" data-i="${i}">${eb}${tb}</div>`);
+ $('#wkn').insertAdjacentHTML('beforeend',`<span>${i}</span>`);
+}
+const lanesEl=$('#lanes'),cellsAll=$$('#lanes .cell');
+function lanesTick(){}
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();for(let n=1;n<=12;n++)setTimeout(()=>cellsAll.forEach(c=>{if(+c.dataset.i===n)c.classList.add('f')}),RM?0:n*110);}}),{threshold:.25}).observe(lanesEl);
+
+/* how: sticky phone */
+const scrs=$$('#screens .scr'),steps=$$('.step');
+steps.forEach((s,i)=>{const ph=document.createElement('div');ph.className='phone';const sc=document.createElement('div');sc.className='screens';const cl=scrs[i].cloneNode(true);cl.classList.add('cur');sc.appendChild(cl);ph.appendChild(sc);s.querySelector('.mini').appendChild(ph);});
+function showScr(i){scrs.forEach((s,j)=>{s.classList.toggle('cur',j===i);s.classList.remove('on');});requestAnimationFrame(()=>requestAnimationFrame(()=>scrs[i].classList.add('on')));steps.forEach((s,j)=>s.classList.toggle('act',j===i));}
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){showScr(+e.target.dataset.i);const m=e.target.querySelector('.mini .scr');m.classList.remove('on');requestAnimationFrame(()=>requestAnimationFrame(()=>m.classList.add('on')));}}),{rootMargin:'-40% 0px -40% 0px'});
+steps.forEach(s=>sio.observe(s));showScr(0);
+
+/* simulator */
+const EVT={yogun:{e:"💼",n:"Late meeting on Tuesday",d:1,t:"Your unprepared-day plan kicks in: the easiest option for that evening is already decided."},spor:{e:"🏃",n:"Workout on Wednesday",d:2,t:"Meal times shift to fit your workout."},regl:{e:"🌙",n:"Period on Thursday",d:3,t:"A more flexible rhythm, with room made in advance for sweet cravings."},davet:{e:"🎂",n:"Birthday on Friday",d:4,t:"The party day is planned. Your day is adjusted around it, and nothing is off limits at the table."},disari:{e:"🍽️",n:"Eating out on Saturday",d:5,t:"A simple eating-out guide, so the menu doesn’t feel like an exam."},yol:{e:"🚗",n:"Long drive on Sunday",d:6,t:"A prep message the day before and a practical strategy for meals on the road."}};
+const DN=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+const on=new Set(["yogun","davet","yol"]);let last=null;
+const pal=$('#pal'),days=$('#days'),adj=$('#adj');
+pal.innerHTML=Object.entries(EVT).map(([k,v])=>`<button data-k="${k}" aria-pressed="false"><span class="cb">✓</span><span class="em2">${v.e}</span><span>${v.n}</span></button>`).join('');
+pal.onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);last=on.has(k)?EVT[k].d:null;drawSim();};
+function drawSim(){[...pal.children].forEach(b=>{const o=on.has(b.dataset.k);b.classList.toggle('sel',o);b.setAttribute('aria-pressed',o);});
+ const byDay=DN.map((_,i)=>Object.entries(EVT).find(([k,v])=>v.d===i&&on.has(k)));
+ days.innerHTML=DN.map((d,i)=>{const x=byDay[i];return `<div class="day ${x?'has':''}"><b>${d}</b><span class="em" ${i===last?'':'style="animation:none"'}>${x?x[1].e:'·'}</span><small>${x?'adjusted':''}</small></div>`}).join('');
+ const items=byDay.map((x,i)=>x?{d:DN[i],t:x[1].t}:null).filter(Boolean);
+ $('#nAdj').textContent=items.length;
+ adj.innerHTML=items.length?items.map((x,j)=>`<li style="animation-delay:${j*.07}s"><b>${x.d}</b><span>${x.t}</span></li>`).join(''):'<li class="empty">A quiet week? Then the plan is quiet too. Tick what’s happening in your week.</li>';}
+drawSim();
+
+/* beliefs grid */
+const g28=$('#g28');const pat="1111011111101111111111101111".split('');
+g28.innerHTML=pat.map(()=>'<i></i>').join('');
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();[...g28.children].forEach((c,i)=>setTimeout(()=>c.classList.add(pat[i]==='1'?'on':'half'),RM?0:i*70));}}),{threshold:.4}).observe(g28);
+
+/* founder: tilt, counters, quote words */
+const fc=$('#fcard'),fci=$('#fcardIn');
+fc.addEventListener('pointermove',e=>{if(RM||e.pointerType!=='mouse')return;const r=fci.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;fci.style.transform=`rotateY(${(x-.5)*12}deg) rotateX(${(.5-y)*10}deg)`;fci.style.setProperty('--gx',x*100+'%');fci.style.setProperty('--gy',y*100+'%');});
+fc.addEventListener('pointerleave',()=>{fci.style.transform='';});
+const fq=$('#fq');fq.innerHTML=fq.textContent.split(' ').map(w=>`<span class="wd">${w}</span>`).join(' ');
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();[...fq.children].forEach((w,i)=>setTimeout(()=>w.classList.add('on'),RM?0:i*90));}}),{threshold:.6}).observe(fq);
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();$$('#stats b').forEach(b=>{const t=+b.dataset.c,t0=performance.now(),D=RM?0:1600;(function f(now){const p=D?Math.min(1,(now-t0)/D):1,v=Math.round(t*(1-Math.pow(1-p,3)));b.innerHTML=v.toLocaleString('en-US')+'<sup>+</sup>';if(p<1)requestAnimationFrame(f);})(t0);});}}),{threshold:.5}).observe($('#stats'));
+/* seats: sayaç 21 Ara'da kaldırıldı (sabit sayı yanıltıcıydı). Gerçek başlayan sayısıyla geri gelirse #seatG/#seatTxt öğeleri eklenip burada doldurulur. */
+if($('#seatG')){const SEATS_TOTAL=20,SEATS_FILLED=0;$('#seatG').innerHTML=Array.from({length:SEATS_TOTAL},(_,i)=>`<i class="${i<SEATS_FILLED?'full':'left'}"></i>`).join('');$('#seatTxt').textContent=`${SEATS_FILLED} people started`;}
+
+/* dil geçişi: reklam etiketleri (utm) dil değişince kaybolmasın */
+$('#lang').href+=location.search;
+/* menu */
+const mb=$('#mbtn');mb.onclick=()=>{const o=document.body.classList.toggle('menu-open');mb.setAttribute('aria-expanded',o);};
+$('#msheet').addEventListener('click',e=>{if(e.target.closest('a')||e.target.id==='msheet'){document.body.classList.remove('menu-open');mb.setAttribute('aria-expanded',false);}});
+/* Clarity özel olayları (yalnızca onay varsa Clarity yüklüdür; kişisel veri ya da cevap içermez) */
+function ce(n){try{if(window.clarity)window.clarity('event',n);}catch(e){}}
+addEventListener('message',e=>{try{const d=typeof e.data==='string'?e.data:JSON.stringify(e.data);if(/(^|\.)tally\.so$/.test(new URL(e.origin).hostname)&&d.includes('FormSubmitted')){ce('basvuru_gonderildi');try{window.clarity('set','basvuru','gonderildi');window.clarity('upgrade','basvuru_gonderildi');}catch(_){}}}catch(_){}});
+/* apply modal: Tally embed inside the site */
+const amod=$('#amod'),amf=$('#amf');
+function openApply(url){ce('basvuru_acildi');const u=new URL(url),q=u.searchParams;q.set('transparentBackground','1');q.set('hideTitle','1');q.set('dynamicHeight','0');
+ const pq=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign'].forEach(k=>{if(pq.get(k))q.set(k,pq.get(k));});if(!q.get('kaynak'))q.set('kaynak','site');
+ const emb='https://tally.so/embed/'+FORM_ID+'?'+q.toString();if(amf.src!==emb)amf.src=emb;$('#amalt').href=url;lockScroll();amod.classList.add('on');}
+/* iOS ve Instagram içi tarayıcı: kaydırmayı body'yi sabitleyerek kilitle, kapatınca eski konuma dön */
+let amY=0,amLocked=false,amOpener=null;
+function lockScroll(){if(amLocked)return;amLocked=true;amOpener=document.activeElement;amY=scrollY;const b=document.body.style;b.position='fixed';b.top=(-amY)+'px';b.left='0';b.right='0';b.width='100%';b.overflow='hidden';}
+function unlockScroll(){if(!amLocked)return;amLocked=false;const b=document.body.style;b.position=b.top=b.left=b.right=b.width=b.overflow='';document.documentElement.style.scrollBehavior='auto';scrollTo(0,amY);document.documentElement.style.scrollBehavior='';}
+function closeApply(){if(!amod.classList.contains('on'))return;amod.classList.remove('on');unlockScroll();try{amf.blur();if(amOpener&&amOpener.focus)amOpener.focus({preventScroll:true});else window.focus();}catch(e){}}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="https://tally.so/r/"]');if(!a||a.id==='amalt')return;e.preventDefault();document.body.classList.remove('menu-open');openApply(a.href);});
+$('#amx').onclick=closeApply;amod.addEventListener('click',e=>{if(e.target===amod)closeApply();});addEventListener('keydown',e=>{if(e.key==='Escape')closeApply();});
+/* faq */
+const FAQ=[["How does Aybi work?","After a short application and an intake form, your plan is prepared. Every day you get a one-tap check-in on WhatsApp, and every week your plan is updated to the week you’re living."],["Who prepares my plan?","Your plan is prepared under a dietitian’s supervision. Applications involving a health condition are reviewed separately."],["When will I get my plan?","Within 48 hours at the latest after you complete the intake form (weekends excluded)."],["Do I have to reply to messages every day?","No. The check-ins take a few seconds and are there to support you, not as homework. A day without a reply doesn’t count as breaking the plan."],["Is it suitable for everyone?","It isn’t suitable for under-18s, during pregnancy, or if you expect to lose a lot of weight in a very short time. If you’re breastfeeding, have a history of an eating disorder or have a serious health condition, your application is reviewed separately."],["What if I’m not happy with it?","In the first 14 days we refund the full price, no questions asked. After that, you can stop any month you like."]];
+$('#faq').innerHTML=FAQ.map((q,i)=>`<div class="qa r ${i===0?'op2':''}"><button aria-expanded="${i===0}"><span>${q[0]}</span><span class="pl">+</span></button><div class="ans"><div><p>${q[1]}</p></div></div></div>`).join('');
+$$('#faq .qa').forEach(el=>{io.observe(el);el.querySelector('button').onclick=()=>{const o=el.classList.toggle('op2');el.querySelector('button').setAttribute('aria-expanded',o);};});
+
+/* ===== QUIZ ===== */
+const P={P:"Motivation Fairy",D:"Fridge Detective",K:"Hustle Queen",T:"Team Player",G:"Social Gourmet"};
+/* Forma giden profil adı Türkçe kalır; iki dildeki başvurular kayıtlarda aynı adla görünür. */
+const PFORM={P:"Motivasyon Perisi",D:"Dolap Dedektifi",K:"Koşturmaca Kraliçesi",T:"Takım Oyuncusu",G:"Sosyal Gurme"};
+const TR={sk:["One Slip, All Off","A single off day can turn into a reason to drop the whole week."],hs:["Pressure for Fast Results","When you want to see results right away, patience becomes the hardest part."],gi:["Need to See Progress","Keeping going is much easier for you when you can see you’re moving forward."],hz:["Caught Unprepared","The intention is there, but without preparation the day can drift another way."],hv:["Need for Daily Accountability","When someone asks, it’s easier for you to keep going."],se:["Need for Social Flexibility","Your plan has to make room for family meals, parties and get-togethers."],as:["Need for an Evening Plan","Evenings are your hardest hours; setting them up in advance makes things easier."],ky:["Pull of Strict Methods","When results are slow, harsher methods can look tempting. But what lasts is what you can keep up."],tg:["Bounce-Back Power","When you slip, you can carry on from where you left off. That’s a big advantage."]};
+const SAME={D:"as",G:"se",K:"hz",T:"hv",P:"hs"};
+const QS=[
+{t:"When it comes to losing weight, which sounds most like you?",o:[["I’ve tried a few times before but couldn’t keep it up.",{T:2,P:1,sk:1}],["I do well once I start, then my routine falls apart.",{P:2,T:1,sk:1}],["I know what I should do but I just can’t get started.",{T:2,K:1,hv:1}],["I’ve never seriously followed a programme.",{T:1,K:1,hv:1}],["I’m doing something now but not getting the results I want.",{P:2,gi:1,hs:1}]]},
+{t:"What gets in the way of eating more regularly the most?",m:2,o:[["Evening hunger and sweet cravings",{D:3,as:2},"ev"],["Work, school or the daily rush",{K:3,hz:1},"bz"],["Not knowing what to prepare",{K:2,T:1,hz:2},"bz"],["Weekends, parties or eating out",{G:3,se:2},"so"],["My motivation dropping after a few days",{P:2,T:1,sk:1}],["Wanting to see results very fast",{P:2,hs:2}]]},
+{t:"What do you usually do when a day doesn’t go the way you wanted?",o:[["I pick up where I left off at the next meal.",{tg:2}],["I say “today is ruined anyway” and give up on the day.",{P:1,T:1,sk:3}],["I drift away for a few days, then try to start again.",{T:2,sk:3}],["I get angry with myself and lose motivation.",{T:1,P:1,sk:2}],["I don’t know how to get back on track.",{T:2,hv:2,sk:2}]]},
+{t:"When do you feel you lose control the most?",m:2,o:[["When I get home in the evening",{D:3,as:2},"ev"],["When I see sweets or snacks",{D:2,as:1},"ev"],["When I’m very busy and tired",{K:2,D:1,hz:1},"bz"],["When I’m out with friends or family",{G:3,se:2},"so"],["When the scale doesn’t show what I want",{P:2,gi:2,hs:1}],["When there’s nothing ready at home",{K:3,hz:2},"bz"]]},
+{t:"What would you most want a support system to do for you?",o:[["Check in with me briefly every day.",{T:3,hv:2},"sp"],["Tell me what to do when I’m struggling.",{T:2,sk:1},"sp"],["Give me clear goals.",{P:1,T:1,hv:1}],["Make my progress visible.",{P:1,gi:3}],["Change the plan to fit my daily life.",{K:2,G:1,hz:1}]]},
+{t:"What happens when results don’t come as fast as you’d like?",o:[["I stay patient and keep going.",{tg:2}],["I lose a bit of motivation but don’t quit.",{P:1,hs:1}],["I start looking for a stricter method.",{P:3,hs:3,ky:2}],["I think the programme isn’t working.",{P:2,hs:2,gi:1}],["I check the scale or my measurements too often.",{P:1,gi:3}]]},
+{t:"What do you most want to be different this time?",o:[["Being able to start losing weight and keep going",{P:2,T:1,sk:1}],["Really fitting healthy eating into my life",{K:2,hz:1}],["Making progress without going hungry or feeling restricted",{P:1,ky:2}],["Not regaining the weight I’ve lost",{T:1,sk:2}],["Not going through this alone",{T:3,hv:2},"sp"]]}];
+const PR={
+P:{c:"#f2c14e",fg:"#3a1534",f:"When you start, a light comes on. The trick is carrying it without letting it go out.",b:["Starting isn’t your problem. Once you decide, you get in the zone. In the first few days, few people are faster than you.","But then real life shows up. The scale doesn’t move right away, the excitement fades a little after a few days, and when one day slips you may catch yourself thinking “right, it didn’t work again”.","Fair enough. Constantly starting over is tiring too. When you have to convince yourself from scratch every time, at some point you get fed up.","In your first week, Aybi will focus on not sending you back to the beginning again and again. When a day slips, instead of telling you to “start over”, we’ll show you how to carry on from where you are."],s:"You take action. Once you’ve decided on something, you gather your energy quickly and light that first spark.",r:"When the first excitement fades or results don’t show right away, an “I guess it didn’t work again” feeling can creep in.",w:"Turning that starting motivation from a short burst into a rhythm you can keep.",h:["Reminds you of your focus with short messages through the week.","Stops the “everything is ruined” feeling after small slips.","Makes your progress visible in the weekly note."]},
+D:{c:"#5b3a8c",fg:"#fff",f:"You do great during the day. In the evening, the fridge door opens and closes a bit too often.",b:["It’s not just about wanting something sweet. You manage to keep things going during the day. But by the evening, tiredness, hunger and an “I’ve already done so much today” feeling pile up.","Making perfect decisions after that hour really isn’t easy. And after one small bite, it’s easy to think “oh no, it’s ruined” and give up on the whole day.","I know, the inner voice gets a little too creative in the kitchen at night. Starting with “one bite won’t hurt” and then getting angry with yourself is a very familiar loop.","In your first week, Aybi won’t leave the evening to chance. With small prep messages during the day and an evening check-in, it will help you manage those hours more easily."],s:"You know yourself. You can tell which hours are hard and which feelings lead you to food. That’s a very strong start.",r:"Evening tiredness, hunger and the urge to snack can throw the plan off.",w:"Preparing the evening hours in advance and recovering from small treats without letting them grow.",h:["Sends short prep messages before the evening.","When you feel “today is ruined”, helps you recover the day instead of writing it off.","Makes your evening pattern visible in the weekly note."]},
+K:{c:"#ff7a5a",fg:"#3a1534",f:"The intention is there. The plan is there. But sometimes the day has a mind of its own.",b:["Your problem isn’t that you have no idea what to eat. Most of the time you already know. Fitting it into your real day is another matter.","Something at work drags on, nothing is ready at home, the hours slip, hunger hits, and suddenly the easiest option looks like the most sensible one.","Fair enough. On a busy day, making a healthy choice takes more than telling yourself to have willpower. Sometimes you’re just trying to get through the day.","In your first week, Aybi will build a plan for your real days, not for an ideal life. And when you’re caught unprepared, it will be there to ask “what’s the most sensible option right now?”"],s:"You’re very self-aware. However busy life gets, there’s a strong side of you that never lets go completely.",r:"A busy schedule and lack of preparation can make the plan impossible to follow.",w:"Creating a practical routine that fits real life, with strategies for unprepared days.",h:["Shows your daily plan in a clear, practical way.","Offers a plan B, decided in advance, for unprepared days.","Updates the new week’s plan to your real pace."]},
+T:{c:"#2f5d4a",fg:"#fff",f:"You can do it alone. But the world is nicer when someone asks “how’s it going?”",b:["It’s not that you have no idea what to do. Most of the time you already know.","But when nobody asks, it gets lost in the day. Then evening comes, you’re tired, and you think: “Do I have to motivate myself today as well?”","Fair enough. Keeping track of everything on your own can be a job in itself. When life is already busy enough, you want to feel there’s someone beside you.","Aybi isn’t here to pressure you, it’s here to keep you company along the way. In your first week we’ll be there without crowding you, and without letting go completely."],s:"You’re open to communication and you like to grow. That’s really valuable.",r:"When you’re on your own, it can drop off your radar and staying consistent gets harder.",w:"Keeping the process visible with short daily messages, and moving forward without leaving you on your own.",h:["Is there every day with a short, optional check-in.","Shows you what’s going well in the weekly note.","Follows up without crowding you, and without letting go."]},
+G:{c:"#e0607e",fg:"#fff",f:"Rules about what’s forbidden aren’t your thing. Finding balance without losing the fun is.",b:["Loving your social life isn’t the problem. We love it too, nothing wrong there.","The real issue is that wondering “what’s the right choice here?” when you’re out can spoil all the fun. Staring at a menu like an exam question while sitting with friends is incredibly annoying.","Part of you wants to enjoy yourself, and part of you is thinking “I hope this doesn’t ruin everything”. Being stuck between the two is tiring.","In your first week, Aybi will set up a routine that makes decisions easier without cancelling your social life. You won’t be left wondering “what do I do now?” when you’re out."],s:"You know how to enjoy yourself. A lasting routine is only truly sustainable when it doesn’t shrink your life.",r:"Eating out, parties, family meals and spontaneous plans can strain your routine.",w:"Creating simple rules that make choosing easier when you’re out, without cancelling your social life.",h:["Prepares in advance for restaurants, parties and family meals.","Helps you recover after a treat without giving up on the day.","Takes your social life into account in the new week’s plan."]}};
+const AV={
+P:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M38 88 L74 52"/><path d="M80 22 l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z" fill="currentColor" fill-opacity=".18"/><path d="M28 40l3 6 6 3-6 3-3 6-3-6-6-3 6-3z"/><path d="M92 76l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/><circle cx="54" cy="24" r="2.5" fill="currentColor"/></svg>`,
+D:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="14" width="50" height="92" rx="8"/><path d="M22 46h50M30 26v10M30 56v14"/><circle cx="78" cy="68" r="17" fill="currentColor" fill-opacity=".14"/><path d="M90 80l16 16"/><path d="M72 62a8 8 0 0 1 8-3"/></svg>`,
+K:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 50l12 14 14-24 14 24 12-14-4 26H28z" fill="currentColor" fill-opacity=".16"/><path d="M28 84h44"/><path d="M78 66h22v22a10 10 0 0 1-10 10h-2a10 10 0 0 1-10-10z"/><path d="M100 72h4a6 6 0 0 1 0 12h-4"/><path d="M84 54c0-4 4-4 4-8M93 54c0-4 4-4 4-8"/></svg>`,
+T:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 26h52a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H38l-14 12V66h-8a8 8 0 0 1-8-8V34a8 8 0 0 1 8-8z" fill="currentColor" fill-opacity=".14"/><path d="M84 50h20a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8h-4v12L88 88H64a8 8 0 0 1-8-8v-6"/><path d="M42 54c-8-6-12-9-12-14a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 5-4 8-12 14z"/></svg>`,
+G:`<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="66" r="32" fill="currentColor" fill-opacity=".14"/><circle cx="60" cy="66" r="20"/><path d="M16 36v20a6 6 0 0 0 12 0V36M22 36v70M104 36c-8 4-10 14-10 26h10v44"/><path d="M60 72c-6-4-9-7-9-10a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 3-3 6-9 10z" fill="currentColor"/><path d="M48 14l3 6M60 10v7M72 14l-3 6"/></svg>`};
+
+let qi=0,ans=[];
+const stg=id=>{$$('.stage').forEach(s=>s.classList.remove('show'));$(id).classList.add('show');};
+$('#fan').innerHTML=['P','D','G'].map(k=>`<div class="mc" style="background:${PR[k].c};color:${PR[k].fg}"><div class="av">${AV[k]}</div><span class="qm">?</span><b>${P[k]}</b><small>Is this you?</small></div>`).join('');
+$('#qStart').onclick=()=>{ce('test_basladi');qi=0;ans=QS.map(()=>[]);stg('#stQ');drawQ();focusQ();};
+function focusQ(){const el=$('#stQ .qbox'),t=el.getBoundingClientRect().top+scrollY-92;scrollTo({top:t,behavior:RM?'auto':'smooth'});const f=$('#qO .op:not(:disabled)');if(f)setTimeout(()=>f.focus({preventScroll:true}),RM?0:350);}
+function focusQz(){const t=$('#qz').getBoundingClientRect().top+scrollY-92;scrollTo({top:t,behavior:RM?'auto':'smooth'});}
+function scrollQ(){const t=$('#profil').getBoundingClientRect().top+scrollY-80;if(Math.abs(scrollY-t)>120)scrollTo({top:t,behavior:'smooth'});}
+function drawQ(){const q=QS[qi],m=q.m||1;$('#qT').textContent=q.t;$('#qH').textContent=m>1?'You can choose up to 2.':'Pick the one closest to you.';$('#qN').textContent=(qi+1)+'/'+QS.length;$('#qBar').style.width=((qi)/QS.length*100)+'%';$('#qBack').disabled=qi===0;
+ const a=ans[qi];$('#qO').innerHTML=q.o.map((o,j)=>`<button class="op ${a.includes(j)?'sel':''}" data-j="${j}" style="animation-delay:${j*.05}s" ${m>1&&a.length>=m&&!a.includes(j)?'disabled':''}><span class="k">${'ABCDEF'[j]}</span><span>${o[0]}</span></button>`).join('');
+ $('#qNext').innerHTML=m>1?`<button class="btn btn-q" ${a.length?'':'disabled'} id="qGo">Next <span>→</span></button>`:'';
+ if(m>1)$('#qGo').onclick=next;}
+$('#qO').onclick=e=>{const b=e.target.closest('.op');if(!b||b.disabled)return;const j=+b.dataset.j,q=QS[qi],a=ans[qi];
+ if((q.m||1)===1){ans[qi]=[j];drawQ();setTimeout(next,320);}else{const k=a.indexOf(j);k>-1?a.splice(k,1):a.length<q.m&&a.push(j);drawQ();}};
+$('#qBack').onclick=()=>{if(qi>0){qi--;drawQ();focusQ();}};
+function next(){if(qi<QS.length-1){qi++;drawQ();focusQ();}else finish();}
+function score(){const sc={P:0,D:0,K:0,T:0,G:0},tr={sk:0,hs:0,gi:0,hz:0,hv:0,se:0,as:0,ky:0,tg:0},tag={ev:0,bz:0,so:0,sp:0};
+ QS.forEach((q,i)=>ans[i].forEach(j=>{const o=q.o[j];for(const k in o[1])(k in sc?sc:tr)[k]+=o[1][k];if(o[2])tag[o[2]]++;}));
+ const mx=Math.max(...Object.values(sc));let tied=Object.keys(sc).filter(k=>sc[k]===mx),main;
+ if(tied.length===1)main=tied[0];else{const rules=[["D",tag.ev>0],["G",tag.so>=2],["K",tag.bz>=2],["T",tag.sp>0],["P",true]];main=(rules.find(([k,c])=>c&&tied.includes(k))||[tied[0]])[0];}
+ const tk=Object.keys(tr).filter(k=>k!==SAME[main]&&tr[k]>0).sort((a,b)=>tr[b]-tr[a]);
+ return{main,trait:tk[0]||null};}
+async function finish(){ce('test_bitti');$('#qBar').style.width='100%';stg('#stP');focusQz();const L=["Reading your answers…","Finding your pattern…","Preparing your card…"];for(const l of L){$('#pTxt').textContent=l;await wait(RM?50:850);}
+ const r=score();showRes(r);}
+function showRes({main,trait}){const p=PR[main],n=P[main];stg('#stR');const fl=$('#flip'),fh=$('#flipHint');fl.classList.remove('fl','seen');fl.classList.add('peek');fh.classList.remove('seen');fh.textContent='↻ Flip the card, the back is about you';
+ $('#cFront').style.background=`linear-gradient(160deg,${p.c},${shade(p.c)})`;$('#cFront').style.color=p.fg;
+ $('#cFront').innerHTML=`<div class="top"><span>My Aybi profile</span><span>0${'PDKTG'.indexOf(main)+1}/05</span></div><div class="avw">${AV[main]}</div><div class="pn">${n}</div><div class="fs">${p.f}</div><div class="ft"><span>Which one are you?</span><span class="lg">aybi</span></div><span class="tap">Tap to flip ↻</span>`;
+ $('#cBack').innerHTML=`<h4>${n}</h4><div class="bt">${p.b.map(x=>`<p>${x}</p>`).join('')}</div><div class="bk">↻ Tap to go back to the front</div>`;
+ const t=trait?TR[trait]:null;
+ $('#det').innerHTML=`<span class="eyebrow" style="color:rgba(255,255,255,.7)">Your result</span><h3 class="disp" style="margin-top:10px">You’re a <em style="color:var(--quince)">${n}</em>.</h3><p class="sub">Tap your card: on the back we’ve described what makes things hard for you.</p>
+ ${t?`<div class="trait">✦ Your secondary trait: ${t[0]}</div><p class="trait-d">${t[1]}</p>`:''}
+ <div class="dg"><div class="dc"><small>Your strength</small><p>${p.s}</p></div><div class="dc"><small>Watch out for</small><p>${p.r}</p></div><div class="dc w"><small>First-week focus</small><p>${p.w}</p></div><div class="dc w"><small>How does Aybi help?</small><ul>${p.h.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+ <div class="share"><button class="btn btn-q" id="shBtn">Share your card <span>↗</span></button><a class="btn btn-g" id="waBtn" target="_blank" rel="noopener">WhatsApp</a><button class="btn btn-g" id="reBtn">Retake the quiz</button></div>
+ <div class="share"><a class="btn btn-p" style="background:#fff;color:var(--plum)" href="${TALLY}?profil=${encodeURIComponent(PFORM[main])}" target="_blank" rel="noopener">Get started with this profile <span class="ar">→</span></a></div>
+ <p class="disc">This quiz is for fun and self-awareness; it is not a health or psychological assessment.</p>`;
+ $$('#det .dc').forEach((d,i)=>setTimeout(()=>d.classList.add('in'),RM?0:700+i*180));
+ const txt=`My Aybi profile: ${n} ✦ “${p.f}” Which one are you?`;
+ $('#waBtn').href='https://wa.me/?text='+encodeURIComponent(txt);
+ $('#shBtn').onclick=async()=>{try{if(navigator.share){await navigator.share({title:'My Aybi profile',text:txt});return;}}catch(e){if(e.name==='AbortError')return;}copy(txt);};
+ $('#reBtn').onclick=()=>{stg('#stIntro');scrollQ();};
+ const doFlip=()=>{const on=fl.classList.toggle('fl');fl.classList.remove('peek');fl.classList.add('seen');fh.classList.add('seen');fh.textContent=on?'↻ Back to the front':'↻ Flip the card';};fl.onclick=doFlip;fh.onclick=doFlip;
+ setTimeout(focusQz,50);}
+function shade(h){const n=parseInt(h.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;r=Math.round(r*.78);g=Math.round(g*.78);b=Math.round(b*.78);return`rgb(${r},${g},${b})`;}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2600);}
+async function copy(t){try{await navigator.clipboard.writeText(t);toast('Copied! You can paste it anywhere.');}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();toast(ok?'Copied!':'Sharing isn’t available here; try the WhatsApp button.');}}
+</script>
+<script>
+/* Çerez onayı (KVKK). Bir kategori yalnızca on:true olduğunda bant görünür.
+   Analitik/pazarlama aracı eklerken: kategoriyi on:true yap, aracı aybiConsent.on('analytics',()=>{...yükle...}) içinde yükle. */
+(function(){
+const KEY='aybi_consent',VER=1,TTL=365*864e5;
+const CATS={
+ analytics:{on:true,label:'Analytics',desc:'Helps us measure how you use the site.'},
+ marketing:{on:false,label:'Marketing',desc:'Helps us measure how well our ads work.'}
+};
+const act=Object.keys(CATS).filter(k=>CATS[k].on),L={};
+const el=id=>document.getElementById(id);
+function read(){try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&v.v===VER&&Date.now()-v.ts<TTL)return v;}catch(e){}return null;}
+function run(c){for(const k in c)if(c[k])(L[k]||[]).splice(0).forEach(f=>{try{f()}catch(e){}});}
+function save(c){const prev=read();try{localStorage.setItem(KEY,JSON.stringify({v:VER,ts:Date.now(),c}))}catch(e){}hide();
+ if(prev&&Object.keys(prev.c).some(k=>prev.c[k]&&!c[k]))location.reload();else run(c);}
+function all(x){const c={};act.forEach(k=>c[k]=x);return c;}
+function opts(open){const o=el('ckOpts'),st=read();o.innerHTML=act.map(k=>`<label><input type="checkbox" data-k="${k}"${st&&st.c[k]?' checked':''}><span><strong>${CATS[k].label}</strong><small>${CATS[k].desc}</small></span></label>`).join('');o.hidden=!open;
+ el('ck').querySelector('[data-ck="prefs"]').textContent=open?'Save':'Preferences';}
+function show(withOpts){if(!act.length)return;opts(!!withOpts);el('ck').hidden=false;}
+function hide(){el('ck').hidden=true;}
+window.aybiConsent={has:k=>{const v=read();return!!(v&&v.c[k]);},on:(k,f)=>{(L[k]=L[k]||[]).push(f);if(window.aybiConsent.has(k))run({[k]:true});},open:()=>show(true)};
+document.addEventListener('DOMContentLoaded',()=>{
+ if(!act.length)return;
+ el('ckLi').hidden=false;el('ckOpen').onclick=()=>show(true);
+ el('ck').addEventListener('click',e=>{const b=e.target.closest('[data-ck]');if(!b)return;const a=b.dataset.ck;
+  if(a==='accept')save(all(true));else if(a==='reject')save(all(false));
+  else if(el('ckOpts').hidden)opts(true);
+  else{const c=all(false);el('ckOpts').querySelectorAll('input').forEach(i=>c[i.dataset.k]=i.checked);save(c);}});
+ const st=read();if(st)run(st.c);else show(false);
+});
+})();
+</script>
+<script>
+/* Ekip cihazı işareti: getaybi.com/?ekip=1 bir kez açılınca bu tarayıcı 'ekip' sayılır (?ekip=0 kaldırır). Kişisel veri yok; yalnızca iç trafiği raporlardan ayırmak için. */
+try{var _e=new URLSearchParams(location.search).get('ekip');if(_e==='1')localStorage.setItem('aybi_ekip','1');if(_e==='0')localStorage.removeItem('aybi_ekip');}catch(e){}
+</script>
+<script>
+/* Microsoft Clarity (onay modu v2): her ziyarette yüklenir, varsayılan 'onay yok' = çerezsiz, sınırlı ölçüm (her sayfa ayrı kimlik).
+   Analitik onayı gelince tam moda geçer; onay geri alınınca sayfa yenilenir ve yeniden çerezsiz başlar. Kullanıcı girdileri maskeli, profil testi kayıt dışı. */
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zndvmw47rq');
+/* Onay daha önce verildiyse doğrudan tam modda başla: önce 'denied' sonra 'granted' demek her sayfada 0 sn'lik ikinci bir oturum açıyor ve ekip etiketi yeni oturuma geçmiyordu. */
+function _ekipTag(){try{if(localStorage.getItem('aybi_ekip')==='1')window.clarity('set','ekip','1');}catch(e){}}
+var _cg=false;try{_cg=aybiConsent.has('analytics');}catch(e){}
+window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:_cg?'granted':'denied'});
+_ekipTag();
+if(!_cg)aybiConsent.on('analytics',function(){window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'granted'});_ekipTag();});
+</script>
+</body>
+</html>

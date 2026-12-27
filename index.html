@@ -7,6 +7,9 @@
 <meta name="description" content="Aybi: seyahatine, davetine, yoğun haftana göre her hafta yeniden kurulan kişisel beslenme takibi. Diyetisyen Şule Güzelsoy kontrolünde, online.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://getaybi.com/">
+<link rel="alternate" hreflang="tr" href="https://getaybi.com/">
+<link rel="alternate" hreflang="en" href="https://getaybi.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://getaybi.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://getaybi.com/">
 <meta property="og:title" content="Aybi · Hayatın değişir, planın da">
@@ -84,6 +87,13 @@ header{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
 .nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 .nav ul a:hover::after{transform:scaleX(1)}
 .nav .btn{padding:11px 18px;font-size:15px}
+/* dil geçişi */
+.lang{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:44px;min-height:44px;padding:0 12px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;color:var(--plum)}
+.lang span{font-weight:500;color:var(--mute)}
+.lang:hover{background:var(--soft)}
+.lang:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+@media(max-width:960px){.lang{padding:0;background:var(--soft)}.lang span{display:none}}
+@media(max-width:360px){.nav{padding-left:16px}.nav-r{gap:6px}.nav-r .btn .ar{display:none}}
 /* hero */
 .hero{padding:108px 0 40px;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;right:-10%;top:-20%;width:70vw;height:120%;background:radial-gradient(closest-side,rgba(242,193,78,.28),rgba(255,122,90,.12) 55%,transparent 75%);pointer-events:none}
@@ -538,7 +548,7 @@ footer a:hover{color:#fff}
 <header><nav class="nav" id="nav">
 <a href="#top" class="logo" aria-label="aybi">ayb<span class="i">ı</span></a>
 <ul><li><a href="#profil">Profil testi</a></li><li><a href="#sistem">Nasıl çalışır</a></li><li><a href="#hafta">Haftanı kur</a></li><li><a href="#kurucu">Kurucu</a></li><li><a href="#sss">Sorular</a></li></ul>
-<div class="nav-r"><a class="btn btn-p" href="https://tally.so/r/BE7b81" target="_blank" rel="noopener">Hemen başla <span class="ar">→</span></a><button class="mbtn" id="mbtn" aria-label="Menüyü aç" aria-expanded="false"><i></i><i></i></button></div>
+<div class="nav-r"><a class="lang" id="lang" href="en/" hreflang="en" lang="en" aria-label="EN, English version"><span aria-hidden="true">TR /</span>EN</a><a class="btn btn-p" href="https://tally.so/r/BE7b81" target="_blank" rel="noopener">Hemen başla <span class="ar">→</span></a><button class="mbtn" id="mbtn" aria-label="Menüyü aç" aria-expanded="false"><i></i><i></i></button></div>
 </nav>
 <div class="msheet" id="msheet"><div class="ms-in">
 <a href="#profil">Profil testi <span>2 dk</span></a><a href="#sistem">Nasıl çalışır</a><a href="#hafta">Haftanı kur</a><a href="#kurucu">Kurucu <span>Dyt. Şule Güzelsoy</span></a><a href="#basvur">Erken katılım</a><a href="#sss">Sık sorulanlar</a>
@@ -746,7 +756,7 @@ footer a:hover{color:#fff}
 </ul></div>
 </div>
 <div class="paylogos"><img src="img/iyzico-logo-band-white@2x.png" width="456" height="32" alt="iyzico ile Öde, Mastercard, Visa, American Express ve Troy" loading="lazy"></div>
-<p class="legal">Son güncelleme: 21 Aralık 2026 · İçerik editörü: Dyt. Şule Güzelsoy · <a href="mailto:merhaba@getaybi.com">merhaba@getaybi.com</a><br>© 2026 Aybi · Online beslenme takip programı. Tıbbi tanı ve tedavinin yerine geçmez. Profil testi eğlence ve farkındalık amaçlıdır; sağlık değerlendirmesi değildir.</p>
+<p class="legal">Son güncelleme: 27 Aralık 2026 · İçerik editörü: Dyt. Şule Güzelsoy · <a href="mailto:merhaba@getaybi.com">merhaba@getaybi.com</a><br>© 2026 Aybi · Online beslenme takip programı. Tıbbi tanı ve tedavinin yerine geçmez. Profil testi eğlence ve farkındalık amaçlıdır; sağlık değerlendirmesi değildir.</p>
 </div></footer>
 <div class="toast" id="toast"></div>
 <div class="ck" id="ck" role="dialog" aria-label="Çerez tercihleri" hidden><div class="ck-in">
@@ -830,6 +840,8 @@ new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnec
 /* seats: sayaç 21 Ara'da kaldırıldı (sabit sayı yanıltıcıydı). Gerçek başlayan sayısıyla geri gelirse #seatG/#seatTxt öğeleri eklenip burada doldurulur. */
 if($('#seatG')){const SEATS_TOTAL=20,SEATS_FILLED=0;$('#seatG').innerHTML=Array.from({length:SEATS_TOTAL},(_,i)=>`<i class="${i<SEATS_FILLED?'full':'left'}"></i>`).join('');$('#seatTxt').textContent=`${SEATS_FILLED} kişi başladı`;}
 
+/* dil geçişi: reklam etiketleri (utm) dil değişince kaybolmasın */
+$('#lang').href+=location.search;
 /* menu */
 const mb=$('#mbtn');mb.onclick=()=>{const o=document.body.classList.toggle('menu-open');mb.setAttribute('aria-expanded',o);};
 $('#msheet').addEventListener('click',e=>{if(e.target.closest('a')||e.target.id==='msheet'){document.body.classList.remove('menu-open');mb.setAttribute('aria-expanded',false);}});
